@@ -4357,6 +4357,7 @@
 "category": "Services de consultants",
 "country": "Madagascar",
 "deadline": "2026-11-29T23:45",
+"delisted": "2026-11-30",
 "first_seen": "2026-11-12",
 "id": "wb-op00480861",
 "method": "Individual Consultant Selection",
@@ -17571,40 +17572,6 @@
 "variant": "Non"
 },
 {
-"bond": 3000.0,
-"buyer": "SOCIETE NATIONALE DE REALISATION ET DE GESTION DES ÉQUIPEMENTS SPORTIFS",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Jardinage des espaces verts"
-],
-"env_clauses": false,
-"estimate": 196135.7,
-"first_seen": "2026-10-19",
-"id": "ma-s3d-1050968",
-"object": "PRESTATION D'ENTRETIEN DES ESPACES VERTS MULTISITES DES INFRASTRUCTURES SPORTIVES DE LA DIRECTION RÉGIONALE MARRAKECH-SAFI DE LA SONARGES.",
-"places": [
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "05/DRMS/2026/SONARGES",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"services-generaux"
-],
-"slug": "ma-s3d-1050968-prestation-entretien-espaces-verts-multisites-infrastructures-sportives-directio",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050968&orgAcronyme=s3d",
-"variant": "Non"
-},
-{
 "bond": 20000.0,
 "buyer": "SOCIETE NATIONALE DE REALISATION ET DE GESTION DES ÉQUIPEMENTS SPORTIFS",
 "category": "Services",
@@ -19318,42 +19285,6 @@
 "variant": "Non"
 },
 {
-"bond": 23985.0,
-"buyer": "Commune rurale de AIT HARZ ALLAH",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers"
-],
-"env_clauses": false,
-"estimate": 1199249.46,
-"first_seen": "2026-10-19",
-"id": "ma-q0x-1051166",
-"object": "Travaux d’équipement Du Forage D’Ait Aissa ,Son Raccordement au château d’eau existant et extension du réseau pour alimentation en eau potable de la coopérative el ghazala , commune Aït Harz Allah, Province d'El Hajeb en lot unique.",
-"places": [
-"MAROC",
-"EL-HAJEB"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "01/2026/",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"alimentation"
-],
-"slug": "ma-q0x-1051166-travaux-dequipement-forage-dait-aissa-son-raccordement-chateau-deau",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1051166&orgAcronyme=q0x",
-"variant": "Non"
-},
-{
 "bond": 16000.0,
 "buyer": "Commune rurale de TIGHASSALINE",
 "category": "Travaux",
@@ -19847,41 +19778,6 @@
 "variant": "Non"
 },
 {
-"bond": 4500.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Documentation, manuels, fournitures scolaires et d’enseignement / fournitures scolaires et d’enseignement"
-],
-"env_clauses": false,
-"estimate": 285000.0,
-"first_seen": "2026-10-19",
-"id": "ma-p8x-1051004",
-"object": "Acquisition de fournitures d’enseignement au profit des établissements scolaires en lot unique au titre de l'exercice 2026.",
-"places": [
-"MAROC",
-"TANGER-ASSILAH"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "14/EXP/TNG/2026",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "ma-p8x-1051004-acquisition-fournitures-denseignement-profit-etablissements-scolaires-titre-exer",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1051004&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
 "bond": 180000.0,
 "buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASABLANCA-AIN CHOCK",
 "category": "Services",
@@ -19914,41 +19810,6 @@
 "slug": "ma-p8x-1050997-prestations-gardiennage-surveillance-siege-centres-etablissements-scolaires-rele",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050997&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 1600.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TANGER ASSILA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Fournitures de bureau"
-],
-"env_clauses": false,
-"estimate": 86436.0,
-"first_seen": "2026-10-19",
-"id": "ma-p8x-1050990",
-"object": "Acquisition de fournitures de bureau au profit des établissements scolaires relevant de la direction provinciale Tanger-Assilah en lot unique au titre de l'exercice 2026.",
-"places": [
-"MAROC",
-"TANGER-ASSILAH"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "13/EXP/TNG/2026",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "ma-p8x-1050990-acquisition-fournitures-bureau-profit-etablissements-scolaires-relevant-directio",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050990&orgAcronyme=p8x",
 "variant": "Non"
 },
 {
@@ -20323,41 +20184,6 @@
 "slug": "ma-p8x-1050372-etudes-architecturales-suivi-travaux-creation-lycee-qualifiant-sijilmassa-releva",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050372&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 4800.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ASSA ZAG",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et nettoyage des bâtiments administratifs"
-],
-"env_clauses": false,
-"estimate": 242480.95,
-"first_seen": "2026-10-19",
-"id": "ma-p8x-1049140",
-"object": "PRESTATIONS DE NETTOYAGE DES ETABLISSEMENTS SPORTIFS RELEVANT DE LA DIRECTION PROVINCIALE MENPS A ASSA ZAG",
-"places": [
-"ASSA-ZAG"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "01/2026/EXP/DP.AZ.SPORT",
-"regions": [
-"Guelmim-Oued Noun"
-],
-"reserved": true,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-p8x-1049140-prestations-nettoyage-etablissements-sportifs-relevant-direction-provinciale-men",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1049140&orgAcronyme=p8x",
 "variant": "Non"
 },
 {
@@ -22262,40 +22088,6 @@
 "variant": "Non"
 },
 {
-"bond": 1000.0,
-"buyer": "SOCIETE ALOMRANE REGION DE L’ORIENTAL",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"env_clauses": false,
-"estimate": 60000.0,
-"first_seen": "2026-10-19",
-"id": "ma-j8k-1050885",
-"object": "ETUDES TECHNIQUES, SUIVI ET COORDINATION DES TRAVAUX D'AMENAGEMENT D'UN TECHNO PARK A OUJDA -PREFECTURE OUJDA ANGAD",
-"places": [
-"OUJDA-ANGAD"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "190/2026/SAO",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil"
-],
-"slug": "ma-j8k-1050885-etudes-techniques-suivi-coordination-travaux-amenagement-techno-park-oujda",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050885&orgAcronyme=j8k",
-"variant": "Non"
-},
-{
 "bond": 57000.0,
 "buyer": "SOCIETE AL OMRANE FES MEKNES",
 "category": "Travaux",
@@ -22948,41 +22740,6 @@
 "visit": "03/11/2026 10:30"
 },
 {
-"bond": 2400.0,
-"buyer": "Arrondissement GUELIZ",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Imprimés, produits d’impression, de reproduction, et de photographie / Produits d’impression, de reproduction et de photographie"
-],
-"env_clauses": false,
-"estimate": 124776.0,
-"first_seen": "2026-10-19",
-"id": "ma-j0w-1046051",
-"object": "FOURNITURE POUR MATERIELS INFORMATIQUES",
-"places": [
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-19",
-"reference": "25/2026/AG",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"informatique-telecoms",
-"formation-evenementiel"
-],
-"slug": "ma-j0w-1046051-fourniture-materiels-informatiques",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046051&orgAcronyme=j0w",
-"variant": "Non"
-},
-{
 "bond": 40000.0,
 "buyer": "Commune OULAD HASSOUNE",
 "category": "Travaux",
@@ -23049,40 +22806,6 @@
 "slug": "ma-j0w-1036684-travaux-construction-mur-cloture-cimetiere-douar-jdid-cimetiere-fqih",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1036684&orgAcronyme=j0w",
-"variant": "Non"
-},
-{
-"bond": 5000.0,
-"buyer": "Arrondissement GUELIZ",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Fournitures de bureau"
-],
-"env_clauses": false,
-"estimate": 252073.2,
-"first_seen": "2026-10-19",
-"id": "ma-j0w-1012796",
-"object": "ACHAT DE FOURNITURE DE BUREAU PRODUITS D’IMPRESSION PAPETERIE ET IMPRIMES",
-"places": [
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-19",
-"reference": "18/2026/AG",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"formation-evenementiel"
-],
-"slug": "ma-j0w-1012796-achat-fourniture-bureau-produits-dimpression-papeterie-imprimes",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1012796&orgAcronyme=j0w",
 "variant": "Non"
 },
 {
@@ -24870,42 +24593,6 @@
 "variant": "Non"
 },
 {
-"bond": 6000.0,
-"buyer": "GOUVERNEUR DE LA PREFECTURE D'INEZGANE-AIT-MELLOUL",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"env_clauses": true,
-"estimate": 327984.0,
-"first_seen": "2026-10-19",
-"id": "ma-g3h-1047858",
-"object": "TRAVAUX D’ENTRETIEN ET REPARATION DES BATIMENTS ADMINISTRATIFS RELEVANT DE LA PREFECTURE INEZGANE AIT MELLOUL",
-"places": [
-"MAROC",
-"INEZGANE-AIT MELLOUL"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "22/2026/BG",
-"regions": [
-"Souss-Massa"
-],
-"reserved": false,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-g3h-1047858-travaux-dentretien-reparation-batiments-administratifs-relevant-prefecture-inezg",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047858&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
 "bond": 50000.0,
 "buyer": "GOUVERNEUR D'EL JADIDA",
 "category": "Travaux",
@@ -25147,41 +24834,6 @@
 "slug": "ma-g3h-1046198-controle-suivi-qualite-travaux-construction-pistes-divers-communes-relevant",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046198&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 2000.0,
-"buyer": "GOUVERNEUR DE LA PROVINCE DE CHTOUKA AIT BAHA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"env_clauses": false,
-"estimate": 100020.0,
-"first_seen": "2026-10-19",
-"id": "ma-g3h-1044469",
-"object": "TRAVAUX D’ENTRETIEN DELOGEMENT ADMINISTRRATIF (MAISON D’HOTE)",
-"places": [
-"CHTOUKA-AIT BAHA"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "13BG2026",
-"regions": [
-"Souss-Massa"
-],
-"reserved": false,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-g3h-1044469-travaux-dentretien-delogement-administrratif-maison-dhote",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044469&orgAcronyme=g3h",
 "variant": "Non"
 },
 {
@@ -26315,41 +25967,6 @@
 "visit": "Variante :"
 },
 {
-"bond": 5000.0,
-"buyer": "Commune urbaine de BOUJDOUR",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 294001.4,
-"first_seen": "2026-10-19",
-"id": "ma-b1d-1049024",
-"object": "Travaux d’entretien des cimetières (extension du cimetière AL GHOFRANE )",
-"places": [
-"BOUJDOUR"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-19",
-"reference": "22/2026",
-"regions": [
-"Laâyoune-Sakia El Hamra"
-],
-"reserved": true,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-b1d-1049024-travaux-dentretien-cimetieres-extension-cimetiere-al-ghofrane",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1049024&orgAcronyme=b1d",
-"variant": "Non"
-},
-{
 "bond": 6000.0,
 "buyer": "Municipalité de Dar Bouazza",
 "category": "Fournitures",
@@ -26518,29 +26135,6 @@
 "slug": "bj-1248089-travaux-entretien-courant-piste-itr-infrastructure-transport-rural-ourarou",
 "source": "BJ",
 "url": "https://www.marches-publics.bj/appels-doffres?search=T_ST_117569"
-},
-{
-"buyer": "Agence de Contrôle des Installations Electriques Intérieures (CONTRELEC)",
-"category": "Services de consultants",
-"country": "Bénin",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"first_seen": "2026-10-19",
-"id": "bj-1247196",
-"object": "Recrutement d'un cabinet pour la réalisation d'audit techniques des installations électrique intérieures des bâtiments des sites abritant : la \"Cité Ministérielle\" à Cotonou, et Contrôle de conformité des installations électrique intérieures du nouveau siège de l’Assemblée Nationale à Porto-Novo, la cité administrative Ahossougbéta (Calavi) et les onze (11) cités administratives départementales",
-"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/4103619102026_Pj_AMII_Audit%20Cit%C3%A9%20minist%C3%A9rielle%20et%20autres.pdf",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-19",
-"reference": "PI_C-PSEBA_119793",
-"regions": [],
-"sectors": [
-"energie",
-"etudes-conseil"
-],
-"slug": "bj-1247196-recrutement-cabinet-realisation-audit-techniques-installations-electrique-interi",
-"source": "BJ",
-"url": "https://www.marches-publics.bj/appels-doffres?search=PI_C-PSEBA_119793"
 },
 {
 "buyer": "Mairie d'Abomey-Calavi",
@@ -29292,29 +28886,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475730"
 },
 {
-"buyer": "ASSOCIATION OF AFRICAN UNIVERSITIES - GHANA",
-"category": "Services de consultants",
-"country": "Afrique de l'Ouest et du Centre (régional)",
-"deadline": "2026-10-30T23:45",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-14",
-"id": "wb-op00474814",
-"method": "Individual Consultant Selection",
-"object": "Recruitment of EduSahel Director General / Recrutement du Directeur général d’EduSahel",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P180260 – Sahel Regional Engagement for Learning and Collaboration in Education Project",
-"published": "2026-10-16",
-"reference": "GH-AAU-GHANA-571942-CS-INDV",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "wb-op00474814-recruitment-of-edusahel-director-general-recrutement-directeur-general-dedusahel",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00474814"
-},
-{
 "buyer": "Youth Skills and Job Creation Project",
 "category": "Services de consultants",
 "country": "Burundi",
@@ -29751,40 +29322,6 @@
 "visit": "04/11/2026 10:00"
 },
 {
-"bond": 7000.0,
-"buyer": "LE CONSEIL PROVINCIAL D'AZILAL",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Routes et voiries en béton"
-],
-"env_clauses": false,
-"estimate": 391632.0,
-"first_seen": "2026-10-16",
-"id": "ma-z9k-1050412",
-"object": "Travaux de renforcement de la route reliant le centre de la commune de Tagleft et douar\nAit Hmad, province d’Azilal.",
-"places": [
-"AZILAL"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "21/2026/BP/PAZ",
-"regions": [
-"Béni Mellal-Khénifra"
-],
-"reserved": true,
-"sectors": [
-"btp"
-],
-"slug": "ma-z9k-1050412-travaux-renforcement-route-reliant-centre-commune-tagleft-douar-ait",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050412&orgAcronyme=z9k",
-"variant": "Non"
-},
-{
 "bond": 477000.0,
 "buyer": "Commune de Krifate",
 "category": "Travaux",
@@ -30059,110 +29596,6 @@
 "visit": "02/11/2026 11:00"
 },
 {
-"bond": 7900.0,
-"buyer": "PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"env_clauses": false,
-"estimate": 416000.0,
-"first_seen": "2026-10-16",
-"id": "ma-z7x-1050491",
-"object": "Achat de matériel informatique (IOT) en lot unique. Programme digital.",
-"places": [
-"CASABLANCA"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "53IUH2C/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-z7x-1050491-achat-materiel-informatique-iot-programme-digital",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050491&orgAcronyme=z7x",
-"variant": "Non"
-},
-{
-"bond": 17200.0,
-"buyer": "ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T12:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"env_clauses": false,
-"estimate": 907200.0,
-"first_seen": "2026-10-16",
-"id": "ma-z7x-1050481",
-"object": "Achat de matériel informatique pour l’Ecole Supérieure de Technologie de Casablanca en lot unique",
-"places": [
-"CASABLANCA"
-],
-"plans_price": 263973.6,
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "08/ESTC/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-z7x-1050481-achat-materiel-informatique-lecole-superieure-technologie-casablanca",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050481&orgAcronyme=z7x",
-"variant": "Non"
-},
-{
-"buyer": "ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T12:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Mobilier de bureau"
-],
-"env_clauses": false,
-"first_seen": "2026-10-16",
-"id": "ma-z7x-1050373",
-"lots": 2,
-"object": "Achat de Mobilier d’enseignement pour l’Ecole Supérieure de Technologie de Casablanca en 2 lots :\nLot N° 1 : Achat de chaises.\nLot N°2 : Achat de Tables informatique électriques.",
-"places": [
-"CASABLANCA"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "11/ESTC/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"sectors": [
-"energie",
-"informatique-telecoms"
-],
-"slug": "ma-z7x-1050373-achat-mobilier-denseignement-lecole-superieure-technologie-casablanca-2-lots",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050373&orgAcronyme=z7x",
-"visit": "Variante :"
-},
-{
 "buyer": "FACULTE DES SCIENCES DHAR EL MEHRAZ - FES",
 "category": "Fournitures",
 "country": "Maroc",
@@ -30194,41 +29627,6 @@
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050287&orgAcronyme=z7x",
 "visit": "Variante :"
-},
-{
-"bond": 5000.0,
-"buyer": "ECOLE ECOLE SUPERIEURE DE TECHNOLOGIE - CASABLANCA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Mobilier de bureau"
-],
-"env_clauses": false,
-"estimate": 263973.6,
-"first_seen": "2026-10-16",
-"id": "ma-z7x-1050254",
-"object": "Achat de Mobilier d’enseignement à l’Ecole Supérieure de Technologie de Casablanca en lot unique (programme digital)",
-"places": [
-"CASABLANCA"
-],
-"plans_price": 263973.6,
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "07/ESTC/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms"
-],
-"slug": "ma-z7x-1050254-achat-mobilier-denseignement-lecole-superieure-technologie-casablanca-programme",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050254&orgAcronyme=z7x",
-"variant": "Non"
 },
 {
 "bond": 20000.0,
@@ -30879,38 +30277,6 @@
 "slug": "ma-s3z-1048608-etudes-techniques-suivi-travaux-construction-dun-cimetiere-commune-ameur",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1048608&orgAcronyme=s3z",
-"variant": "Non"
-},
-{
-"bond": 3500.0,
-"buyer": "ESPACE - DISTRICT SANITAIRE TANGER",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"env_clauses": false,
-"estimate": 380000.0,
-"first_seen": "2026-10-16",
-"id": "ma-q9t-1050566",
-"object": "FOURNITURE ET POSE DES PROTHESES AUDITIVES DESTINEES AUX DETENUS ET DES DETENUS LIBERES ET AUX PERSONNES EN SITUATION DE HANDICAP AUDITIF RELEVANT DES DIFFERENTES FORMATIONS SANITAIRES RELEVANT DU DISTRICT SANITAIRE DE TANGER",
-"places": [
-"TANGER-ASSILAH"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "22/2026/ESTg/GST.TTA",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil",
-"formation-evenementiel"
-],
-"slug": "ma-q9t-1050566-fourniture-pose-protheses-auditives-destinees-detenus-detenus-liberes-personnes",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050566&orgAcronyme=q9t",
 "variant": "Non"
 },
 {
@@ -31724,41 +31090,6 @@
 "slug": "ma-q1s-1050461-assistance-realisation-lenquete-satisfaction-clients-direction-centrale-avec-ame",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050461&orgAcronyme=q1s",
-"variant": "Non"
-},
-{
-"bond": 2000.0,
-"buyer": "CHAMBRE D'AGRICULTURE DE LA REGION BNI MELLAL KHENIFRA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T15:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation d’hébergement"
-],
-"env_clauses": false,
-"estimate": 120450.0,
-"first_seen": "2026-10-16",
-"id": "ma-q1s-1050414",
-"object": "Prise en charge (hébergement et restauration) des participants aux sessions de formation organisées au profit du personnel de la chambre d’agriculture de la Région Beni Mellal Khénifra.",
-"places": [
-"RABAT"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "14/2026/CAGBMK",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"alimentation",
-"formation-evenementiel"
-],
-"slug": "ma-q1s-1050414-prise-charge-hebergement-restauration-participants-sessions-formation-organisees",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050414&orgAcronyme=q1s",
 "variant": "Non"
 },
 {
@@ -34466,127 +33797,6 @@
 "variant": "Non"
 },
 {
-"bond": 20000.0,
-"buyer": "AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T12:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation d’Hôtellerie."
-],
-"env_clauses": false,
-"estimate": 1100000.0,
-"first_seen": "2026-10-16",
-"id": "ma-o4d-1049868",
-"object": "Prestations d’Hébergement et Restauration à l’occasion des événements, réception et cérémonies officielles au profit du personnel et des invités de l’Agence Nationale de Promotion de l’Emploi et des Compétences (ANAPEC).",
-"places": [
-"TANGER-ASSILAH",
-"MDIQ-FNIDEQ",
-"TETOUAN",
-"FAHS-ANJRA",
-"LARACHE",
-"AL HOCEIMA",
-"CHEFCHAOUEN",
-"OUEZZANE",
-"OUJDA-ANGAD",
-"NADOR",
-"DRIOUCH",
-"JERADA",
-"BERKANE",
-"TAOURIRT",
-"GUERCIF",
-"FIGUIG",
-"FES",
-"MEKNES",
-"EL-HAJEB",
-"IFRANE",
-"MOULAY-YACOUB",
-"SEFROU",
-"BOULEMANE",
-"TAOUNATE",
-"TAZA",
-"RABAT",
-"SALE",
-"SKHIRATE-TEMARA",
-"KENITRA",
-"KHEMISSET",
-"SIDI KACEM",
-"SIDI SLIMANE",
-"BENI MELLAL",
-"AZILAL",
-"FQUIH BEN SALAH",
-"KHENIFRA",
-"KHOURIBGA",
-"CASABLANCA",
-"MOHAMMADIA",
-"EL JADIDA",
-"NOUACEUR",
-"MEDIOUNA",
-"BENSLIMANE",
-"BERRECHID",
-"SETTAT",
-"SIDI BENNOUR",
-"MARRAKECH",
-"CHICHAOUA",
-"AL HAOUZ",
-"EL KELAA DES SRAGHNA",
-"ESSAOUIRA",
-"REHAMNA",
-"SAFI",
-"YOUSSOUFIA",
-"ERRACHIDIA",
-"OUARZAZATE",
-"MIDELT",
-"TINGHIR",
-"ZAGORA",
-"AGADIR IDA OU TANANE",
-"INEZGANE-AIT MELLOUL",
-"CHTOUKA-AIT BAHA",
-"TAROUDANNT",
-"TIZNIT",
-"TATA",
-"GUELMIM",
-"ASSA-ZAG",
-"TAN-TAN",
-"SIDI IFNI",
-"LAAYOUNE",
-"BOUJDOUR",
-"TARFAYA",
-"ES-SEMARA",
-"OUED ED DAHAB",
-"AOUSSERD",
-"DAKHLA"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "17/2026",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma",
-"L'Oriental",
-"Fès-Meknès",
-"Rabat-Salé-Kénitra",
-"Béni Mellal-Khénifra",
-"Casablanca-Settat",
-"Marrakech-Safi",
-"Drâa-Tafilalet",
-"Souss-Massa",
-"Guelmim-Oued Noun",
-"Laâyoune-Sakia El Hamra",
-"Dakhla-Oued Ed-Dahab"
-],
-"reserved": false,
-"sectors": [
-"alimentation",
-"formation-evenementiel"
-],
-"slug": "ma-o4d-1049868-prestations-dhebergement-restauration-loccasion-evenements-reception-ceremonies",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1049868&orgAcronyme=o4d",
-"variant": "Non"
-},
-{
 "bond": 257400.0,
 "buyer": "SOCIETE MAROCAINE D'INGENIERIE TOURISTIQUE",
 "category": "Travaux",
@@ -34684,42 +33894,6 @@
 "slug": "ma-m8x-1050371-vente-encheres-publiques-vehicules-relevant-commune-tissint",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050371&orgAcronyme=m8x",
-"variant": "Non"
-},
-{
-"bond": 3500.0,
-"buyer": "Commune urbaine de TAN-TAN",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange / fournitures électriques (lampes, disjoncteurs, prises……..)"
-],
-"env_clauses": false,
-"estimate": 186000.0,
-"first_seen": "2026-10-16",
-"id": "ma-m8x-1050063",
-"object": "FOURNITURE DE MOTIFS LUMINEUX FESTIFS 2D GRAND FORMAT REPRESENTANT LES ARMOIRIES DU ROYAUME DU MAROC POUR LE COMPTE DE LA COMMUNE DE TAN-TAN.",
-"places": [
-"MAROC",
-"TAN-TAN"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "26/2026/CTT",
-"regions": [
-"Guelmim-Oued Noun"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"vehicules-transport"
-],
-"slug": "ma-m8x-1050063-fourniture-motifs-lumineux-festifs-2d-grand-format-representant-armoiries",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050063&orgAcronyme=m8x",
 "variant": "Non"
 },
 {
@@ -37492,42 +36666,6 @@
 "visit": "03/11/2026 10:00"
 },
 {
-"bond": 3000.0,
-"buyer": "WALI DE LA REGION FES-BOULMANE ET GOUVERNEUR PREFECTORAL FES JDID DAR DBIBAGH",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 152784.0,
-"first_seen": "2026-10-16",
-"id": "ma-g3h-1048593",
-"object": "Travaux d’aménagement et entretien des locaux au sein de la caserne 2°G.P.S.P : Bureaux des chefs de section, salle de coiffure et magasin.",
-"places": [
-"MAROC",
-"FES"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "21/BG/PF/2026",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-g3h-1048593-travaux-damenagement-entretien-locaux-sein-caserne-2g-p-s",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1048593&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
 "bond": 6500.0,
 "buyer": "GOUVERNEUR DE LA PROVINCE DE FIGUIG",
 "category": "Fournitures",
@@ -37764,41 +36902,6 @@
 "slug": "ma-g3h-1046814-acquisition-fauteuils-roulants-personnes-situation-dhandicap-niveau-province-tar",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046814&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 7500.0,
-"buyer": "Gouverneur de la Province de Tinghir",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Installation de postes de transformation et groupes électrogènes"
-],
-"env_clauses": false,
-"estimate": 384480.0,
-"first_seen": "2026-10-16",
-"id": "ma-g3h-1045860",
-"object": "TRAVAUX DE CREUSEMENT DE FORAGE ET EQUIPEMENT DE PUIT PAR DES PANNEAUX SOLAIRES COMMUNE TINGHIR PROVINCE TINGHIR.",
-"places": [
-"Préfecture de Tinghir"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-16",
-"reference": "26/INDH/2026",
-"regions": [
-"Drâa-Tafilalet"
-],
-"reserved": true,
-"sectors": [
-"eau-assainissement",
-"energie"
-],
-"slug": "ma-g3h-1045860-travaux-creusement-forage-equipement-puit-panneaux-solaires-commune-tinghir",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045860&orgAcronyme=g3h",
 "variant": "Non"
 },
 {
@@ -40021,29 +39124,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475552"
 },
 {
-"buyer": "COMMISSION NATIONALE DES TIPPEE",
-"category": "Services de consultants",
-"country": "Afrique de l'Ouest et du Centre (régional)",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-16",
-"id": "wb-op00475464",
-"method": "Individual Consultant Selection",
-"object": "Elaboration de la revue à mi-parcours du projet HISWACA au Gabon.",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P180085 – Harmonizing and Improving Statistics in West and Central Africa - Series of Projects Two (HISWACA -",
-"published": "2026-10-15",
-"reference": "GA-CN TIPPEE-571702-CS-INDV",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "wb-op00475464-elaboration-revue-mi-parcours-projet-hiswaca-gabon",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475464"
-},
-{
 "buyer": "DRC FIP Improved Foreted Landscape Management",
 "category": "Fournitures",
 "country": "RD Congo",
@@ -40328,39 +39408,6 @@
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043390&orgAcronyme=z9k",
 "variant": "Non"
-},
-{
-"buyer": "PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel technique, de lutte contre l’incendie et pièces de rechange / Matériel technique"
-],
-"env_clauses": false,
-"first_seen": "2026-10-15",
-"id": "ma-z7x-1049900",
-"lots": 2,
-"object": "Achat de matériel Technique et Audiovisuel destiné l’Ecole Supérieure de Technologie de Casablanca en deux lots (Programme digital).\nLot N° 1 : Achat de matériel technique pour la Plateforme IA\nLot N°2 : Achat de matériel audiovisuel (Smart Board).",
-"places": [
-"CASABLANCA"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-15",
-"reference": "52IUH2C/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-z7x-1049900-achat-materiel-technique-audiovisuel-destine-lecole-superieure-technologie-casab",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1049900&orgAcronyme=z7x",
-"visit": "Variante :"
 },
 {
 "buyer": "FACULTE DES SCIENCES DHAR EL MEHRAZ - FES",
@@ -48485,38 +47532,6 @@
 "slug": "ma-q9t-1049460-lachat-dhabillement-personnel-lhopital-universitaire-general-mohammed-vi-tanger",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1049460&orgAcronyme=q9t",
-"visit": "Variante :"
-},
-{
-"buyer": "GROUPEMENT SANITAIRE TERRITORIAL CASABLANCA - SETTAT",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Médicaments et produits pharmaceutiques et parapharmaceutiques"
-],
-"env_clauses": false,
-"first_seen": "2026-10-14",
-"id": "ma-q9t-1049401",
-"lots": 4,
-"object": "ACHAT DE PRODUITS PHARMACEUTIQUES SPECIFIQUES (MEDICAMENTS DE DIALYSE PERITONEALE) POUR LES BESOINS DE L ’HOPITAL UNIVERSITAIRE IBN ROCHD RELEVANT DU GROUPEMENT SANITAIRE TERRITORIAL CASABLANCA-SETTAT (4 lots)",
-"places": [
-"CASABLANCA"
-],
-"procedure": "Marché négocié avec publicité préalable - Phase 1",
-"published": "2026-10-14",
-"reference": "CV024/2026/GSTCS",
-"regions": [
-"Casablanca-Settat"
-],
-"sectors": [
-"sante"
-],
-"slug": "ma-q9t-1049401-achat-produits-pharmaceutiques-specifiques-medicaments-dialyse-peritoneale-besoi",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1049401&orgAcronyme=q9t",
 "visit": "Variante :"
 },
 {
@@ -62233,40 +61248,6 @@
 "variant": "Non"
 },
 {
-"bond": 9000.0,
-"buyer": "Commune urbaine de OUAD AMLIL",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Véhicules à moteur (automobiles, navires, avions….)"
-],
-"env_clauses": false,
-"estimate": 490000.0,
-"first_seen": "2026-10-13",
-"id": "ma-d0q-1047831",
-"object": "Acquisition d’une Ambulance équipée pour le compte de la Commune d’Ouad Amlil – Province de Taza -",
-"places": [
-"TAZA"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-13",
-"reference": "OA/06/2026",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"vehicules-transport"
-],
-"slug": "ma-d0q-1047831-acquisition-dune-ambulance-equipee-compte-commune-douad-amlil-province",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047831&orgAcronyme=d0q",
-"variant": "Non"
-},
-{
 "bond": 50000.0,
 "buyer": "Commune urbaine de LAAYOUNE",
 "category": "Travaux",
@@ -71367,29 +70348,6 @@
 "visit": "28/10/2026 11:00"
 },
 {
-"buyer": "CEMAC-CAR - COORDINATION OF TRANSPORT-TRANSIT FACILITY PROJECT",
-"category": "Services de consultants",
-"country": "Afrique centrale (régional)",
-"deadline": "2026-10-30T13:00",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-12",
-"id": "wb-op00474201",
-"method": "Individual Consultant Selection",
-"object": "Coordonnateur Adjoint - Recrutement d'un Coordonnateur Adjoint pour le Projet de Corridor Economique Bangui - Douala.",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P513683 – Douala-Bangui Economic Corridor Project",
-"published": "2026-10-09",
-"reference": "PCE-22/SC/IND/26",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "wb-op00474201-coordonnateur-adjoint-recrutement-coordonnateur-adjoint-projet-corridor-economiq",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00474201"
-},
-{
 "buyer": "Ministère des Finances",
 "category": "",
 "country": "Tunisie",
@@ -75796,41 +74754,6 @@
 "variant": "Non"
 },
 {
-"bond": 400000.0,
-"buyer": "SOCIETE AL OMRANE MARRAKECH - SAFI",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises traitées et enrobées à chaud"
-],
-"env_clauses": true,
-"estimate": 58854360.0,
-"first_seen": "2026-10-12",
-"id": "ma-j8k-1047911",
-"object": "TRAVAUX DES VOIRIES ET ASSAINISSEMENT DES EAUX PLUVIALES ET DES EAUX USÉES DU LOTISSEMENT DE LA ZONE INDUSTRIELLE ENNAKHIL – EXTENSION, SIS À LA COMMUNE D’EL KELAA DES SRAGHNA, PROVINCE D’EL KELAA DES SRAGHNA – TRANCHE I.",
-"places": [
-"EL KELAA DES SRAGHNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-09",
-"reference": "163/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"btp"
-],
-"slug": "ma-j8k-1047911-travaux-voiries-assainissement-eaux-pluviales-eaux-usees-lotissement-zone",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047911&orgAcronyme=j8k",
-"variant": "Non"
-},
-{
 "bond": 13500.0,
 "buyer": "AGENCE URBAINE D'AL HOCEIMA",
 "category": "Services",
@@ -79313,41 +78236,6 @@
 "variant": "Non"
 },
 {
-"bond": 19000.0,
-"buyer": "DIRECTION PROVINCIALE DE LA JUSTICE DE TETOUAN",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux de branchement électrique"
-],
-"env_clauses": false,
-"estimate": 971052.0,
-"first_seen": "2026-10-12",
-"id": "ma-t5y-1047752",
-"object": "TRAVAUX DE REHABILITATION ELECTRIQUE DU TRIBUNAL DE PREMIERE INSTANCE D’OUAZZANE",
-"places": [
-"OUEZZANE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "24/2026",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-t5y-1047752-travaux-rehabilitation-electrique-tribunal-premiere-instance-douazzane",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047752&orgAcronyme=t5y",
-"variant": "Non"
-},
-{
 "bond": 1000.0,
 "buyer": "Sous Direction Régionale auprès de la Cour d'Appel Marrakech",
 "category": "Services",
@@ -79811,45 +78699,6 @@
 "visit": "22/10/2026 10:30"
 },
 {
-"bond": 2800.0,
-"buyer": "Direction Regionale du Conseil Agricole de la Région de Beni Mellal Khenifra",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T09:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"env_clauses": false,
-"estimate": 145800.0,
-"first_seen": "2026-10-12",
-"id": "ma-q1s-1047688",
-"object": "Organisation des journées de sensibilisation au profit des agriculteurs de la Région de Béni Mellal-Khénifra dans le cadre du programme national des systèmes ingénieux du patrimoine agricole marocain « SIPAM », en lot unique.",
-"places": [
-"BENI MELLAL",
-"AZILAL",
-"FQUIH BEN SALAH",
-"KHENIFRA",
-"KHOURIBGA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "12/2026/DRCABK",
-"regions": [
-"Béni Mellal-Khénifra"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil",
-"agriculture"
-],
-"slug": "ma-q1s-1047688-organisation-journees-sensibilisation-profit-agriculteurs-region-beni-mellal-khe",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047688&orgAcronyme=q1s",
-"variant": "Non"
-},
-{
 "bond": 60000.0,
 "buyer": "AGENCE NATIONALE DE LA CONSERVATION FONCIERE, DU CADASTRE ET DE LA CARTOGRAPHIE",
 "category": "Travaux",
@@ -80131,39 +78980,6 @@
 "visit": "28/10/2026 10:00"
 },
 {
-"buyer": "DIRECTION PROVINCIALE D'AGRICULTURE DE BERRECHID",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel technique, de lutte contre l’incendie et pièces de rechange / Matériel technique"
-],
-"env_clauses": true,
-"first_seen": "2026-10-12",
-"id": "ma-q1s-1040916",
-"lots": 2,
-"object": "Achat de matériel technique pour la valorisation des produits de terroir au profit des coopératives agricoles opérant dans la zone d’action de la Direction Provinciale de l’Agriculture de Berrechid.\n- Lot 1 : Matériel de conditionnement de la menthe au Profit de la coopérative agricole Feuille Verte à la commune de Laghinimiyine , Province de Berrechid ;\n- Lot 2 : Matériel de valorisation des produits de terroir au profit de Quatre Coopératives agricoles aux communes de Had Soualem, Sahel Ouled Hriz et Lambarkiyine, Province de Berrechid.",
-"places": [
-"BERRECHID"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "08/2026/DPA/B",
-"regions": [
-"Casablanca-Settat"
-],
-"sectors": [
-"agriculture",
-"vehicules-transport"
-],
-"slug": "ma-q1s-1040916-achat-materiel-technique-valorisation-produits-terroir-profit-cooperatives-agric",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1040916&orgAcronyme=q1s",
-"visit": "Variante :"
-},
-{
 "buyer": "DIRECTEUR PROVINCIAL D'AGRICULTURE-TAN-TAN",
 "category": "Fournitures",
 "country": "Maroc",
@@ -80335,41 +79151,6 @@
 "variant": "Non"
 },
 {
-"bond": 250000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE DE YOUSSOUFIA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 12830670.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1047684",
-"object": "TRAVAUX DE CREATION DU LYCEE QUALIFIANT ANASS BNOU MALEK A LA CT JNAN BOUIH, RELEVANT DE LA DIRECTION PROVINCIALE DE YOUSSOUFIA/AREF-MARRAKECH SAFI.",
-"places": [
-"MAROC",
-"YOUSSOUFIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "41/2026/Y/INV",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1047684-travaux-creation-lycee-qualifiant-anass-bnou-malek-ct-jnan",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047684&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
 "buyer": "ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION CASABLANCA-SETTAT",
 "category": "Services",
 "country": "Maroc",
@@ -80499,41 +79280,6 @@
 "slug": "ma-p8x-1047652-controle-technique-suivi-travaux-construction-lycee-collegial-ouled-sebbah",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047652&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 250000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE ESSAOUIRA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"env_clauses": false,
-"estimate": 16960032.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1047522",
-"object": "TRAVAUX DE CONSTRUCTION DU LYCEE QUALIFIANT AVEC INTERNAT SALAH EDDINE AYOUBI A LA COMMUNE TERRITORIALE OUNAGHA RELEVANT DE LA DIRECTION PROVINCIALE D'ESSAOUIRA, AREF-MS",
-"places": [
-"ESSAOUIRA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "75/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"alimentation",
-"btp"
-],
-"slug": "ma-p8x-1047522-travaux-construction-lycee-qualifiant-avec-internat-salah-eddine-ayoubi",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047522&orgAcronyme=p8x",
 "variant": "Non"
 },
 {
@@ -80807,38 +79553,6 @@
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046736&orgAcronyme=p8x",
 "variant": "Non"
-},
-{
-"buyer": "Commune rurale de OULED FREJ",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"env_clauses": false,
-"first_seen": "2026-10-12",
-"id": "ma-p1v-1047749",
-"lots": 2,
-"object": "louer les dépendances du souk DES OULED FREJ suite a la loi n° 19-57 de la période allant du 01/01/2027 au 31/12/2027",
-"places": [
-"EL JADIDA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "05/2026/CTODFREJ",
-"regions": [
-"Casablanca-Settat"
-],
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "ma-p1v-1047749-louer-dependances-souk-ouled-frej-suite-loi-n-19",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047749&orgAcronyme=p1v",
-"visit": "Variante :"
 },
 {
 "bond": 105600.0,
@@ -81166,41 +79880,6 @@
 "visit": "29/10/2026 10:00"
 },
 {
-"bond": 13000.0,
-"buyer": "SOCIETE PORTNET SA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Logiciels utilitaires, middlewares, sécurités, messageries, collaboration et autres"
-],
-"env_clauses": false,
-"estimate": 657850.8,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1047508",
-"object": "La passation d’un marché pour la prestation de l'acquisition d'une solution de contrôle d'accès réseau (NAC – Network Access Control) de PORTNET S.A. En lot unique",
-"places": [
-"CASABLANCA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "21/Portnet/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-o8p-1047508-passation-dun-marche-prestation-acquisition-solution-controle-acces-reseau",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047508&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
 "bond": 1600000.0,
 "buyer": "OFFICE NATIONAL DES AEROPORTS",
 "category": "Travaux",
@@ -81513,182 +80192,6 @@
 "variant": "Non"
 },
 {
-"bond": 3000.0,
-"buyer": "AGENCE NATIONALE DES PORTS/ DIRECTION DU PORT DE SAFI ET REGION",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel technique, de lutte contre l’incendie et pièces de rechange / Matériel technique"
-],
-"env_clauses": false,
-"estimate": 240000.0,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1047252",
-"object": "FOURNITURE ET INSTALLATION DES ÉQUIPEMENTS DE SÉCURITÉ AU PORT D’ESSAOUIRA",
-"places": [
-"MAROC",
-"ESSAOUIRA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "53/AOON/DPSR/ANP/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"vehicules-transport"
-],
-"slug": "ma-o8p-1047252-fourniture-installation-equipements-securite-port-dessaouira",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047252&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
-"bond": 108000.0,
-"buyer": "AGENCE NATIONALE DES PORTS/ DIRECTION DU PORT MOHAMMEDIA ET REGION",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Pose de conduites d'eau potable"
-],
-"env_clauses": false,
-"estimate": 5400000.0,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1047250",
-"object": "TRAVAUX DE MISE A NIVEAU DU RESEAU D’EAU POTABLE ET D’INCENDIE\nAU PORT DE MOHAMMEDIA",
-"places": [
-"MOHAMMADIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "22/AOO/DPMR/ANP/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"btp"
-],
-"slug": "ma-o8p-1047250-travaux-mise-niveau-reseau-deau-potable-dincendie-port-mohammedia",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047250&orgAcronyme=o8p",
-"variant": "Non",
-"visit": "23/10/2026 10:00"
-},
-{
-"bond": 31305.0,
-"buyer": "SOCIETE NATIONALE DES TRANSPORTS ET DE LA LOGISTIQUE",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"env_clauses": false,
-"estimate": 2087040.0,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1047249",
-"object": "Travaux de mise à niveau de la signalétique des locaux SNTL, en lot unique",
-"places": [
-"TANGER-ASSILAH",
-"TETOUAN",
-"OUJDA-ANGAD",
-"NADOR",
-"FES",
-"MEKNES",
-"RABAT",
-"SALE",
-"KENITRA",
-"BENI MELLAL",
-"CASABLANCA",
-"MOHAMMADIA",
-"EL JADIDA",
-"MARRAKECH",
-"SAFI",
-"ERRACHIDIA",
-"OUARZAZATE",
-"AGADIR IDA OU TANANE",
-"GUELMIM",
-"LAAYOUNE",
-"DAKHLA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "42/SNTL/2026",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma",
-"L'Oriental",
-"Fès-Meknès",
-"Rabat-Salé-Kénitra",
-"Béni Mellal-Khénifra",
-"Casablanca-Settat",
-"Marrakech-Safi",
-"Drâa-Tafilalet",
-"Souss-Massa",
-"Guelmim-Oued Noun",
-"Laâyoune-Sakia El Hamra",
-"Dakhla-Oued Ed-Dahab"
-],
-"reserved": false,
-"sectors": [
-"formation-evenementiel",
-"btp"
-],
-"slug": "ma-o8p-1047249-travaux-mise-niveau-signaletique-locaux-sntl",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047249&orgAcronyme=o8p",
-"variant": "Non",
-"visit": "19/10/2026 10:00"
-},
-{
-"bond": 150000.0,
-"buyer": "AGENCE NATIONALE DES PORTS/ DIRECTION DU PORT MOHAMMEDIA ET REGION",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
-],
-"env_clauses": false,
-"estimate": 7538918.4,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1047232",
-"object": "GARDIENNAGE DES BATIMENTS ADMINISTRATIFS DE L’ANP, DES ESPACES ET ZONES NON CONCEDEES ET GESTION DU SYSTEME DE CONTROLE D’ACCES AUX PORTS DE MOHAMMEDIA ET SABLES D’OR.",
-"places": [
-"SKHIRATE-TEMARA",
-"MOHAMMADIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "33/AOO/DPMR/ANP/2026",
-"regions": [
-"Rabat-Salé-Kénitra",
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-o8p-1047232-gardiennage-batiments-administratifs-lanp-espaces-zones-non-concedees-gestion",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047232&orgAcronyme=o8p",
-"variant": "Non",
-"visit": "23/10/2026 10:00"
-},
-{
 "bond": 248000.0,
 "buyer": "AGENCE NATIONALE DES PORTS",
 "category": "Services",
@@ -81923,39 +80426,6 @@
 "variant": "Non"
 },
 {
-"bond": 43000.0,
-"buyer": "AGENCE MAROCAINE DE DEVELOPPEMENT DES INVESTISSEMENTS ET DES EXPORTATIONS",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation événementiel, d’organisation de manifestations"
-],
-"env_clauses": false,
-"estimate": 2165340.0,
-"first_seen": "2026-10-12",
-"id": "ma-m1w-1047296",
-"object": "L'organisation d’une mission BtoB au profit de l’AMDIE à l’international",
-"places": [
-"ALLEMAGNE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "40/AMDIE/2026",
-"regions": [],
-"reserved": false,
-"sectors": [
-"alimentation",
-"formation-evenementiel"
-],
-"slug": "ma-m1w-1047296-organisation-dune-mission-btob-profit-lamdie-linternational",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047296&orgAcronyme=m1w",
-"variant": "Non"
-},
-{
 "bond": 80000.0,
 "buyer": "POSTE MAROC",
 "category": "Services",
@@ -81988,41 +80458,6 @@
 "slug": "ma-m1w-1047235-acquisition-mise-place-maintenance-dun-progiciel-gestion-ressources-humaines",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047235&orgAcronyme=m1w",
-"variant": "Non"
-},
-{
-"bond": 7000.0,
-"buyer": "INSTITUT MAROCAIN DE NORMALISATION",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"env_clauses": false,
-"estimate": 388520.0,
-"first_seen": "2026-10-12",
-"id": "ma-m1w-1046694",
-"object": "Service de restauration pour les bénéficiaires des formations et autres événements organisés par l’IMANOR",
-"places": [
-"RABAT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "03/IMANOR/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"alimentation",
-"formation-evenementiel"
-],
-"slug": "ma-m1w-1046694-service-restauration-beneficiaires-formations-autres-evenements-organises-limano",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046694&orgAcronyme=m1w",
 "variant": "Non"
 },
 {
@@ -82196,42 +80631,6 @@
 "slug": "ma-j8k-1047671-travaux-construction-dune-zone-dactivite-artisanale-sise-commune-sefrou",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047671&orgAcronyme=j8k",
-"variant": "Non"
-},
-{
-"bond": 11000.0,
-"buyer": "SOCIETE AL OMRANE CASABLANCA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux de bétonnage et de dallage de trottoirs"
-],
-"env_clauses": true,
-"estimate": 686664.0,
-"first_seen": "2026-10-12",
-"id": "ma-j8k-1047554",
-"object": "TRAVAUX DE DALLAGE DE LA PLATEFORME MARCHANDS LEGUMES « CENTRE SOCIO ECONOMIQUE » SIS A LA COMMUNE DE BENSLIMANE EN MOD POUR LE COMPTE DE LA COMMUNE.",
-"places": [
-"MAROC",
-"BENSLIMANE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "94/26",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"alimentation",
-"btp"
-],
-"slug": "ma-j8k-1047554-travaux-dallage-plateforme-marchands-legumes-centre-socio-economique-sis",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047554&orgAcronyme=j8k",
 "variant": "Non"
 },
 {
@@ -82437,109 +80836,6 @@
 "slug": "ma-j8k-1047225-travaux-damenagement-ruelles-alentours-lotissement-alizdihar-commune-meknes-pref",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047225&orgAcronyme=j8k",
-"variant": "Non"
-},
-{
-"bond": 45000.0,
-"buyer": "FONDATION MOHAMMED VI POUR LES OEUVRES SOCIALES DU PERSONNEL DE LA SURETE NATIONALE",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Produits alimentaires, d’élevage, de la pêche, d’agriculture, d’horticulture et pépinière / Produits alimentaires pour usage humain"
-],
-"env_clauses": false,
-"estimate": 2337240.0,
-"first_seen": "2026-10-12",
-"id": "ma-j4k-1047260",
-"object": "L’achat de produits alimentaires au profit des buvettes situées au siège de la DGSN",
-"places": [
-"RABAT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "07/2026/FMSN",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"agriculture",
-"alimentation"
-],
-"slug": "ma-j4k-1047260-lachat-produits-alimentaires-profit-buvettes-situees-siege-dgsn",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047260&orgAcronyme=j4k",
-"variant": "Non"
-},
-{
-"bond": 26000.0,
-"buyer": "FONDATION MOHAMMED VI POUR LES OEUVRES SOCIALES DU PERSONNEL DE LA SURETE NATIONALE",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel et articles de sport, médailles, effigies et drapeaux / Matériel de sport"
-],
-"env_clauses": false,
-"estimate": 1315932.0,
-"first_seen": "2026-10-12",
-"id": "ma-j4k-1047240",
-"object": "L’achat de matériel de sport professionnel destiné à la salle de sport relevant du DP MEDIOUNA",
-"places": [
-"MEDIOUNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "06/2026/FMSN",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "ma-j4k-1047240-lachat-materiel-sport-professionnel-destine-salle-sport-relevant-dp",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047240&orgAcronyme=j4k",
-"variant": "Non"
-},
-{
-"bond": 40000.0,
-"buyer": "FONDATION MOHAMMED VI POUR LES OEUVRES SOCIALES DU PERSONNEL DE LA SURETE NATIONALE",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T09:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel et articles de sport, médailles, effigies et drapeaux / Matériel de sport"
-],
-"env_clauses": false,
-"estimate": 2079130.8,
-"first_seen": "2026-10-12",
-"id": "ma-j4k-1047233",
-"object": "L’achat de matériel de sport professionnel destiné à la salle de sport relevant de la Préfecture de Police d’Oujda",
-"places": [
-"OUJDA-ANGAD"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "05/2026/FMSN",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "ma-j4k-1047233-lachat-materiel-sport-professionnel-destine-salle-sport-relevant-prefecture",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047233&orgAcronyme=j4k",
 "variant": "Non"
 },
 {
@@ -82986,41 +81282,6 @@
 "variant": "Non"
 },
 {
-"bond": 250000.0,
-"buyer": "RABAT REGION AMENAGEMENT",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux des structures de chaussées en enrobé à froid, grave émulsion ou grave ciment"
-],
-"env_clauses": true,
-"estimate": 18182372.4,
-"first_seen": "2026-10-12",
-"id": "ma-g8e-1047719",
-"object": "TRAVAUX DE RÉALISATION D'UNE EXTENSION DE LA PLATEFORME\nAGROALIMENTAIRE DE RABAT Lot 2– TRAVAUX DE VOIRIE ET RESEAUX DIVERS",
-"places": [
-"RABAT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "A155/RRA/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"alimentation",
-"btp"
-],
-"slug": "ma-g8e-1047719-travaux-realisation-extension-plateforme-agroalimentaire-rabat-2-travaux-voirie",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047719&orgAcronyme=g8e",
-"variant": "Non"
-},
-{
 "buyer": "DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT",
 "category": "Fournitures",
 "country": "Maroc",
@@ -83215,42 +81476,6 @@
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047686&orgAcronyme=g3h",
 "variant": "Non",
 "visit": "21/10/2026 10:15"
-},
-{
-"bond": 115000.0,
-"buyer": "AGENCE POUR L'AMENAGEMENT DE LA VALLE DU BOUREGREG",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Aménagement de jardins, d'espaces verts / Aménagement d'espaces verts et jardins et apports de terres végétales"
-],
-"env_clauses": false,
-"estimate": 5761311.6,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1047629",
-"object": "travaux d’aménagement paysager du TPC de la rocade urbaine N°2",
-"places": [
-"RABAT",
-"SALE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "46/AO/BOUREGREG/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-g3h-1047629-travaux-damenagement-paysager-tpc-rocade-urbaine-n2",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047629&orgAcronyme=g3h",
-"variant": "Non"
 },
 {
 "bond": 36000.0,
@@ -83716,40 +81941,6 @@
 "variant": "Oui"
 },
 {
-"bond": 19000.0,
-"buyer": "SOCIETE RABAT ANIMATION ET DEVELOPPEMENT SDL",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Effets d’habillement et accessoires / Vêtements professionnels"
-],
-"env_clauses": false,
-"estimate": 1929600.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046916",
-"object": "FOURNITURE D’ÉQUIPEMENTS ET D'ARTICLES DE SPORT POUR LA 3ème EDITION DE L’ÉVÉNEMENT ‘’RABAT JEUNESSE’’",
-"places": [
-"RABAT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "25/SRAD/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"formation-evenementiel"
-],
-"slug": "ma-g3h-1046916-fourniture-dequipements-articles-sport-3eme-edition-levenement-rabat-jeunesse",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046916&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
 "buyer": "WALI DE LA REGION DE BENIMELLAL KHENIFRA ET GOUVERNEUR DE LA PROVINCE DE BENI MELLAL",
 "category": "Fournitures",
 "country": "Maroc",
@@ -83920,74 +82111,6 @@
 "slug": "ma-g3h-1044325-lachat-dequipements-trois-salles-informatique-niveau-dar-talib-taliba",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044325&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 19000.0,
-"buyer": "GOUVERNEUR DE LA PROVINCE D'IFRANE",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T12:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Pistes"
-],
-"env_clauses": false,
-"estimate": 1365480.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1044097",
-"object": "TRAVAUX D’AMENAGEMENT DE LA PISTE AIT BEN OMAR - AIT HSEIN VERS RP7209 A LA COMMUNE DE SIDI EL MAKHFI - PROVINCE D'IFRANE",
-"places": [
-"Province d'Ifrane"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "29/2026/INDH",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-g3h-1044097-travaux-damenagement-piste-ait-ben-omar-ait-hsein-vers",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044097&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 15000.0,
-"buyer": "GOUVERNEUR DE LA PROVINCE D'IFRANE",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Pistes"
-],
-"env_clauses": false,
-"estimate": 988284.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1043259",
-"object": "Travaux d'aménagement de la piste Isoual sur 2.2Km à la commune d'Oued Ifrane \"PROVINCE D’IFRANE\".",
-"places": [
-"Province d'Ifrane"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "28/2026/INDH",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-g3h-1043259-travaux-amenagement-piste-isoual-2-2km-commune-oued-ifrane",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043259&orgAcronyme=g3h",
 "variant": "Non"
 },
 {
@@ -84305,109 +82428,6 @@
 "variant": "Non"
 },
 {
-"bond": 50000.0,
-"buyer": "AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION FES-MEKNES",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers"
-],
-"env_clauses": false,
-"estimate": 3443040.0,
-"first_seen": "2026-10-12",
-"id": "ma-e5w-1047638",
-"object": "ALIMENTATION EN EAU POTABLE DES DOUARS RELEVANT DES COMMUNES BENI FRASSEN ET MEKNASSA CHARKIA, RELEVANT DE LA PROVINCE DE TAZA, REGION FES-MEKNES\nTRANCHE III : EQUIPEMENT\n-En lot unique-",
-"places": [
-"TAZA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "101/AREPFM/2026",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"alimentation"
-],
-"slug": "ma-e5w-1047638-alimentation-eau-potable-douars-relevant-communes-beni-frassen-meknassa",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047638&orgAcronyme=e5w",
-"variant": "Non"
-},
-{
-"bond": 100000.0,
-"buyer": "AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION FES-MEKNES",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T12:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Terrassements / Terrassements routiers"
-],
-"env_clauses": false,
-"estimate": 7959354.0,
-"first_seen": "2026-10-12",
-"id": "ma-e5w-1047614",
-"object": "TRAVAUX DE CONSTRUCTION DES PISTES RELEVANT DE LA PROVINCE D’IFRANE, RÉGION FÈS-MEKNÈS - EN LOT UNIQUE -:\n-LA PISTE FALIMOUN RELIANT LA RN8 ET AÏT YAHYA OUAALA, A LA COMMUNE DE TIGRIGRA ;\n-LA PISTE RELIANT LA RR712 ET L’ECOLE TAMRA, A LA COMMUNE DE TIGRIGRA ;\n-LA PISTE RELIANT TIZI OUGHMARINE ET SIDI RACHED, A LA COMMUNE DE BEN SMIM",
-"places": [
-"IFRANE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "99/AREPFM/2026",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": true,
-"sectors": [
-"btp"
-],
-"slug": "ma-e5w-1047614-travaux-construction-pistes-relevant-province-difrane-region-fes-meknes",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047614&orgAcronyme=e5w",
-"variant": "Non"
-},
-{
-"bond": 130000.0,
-"buyer": "AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION FES-MEKNES",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 10963446.0,
-"first_seen": "2026-10-12",
-"id": "ma-e5w-1047586",
-"object": "TRAVAUX DE CONSTRUCTION D'UNE SALLE COUVERTE A LA COMMUNE DE GUIGOU PROVINCE\nDE BOULEMANE REGION DE FES MEKNES -EN LOT UNIQUE.",
-"places": [
-"BOULEMANE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "98/AREPFM/2026",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-e5w-1047586-travaux-construction-salle-couverte-commune-guigou-province-boulemane-region",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047586&orgAcronyme=e5w",
-"variant": "Non"
-},
-{
 "bond": 80000.0,
 "buyer": "Arrondissement de EL MARINIYINE",
 "category": "Travaux",
@@ -84719,83 +82739,6 @@
 "slug": "ma-d0q-1047271-laffermage-souk-hebdomadaire-tafrant-province-taounate-gestion-2027",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047271&orgAcronyme=d0q",
-"variant": "Non"
-},
-{
-"bond": 56000.0,
-"buyer": "Province de TAOUNATE",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement"
-],
-"env_clauses": false,
-"estimate": 2817612.0,
-"first_seen": "2026-10-12",
-"id": "ma-d0q-1046448",
-"object": "Travaux d'aménagement des chemins vicinaux et pistes rurales aux communes de : Sidi M'hamed Belehcen, Sidi El Abed et Messassa, Oued Jemâa, Bsabsa et Ras El Oued - Province de Taounate.",
-"places": [
-"TAOUNATE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "05/CPT/PT/2026",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-d0q-1046448-travaux-amenagement-chemins-vicinaux-pistes-rurales-communes-sidi-m",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046448&orgAcronyme=d0q",
-"variant": "Non"
-},
-{
-"bond": 11319.0,
-"buyer": "SOCIETE CASABLANCA BAÏA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Effets d’habillement et accessoires / Vêtements professionnels"
-],
-"env_clauses": false,
-"estimate": 565920.0,
-"first_seen": "2026-10-12",
-"id": "ma-a1z-1047627",
-"object": "ACHAT DE PETIT MATÉRIEL ET ARTICLES D’HABILLEMENT POUR LES ACTIVITES D’HYGIENE ET DE LA LUTTE CONTRE LES ANIMAUX ERRANTS POUR LE COMPTE DE LA COMMUNE DE CASABLANCA",
-"places": [
-"CASABLANCA",
-"MOHAMMADIA",
-"EL JADIDA",
-"NOUACEUR",
-"MEDIOUNA",
-"BENSLIMANE",
-"BERRECHID",
-"SETTAT",
-"SIDI BENNOUR"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-08",
-"reference": "AO/CB/19/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"services-generaux",
-"fournitures-mobilier"
-],
-"slug": "ma-a1z-1047627-achat-petit-materiel-articles-dhabillement-activites-dhygiene-lutte-contre",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047627&orgAcronyme=a1z",
 "variant": "Non"
 },
 {
@@ -85258,75 +83201,6 @@
 "variant": "Non"
 },
 {
-"bond": 2000.0,
-"buyer": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS BENI MELLAL - KHENIFRA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Etudes d’ingénierie / Etude d’avant-projet, d’indentification, et de recueil des données"
-],
-"env_clauses": false,
-"estimate": 108000.0,
-"first_seen": "2026-10-12",
-"id": "ma-w7t-1046779",
-"object": "La réalisation des études techniques cadastrales en vue de la mise à jour des dossiers techniques cadastraux en satisfaction des rejets issus des opérations de recollement de bornage, pour l’aboutissement de la procédure d’immatriculation des cantons forestiers dénommés : Ighboula, Aghenbou (Forêt d’Ait Daoud Ou Ali), Bouaissa et Ilots (Forêt d’Ait Atta), Khiar (Forêt d’Ait Amazigh), Tamanart et Chitou (Forêt d’Ait Isha du Nord), relevant du territoire de la Direction Provinciale de l’Agence Nationale des Eaux et Forêts d’Azilal, Province d’Azilal. (Lot unique).",
-"places": [
-"AZILAL"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "78/2026/DRANEFBMK",
-"regions": [
-"Béni Mellal-Khénifra"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil",
-"agriculture"
-],
-"slug": "ma-w7t-1046779-realisation-etudes-techniques-cadastrales-vue-mise-jour-dossiers-techniques",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046779&orgAcronyme=w7t",
-"variant": "Non"
-},
-{
-"bond": 15000.0,
-"buyer": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE TANGER TETOUAN ET AL HOCEIMA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T12:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
-],
-"env_clauses": false,
-"estimate": 795810.96,
-"first_seen": "2026-10-12",
-"id": "ma-w7t-1046760",
-"object": "La réalisation des prestations relatives à la surveillance et le gardiennage des forêts urbaines et périurbaines relevant de la Direction Provinciale de l’Agence Nationale des Eaux et forêts de Larache, province de Larache (lot unique).",
-"places": [
-"LARACHE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "19/2026/DPANEF/LA",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"agriculture"
-],
-"slug": "ma-w7t-1046760-realisation-prestations-relatives-surveillance-gardiennage-forets-urbaines-periu",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046760&orgAcronyme=w7t",
-"variant": "Non"
-},
-{
 "buyer": "FONDATION MOHAMMED VI POUR LA PROMOTION DES OEUVRES SOCIALES DE L'EDUCATION-FORMATION",
 "category": "Fournitures",
 "country": "Maroc",
@@ -85355,84 +83229,6 @@
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046744&orgAcronyme=u9g",
 "visit": "Variante :"
-},
-{
-"bond": 9000.0,
-"buyer": "DIRECTION PROVINCIALE DE LA JUSTICE FES",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"env_clauses": false,
-"estimate": 480000.0,
-"first_seen": "2026-10-12",
-"id": "ma-t5y-1044377",
-"object": "l’Acquisition, l’installation et la mise en service des serveurs au profit des tribunaux de la circonscription judiciaire de Fès, en lot unique.",
-"places": [
-"Préfecture de Fès Medina",
-"Province de Boulemane",
-"Wilaya de Fès Jedid Dar Dbibagh",
-"Province de Sefrou",
-"Préfecture de Zouagha Moulay Yacoub"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "35/2026/324",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": true,
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-t5y-1044377-lacquisition-linstallation-mise-service-serveurs-profit-tribunaux-circonscriptio",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044377&orgAcronyme=t5y",
-"variant": "Non"
-},
-{
-"bond": 39960.0,
-"buyer": "DIRECTION PROVINCIALE DE LA JUSTICE FES",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges"
-],
-"env_clauses": false,
-"estimate": 1998000.0,
-"first_seen": "2026-10-12",
-"id": "ma-t5y-1044013",
-"object": "L'acquisition, l’installation et la mise en service du système de téléphonie IP pour le compte des tribunaux de relevant de la circonscription judiciaire de Fès (En lot unique).",
-"places": [
-"Préfecture de Fès Medina",
-"Province de Boulemane",
-"Wilaya de Fès Jedid Dar Dbibagh",
-"Province de Sefrou",
-"Préfecture de Zouagha Moulay Yacoub"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "34/2026/324",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-t5y-1044013-acquisition-linstallation-mise-service-systeme-telephonie-ip-compte-tribunaux",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044013&orgAcronyme=t5y",
-"variant": "Non"
 },
 {
 "bond": 7000.0,
@@ -85649,47 +83445,6 @@
 "variant": "Non"
 },
 {
-"bond": 8000.0,
-"buyer": "Direction Regionale de l'Office National du Conseil Agricole de Rabat-Sale-Kénitra",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et nettoyage des bâtiments administratifs"
-],
-"env_clauses": false,
-"estimate": 436800.0,
-"first_seen": "2026-10-12",
-"id": "ma-q1s-1046892",
-"object": "Prestations d’entretien et de nettoyage des locaux administratifs des structures rattachées à la Direction Régionale du Conseil Agricole de la Région de Rabat-Salé-Kenitra, en lot unique.",
-"places": [
-"RABAT",
-"SALE",
-"SKHIRATE-TEMARA",
-"KENITRA",
-"KHEMISSET",
-"SIDI KACEM",
-"SIDI SLIMANE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "10/2026/DRCARSK",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": true,
-"sectors": [
-"etudes-conseil",
-"agriculture"
-],
-"slug": "ma-q1s-1046892-prestations-dentretien-nettoyage-locaux-administratifs-structures-rattachees-dir",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046892&orgAcronyme=q1s",
-"variant": "Non"
-},
-{
 "bond": 54200.0,
 "buyer": "DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE GUERCIF",
 "category": "Travaux",
@@ -85859,40 +83614,6 @@
 "variant": "Non"
 },
 {
-"bond": 180000.0,
-"buyer": "ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DE L'ORIENTAL",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 9120000.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046781",
-"object": "TRAVAUX DE CONSTRUCTION DU COLLEGE CHARIF MOHAMED AMAZIANE A LA CU MIDAR RELEVANT DE LA DIRECTION PROVINCIALE DE DRIOUECH",
-"places": [
-"DRIOUCH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "100/2026",
-"regions": [
-"L'Oriental"
-],
-"reserved": true,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1046781-travaux-construction-college-charif-mohamed-amaziane-cu-midar-relevant",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046781&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
 "buyer": "ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION RABAT-SALE- KENITRA",
 "category": "Services",
 "country": "Maroc",
@@ -85923,40 +83644,6 @@
 "slug": "ma-p8x-1046770-reception-fonds-fouilles-controle-qualite-materiaux-suivi-travaux-construction",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046770&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 130000.0,
-"buyer": "ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION DE L'ORIENTAL",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T09:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 6528859.2,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046759",
-"object": "TRAVAUX DE CONSTRUCTION DE L’ECOLE EL IRFANE A LA CR OUERDANA RELEVANT DE LA DIRECTION PROVINCIALE DE DRIOUECH",
-"places": [
-"DRIOUCH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "99/2026",
-"regions": [
-"L'Oriental"
-],
-"reserved": true,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1046759-travaux-construction-lecole-el-irfane-cr-ouerdana-relevant-direction",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046759&orgAcronyme=p8x",
 "variant": "Non"
 },
 {
@@ -85992,39 +83679,6 @@
 "slug": "ma-p8x-1046748-lachat-fournitures-bureau-reprographie-dinformatiques-profit-etablissements-lens",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046748&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T14:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services architecturales et topographiques"
-],
-"env_clauses": false,
-"estimate": 3379166.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046681",
-"object": "Consultation architecturale et suivi des travaux d’extension des écoles et la mise à niveau de l’unité scolaire Dar Homrane, Province Fahs Anjra",
-"places": [
-"FAHS-ANJRA"
-],
-"procedure": "Consultation architecturale ouverte simplifiée",
-"published": "2026-10-07",
-"reference": "03/CA/26/FA",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil"
-],
-"slug": "ma-p8x-1046681-consultation-architecturale-suivi-travaux-dextension-ecoles-mise-niveau-lunite",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046681&orgAcronyme=p8x",
 "variant": "Non"
 },
 {
@@ -86132,74 +83786,6 @@
 "variant": "Non"
 },
 {
-"bond": 10000.0,
-"buyer": "AGENCE NATIONALE DES EQUIPEMENTS PUBLICS",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services courants / Formation du personnel"
-],
-"env_clauses": true,
-"estimate": 744000.0,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1047201",
-"object": "La réalisation d’un cycle de formation sur le bâtiment durable destiné aux collaborateurs de l’Agence Nationale des Équipements Publics (ANEP)",
-"places": [
-"RABAT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "18/2026/ANEP",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"formation-evenementiel"
-],
-"slug": "ma-o8p-1047201-realisation-dun-cycle-formation-batiment-durable-destine-collaborateurs-lagence",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047201&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
-"bond": 28000.0,
-"buyer": "AGENCE NATIONALE DES EQUIPEMENTS PUBLICS",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services courants / Gestion des archives"
-],
-"env_clauses": false,
-"estimate": 1428000.0,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1047200",
-"object": "Assainissement et gestion physique des archives de l’Agence Nationale des Équipements Publics",
-"places": [
-"RABAT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "17/2026/ANEP",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement"
-],
-"slug": "ma-o8p-1047200-assainissement-gestion-physique-archives-lagence-nationale-equipements-publics",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047200&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
 "bond": 4000.0,
 "buyer": "DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL",
 "category": "Services",
@@ -86265,40 +83851,6 @@
 "slug": "ma-o8p-1047185-realisation-essais-controle-suivi-qualite-travaux-construction-route-non",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047185&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
-"bond": 4800.0,
-"buyer": "DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services architecturales et topographiques / Prestation de topographie et bathymétrie"
-],
-"env_clauses": false,
-"estimate": 247200.0,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1047141",
-"object": "Contrôle Extérieur Topographique des Travaux d’élargissement et de renforcement de la RR302 reliant Iminifri à Ait Blal du PK23+503 au PK40+883 dans la Province d’Azilal.",
-"places": [
-"AZILAL"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "47/2026",
-"regions": [
-"Béni Mellal-Khénifra"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil"
-],
-"slug": "ma-o8p-1047141-controle-exterieur-topographique-travaux-delargissement-renforcement-rr302-relia",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047141&orgAcronyme=o8p",
 "variant": "Non"
 },
 {
@@ -86472,43 +84024,6 @@
 "variant": "Non"
 },
 {
-"bond": 38000.0,
-"buyer": "AGENCE NATIONALE DES PORTS/ DIRECTION DU PORT DE SAFI ET REGION",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’installation / Travaux d’installation d’équipements de contrôle d'accès"
-],
-"env_clauses": false,
-"estimate": 1999980.0,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1046724",
-"object": "TRAVAUX D`INSTALLATION DES ÉQUIPEMENTS RÉSEAUX TELEINFORMATIQUES AUX BÂTIMENTS ADMINISTARATIF ET CAPITAINERIE DU NOUVEAU PORT DE SAFI",
-"places": [
-"MAROC",
-"SAFI"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "51/AOON/DPSR/ANP/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"btp"
-],
-"slug": "ma-o8p-1046724-travaux-installation-equipements-reseaux-teleinformatiques-batiments-administara",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046724&orgAcronyme=o8p",
-"variant": "Non",
-"visit": "22/10/2026 11:00"
-},
-{
 "bond": 36000.0,
 "buyer": "AGENCE NATIONALE DES PORTS/ DIRECTION DU PORT D'AGADIR ET REGION",
 "category": "Services",
@@ -86645,40 +84160,6 @@
 "variant": "Non"
 },
 {
-"bond": 420000.0,
-"buyer": "DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A BENSLIMANE",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises non traitées et enduits superficiels"
-],
-"env_clauses": false,
-"estimate": 27537022.8,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1045485",
-"object": "Travaux d’élargissement et de renforcement de la RP 3334 du PK 5+600 au PK 19+222 -Province de Benslimane-",
-"places": [
-"BENSLIMANE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "16/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-o8p-1045485-travaux-delargissement-renforcement-rp-3334-pk-5-600-pk",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045485&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
 "bond": 7500.0,
 "buyer": "LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SEFROU",
 "category": "Services",
@@ -86711,40 +84192,6 @@
 "slug": "ma-o8p-1043395-realisation-essais-controle-suivi-qualite-travaux-reconstruction-dun-ouvrage",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043395&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
-"bond": 450000.0,
-"buyer": "DIRECTEUR PROVINCIAL DE L'EQUIPEMENT A EL JADIDA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Terrassements / Terrassements routiers"
-],
-"env_clauses": false,
-"estimate": 31984821.12,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1042984",
-"object": "Travaux d’élargissement et de renforcement de la RN1 du PK 480+800 au PK 485+600\n- Province d’El Jadida -",
-"places": [
-"EL JADIDA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "37/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-o8p-1042984-travaux-delargissement-renforcement-rn1-pk-480-800-pk-485",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1042984&orgAcronyme=o8p",
 "variant": "Non"
 },
 {
@@ -86886,77 +84333,6 @@
 "variant": "Non"
 },
 {
-"bond": 15000.0,
-"buyer": "SOCIETE AL OMRANE CASABLANCA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Ouvrages d'assainissement"
-],
-"env_clauses": true,
-"estimate": 946332.0,
-"first_seen": "2026-10-12",
-"id": "ma-j8k-1046687",
-"object": "TRAVAUX D'ACHEVEMENT DE LA STATION DE REFOULEMENT ET DU BASSIN DE RETENTION : INTERCEPTION DES EAUX PARASITES ET VOIE D’ACCES - OPERATION RIAD AL OMRANE - COMMUNE SIDI HAJJAJ OUED HASSAR - PROVINCE MEDIOUNA.",
-"places": [
-"MAROC",
-"MEDIOUNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "96/26",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": true,
-"sectors": [
-"eau-assainissement",
-"btp"
-],
-"slug": "ma-j8k-1046687-travaux-achevement-station-refoulement-bassin-retention-interception-eaux-parasi",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046687&orgAcronyme=j8k",
-"variant": "Non"
-},
-{
-"bond": 180000.0,
-"buyer": "SOCIETE DE DEVELOPPEMENT LOCAL MARRAKECH MOBILITY SA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux de signalisation de la route et des voiries"
-],
-"env_clauses": false,
-"estimate": 12000000.0,
-"first_seen": "2026-10-12",
-"id": "ma-j0w-1047188",
-"object": "CONVENTION DE PARTENARIAT POUR L’AMÉLIORATION DE LA SÉCURITÉ ROUTIÈRE À LA VILLE DE MARRAKECH : 2025–2028- Réalisation des travaux de la signalisation routière horizontale et verticale lot 3.",
-"places": [
-"MAROC",
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "AO.41/MM/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-j0w-1047188-convention-partenariat-lamelioration-securite-routiere-ville-marrakech-20252028",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047188&orgAcronyme=j0w",
-"variant": "Non"
-},
-{
 "bond": 90000.0,
 "buyer": "Commune TAOULOUKOULT",
 "category": "Travaux",
@@ -87057,76 +84433,6 @@
 "slug": "ma-i1t-1047198-autorisation-occupation-temporaire-abattoir-communale-sidi-bousber-qui-appartien",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047198&orgAcronyme=i1t",
-"variant": "Non"
-},
-{
-"bond": 70000.0,
-"buyer": "Commune urbaine de MEHDYA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Construction d'ouvrages d'art / Ouvrages d'art en béton armé ou compacté au rouleau, en acier et maçonnerie"
-],
-"env_clauses": false,
-"estimate": 3520382.95,
-"first_seen": "2026-10-12",
-"id": "ma-i1t-1044695",
-"object": "Construction et aménagement d’un espace pour réorganisation des marchands ambulant à la commune de mehdya.",
-"places": [
-"KENITRA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "25/2026/CM",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"formation-evenementiel",
-"btp"
-],
-"slug": "ma-i1t-1044695-construction-amenagement-dun-espace-reorganisation-marchands-ambulant-commune-me",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044695&orgAcronyme=i1t",
-"variant": "Non"
-},
-{
-"bond": 11000.0,
-"buyer": "COMMUNE TEKNA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Véhicules à moteur (automobiles, navires, avions….)"
-],
-"env_clauses": false,
-"estimate": 590000.0,
-"first_seen": "2026-10-12",
-"id": "ma-i1t-1043260",
-"object": "L’ACQUISITION D’UNE NACELLE HYDRAULIQUE TYPE 10 M/H INSTALLEE SUR CAMION (PTAC : 3,5T)",
-"places": [
-"SIDI KACEM"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "09/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"vehicules-transport"
-],
-"slug": "ma-i1t-1043260-lacquisition-dune-nacelle-hydraulique-type-10-m-h-installee",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043260&orgAcronyme=i1t",
 "variant": "Non"
 },
 {
@@ -87372,110 +84678,6 @@
 "variant": "Non"
 },
 {
-"bond": 5000.0,
-"buyer": "SOCIETE DE DEVELOPPEMENT REGIONAL \"ORIENTAL SERVICES\" SA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"env_clauses": false,
-"estimate": 364200.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046811",
-"object": "ETUDE ET ASSISTANCE TECHNIQUE DES TRAVAUX DE CONSTRUCTION DES ROUTES NON CLASSEES AU NIVEAU DE LA PREFECTURE D’OUJDA-ANGAD",
-"places": [
-"OUJDA-ANGAD"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "16/2026/SDR",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil"
-],
-"slug": "ma-g3h-1046811-etude-assistance-technique-travaux-construction-routes-non-classees-niveau",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046811&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 15000.0,
-"buyer": "GOUVERNEUR DE ZAGOURA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"env_clauses": false,
-"estimate": 1656204.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046204",
-"object": "TRAVAUX DE REAMENAGEMENT DES LOGEMENTS ADMINISTRATIFS A LA PROVINCE DE ZAGORA – 2EME TRANCHE-",
-"places": [
-"Province de Zagora"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "12/BG/2026",
-"regions": [
-"Drâa-Tafilalet"
-],
-"reserved": false,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-g3h-1046204-travaux-reamenagement-logements-administratifs-province-zagora-2eme-tranche",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046204&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 15000.0,
-"buyer": "GOUVERNEUR DE KELAA ES-SRAGHNA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"env_clauses": false,
-"estimate": 830892.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1045223",
-"object": "Réalisation des travaux de génie civil, de câblage et de mise en place d'un système de vidéosurveillance au siège de la province d’El Kelaa des Sraghna",
-"places": [
-"EL KELAA DES SRAGHNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "17/2026/BG",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"informatique-telecoms",
-"btp"
-],
-"slug": "ma-g3h-1045223-realisation-travaux-genie-civil-cablage-mise-place-systeme-videosurveillance",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045223&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
 "bond": 28000.0,
 "buyer": "GOUVERNEUR PROVINCIAL DE KENITRA",
 "category": "Fournitures",
@@ -87717,41 +84919,6 @@
 "slug": "ma-g3h-1027578-acquisition-materiel-ustensiles-cuisine-profit-service-central-ministere-linteri",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1027578&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 18000.0,
-"buyer": "WALI DE LA REGION GUELMIM-OUED NOUN ET GOUVERNEUR DE LA PROVINCE GUELMIM",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Fournitures et consommables informatiques"
-],
-"env_clauses": true,
-"estimate": 916248.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1021333",
-"object": "Achat de fourniture de bureau, papeterie, fourniture technique et informatique et produits d’impression pour le compte de la Province de Guelmim",
-"places": [
-"Province de Guelmim"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "11/2026/BG1",
-"regions": [
-"Guelmim-Oued Noun"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-g3h-1021333-achat-fourniture-bureau-papeterie-fourniture-technique-informatique-produits-dim",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1021333&orgAcronyme=g3h",
 "variant": "Non"
 },
 {
@@ -88034,78 +85201,6 @@
 "variant": "Non"
 },
 {
-"bond": 184000.0,
-"buyer": "ETABLISSEMENT DE COOPERATION INTERCOMMUNALE GRAND NADOR",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Transport, collecte et services connexes / Collecte des déchets ménagers"
-],
-"env_clauses": true,
-"estimate": 21323860.8,
-"first_seen": "2026-10-12",
-"id": "ma-f8y-1046646",
-"object": "GESTION DELEGUEEDU SERVICE PUBLIC DE COLLECTE ET NETTOIEMENTDES DECHETS MENAGERS ET ASSIMILES DES COMMUNES DE BENI ENSAR ET ZEGHANGHANE (LOT 2).",
-"places": [
-"MAROC",
-"NADOR"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "02/2026",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"vehicules-transport"
-],
-"slug": "ma-f8y-1046646-gestion-delegueedu-service-public-collecte-nettoiementdes-dechets-menagers-assim",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046646&orgAcronyme=f8y",
-"variant": "Non",
-"visit": "12/10/2026 10:30"
-},
-{
-"bond": 356000.0,
-"buyer": "ETABLISSEMENT DE COOPERATION INTERCOMMUNALE GRAND NADOR",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Transport, collecte et services connexes / Collecte des déchets ménagers"
-],
-"env_clauses": true,
-"estimate": 46371220.8,
-"first_seen": "2026-10-12",
-"id": "ma-f8y-1046527",
-"object": "GESTION DELEGUEEDU SERVICE PUBLIC DE COLLECTE ET NETTOIEMENTDES DECHETS MENAGERS ET ASSIMILES DE LA COMMUNE DE NADOR lot 01",
-"places": [
-"MAROC",
-"NADOR"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "01/2026",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"vehicules-transport"
-],
-"slug": "ma-f8y-1046527-gestion-delegueedu-service-public-collecte-nettoiementdes-dechets-menagers-assim",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046527&orgAcronyme=f8y",
-"variant": "Non",
-"visit": "12/10/2026 10:30"
-},
-{
 "bond": 200000.0,
 "buyer": "Commune urbaine de FIGUIG",
 "category": "Travaux",
@@ -88179,41 +85274,6 @@
 "variant": "Non"
 },
 {
-"bond": 7000.0,
-"buyer": "CONSEIL DE LA PREFECTURE DE OUJDA - ANGAD",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'éclairage publics"
-],
-"env_clauses": false,
-"estimate": 351582.0,
-"first_seen": "2026-10-12",
-"id": "ma-f8y-1038347",
-"object": "Travaux d'extension du réseau électrique à la coopérative El Faida 2, relevant de la commune de Beni Khaled",
-"places": [
-"OUJDA-ANGAD"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "02/2026/BP",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-f8y-1038347-travaux-extension-reseau-electrique-cooperative-el-faida-2-relevant",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1038347&orgAcronyme=f8y",
-"variant": "Non"
-},
-{
 "bond": 18000.0,
 "buyer": "COMMUNE AGHBALOU AQORAR",
 "category": "Travaux",
@@ -88246,138 +85306,6 @@
 "slug": "ma-e5w-1037977-electrification-douars-non-encore-desservis-commune-aghbalou-aqorar-relevant",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1037977&orgAcronyme=e5w",
-"variant": "Non"
-},
-{
-"bond": 9500.0,
-"buyer": "AGENCE DU BASSIN HYDRAULIQUE DU SEBOU",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange / Matériel électromécanique"
-],
-"env_clauses": false,
-"estimate": 495240.0,
-"first_seen": "2026-10-12",
-"id": "ma-d4q-1047154",
-"object": "Achat de matériel pour la mesure des eaux",
-"places": [
-"FES"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "76/2026/ABHS",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"vehicules-transport"
-],
-"slug": "ma-d4q-1047154-achat-materiel-mesure-eaux",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047154&orgAcronyme=d4q",
-"variant": "Non"
-},
-{
-"bond": 7500.0,
-"buyer": "AGENCE DU BASSIN HYDRAULIQUE DU SEBOU",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services de technologies de l'information et télécommunications / Conseil et intégration de progiciel"
-],
-"env_clauses": false,
-"estimate": 498000.0,
-"first_seen": "2026-10-12",
-"id": "ma-d4q-1047001",
-"object": "Organisation d’un Hackathon sur l’innovation dans le domaine de l’eau “AquaInnovate” dans la Région Fès-Meknès-",
-"places": [
-"FES",
-"MEKNES",
-"EL-HAJEB",
-"IFRANE",
-"MOULAY-YACOUB",
-"SEFROU",
-"BOULEMANE",
-"TAOUNATE",
-"TAZA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "78/2026/ABHS",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": true,
-"sectors": [
-"informatique-telecoms",
-"etudes-conseil"
-],
-"slug": "ma-d4q-1047001-organisation-dun-hackathon-linnovation-domaine-leau-aquainnovate-region-fes",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047001&orgAcronyme=d4q",
-"variant": "Non"
-},
-{
-"bond": 2000.0,
-"buyer": "AGENCE DU BASSIN HYDRAULIQUE DU SEBOU",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Audit, évaluation et certification des comptes"
-],
-"env_clauses": false,
-"estimate": 120000.0,
-"first_seen": "2026-10-12",
-"id": "ma-d4q-1046992",
-"object": "Audit comptable et financier de l’Agence du Bassin Hydraulique du Sebou au titre des exercices 2026,2027 et 2028- Marché reconductible-",
-"places": [
-"AL HOCEIMA",
-"CHEFCHAOUEN",
-"OUEZZANE",
-"FES",
-"MEKNES",
-"EL-HAJEB",
-"IFRANE",
-"MOULAY-YACOUB",
-"SEFROU",
-"BOULEMANE",
-"TAOUNATE",
-"TAZA",
-"KENITRA",
-"KHEMISSET",
-"SIDI KACEM",
-"SIDI SLIMANE",
-"KHENIFRA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "77/2026/ABHS",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma",
-"Fès-Meknès",
-"Rabat-Salé-Kénitra",
-"Béni Mellal-Khénifra"
-],
-"reserved": true,
-"sectors": [
-"eau-assainissement",
-"etudes-conseil"
-],
-"slug": "ma-d4q-1046992-audit-comptable-financier-lagence-bassin-hydraulique-sebou-titre-exercices",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046992&orgAcronyme=d4q",
 "variant": "Non"
 },
 {
@@ -88514,40 +85442,6 @@
 "slug": "ma-d0q-1047003-acquisition-dune-chargeuse-pelleteuse-compte-commune-sidi-mokhfi",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047003&orgAcronyme=d0q",
-"variant": "Non"
-},
-{
-"bond": 32000.0,
-"buyer": "Commune urbaine de MECHOUAR DE CASA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Jardinage des espaces verts"
-],
-"env_clauses": false,
-"estimate": 1728000.0,
-"first_seen": "2026-10-12",
-"id": "ma-a1z-1039856",
-"object": "ENTRETIEN COURANT DES ESPACES VERTS AU PROFIT DE LA COMMUNE MECHOUAR DE CASABLANCA « Marché reconductible »",
-"places": [
-"CASABLANCA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-07",
-"reference": "03/2026/CMC",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"services-generaux"
-],
-"slug": "ma-a1z-1039856-entretien-courant-espaces-verts-profit-commune-mechouar-casablanca-marche",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1039856&orgAcronyme=a1z",
 "variant": "Non"
 },
 {
@@ -88976,76 +85870,6 @@
 "variant": "Non"
 },
 {
-"bond": 6000.0,
-"buyer": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Etudes d’ingénierie / Etudes de conception"
-],
-"env_clauses": true,
-"estimate": 350000.0,
-"first_seen": "2026-10-12",
-"id": "ma-w7t-1046445",
-"object": "la Réalisation des Études de conception et suivi de la mise en place de « l’Aquapôle de Traoudant » : Pôle de Production Aquacole et de Formation sur les Métiers de l'Aquaculture Continentale, Province de Taroudant (lot unique).",
-"places": [
-"TAROUDANNT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "68/2026/DRANEF/SM/DPANEF/Tar",
-"regions": [
-"Souss-Massa"
-],
-"reserved": true,
-"sectors": [
-"etudes-conseil",
-"formation-evenementiel"
-],
-"slug": "ma-w7t-1046445-realisation-etudes-conception-suivi-mise-place-laquapole-traoudant-pole",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046445&orgAcronyme=w7t",
-"variant": "Non"
-},
-{
-"bond": 180000.0,
-"buyer": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE SOUSS MASSA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux forestiers"
-],
-"env_clauses": true,
-"estimate": 9003591.6,
-"first_seen": "2026-10-12",
-"id": "ma-w7t-1046432",
-"object": "L’exécution des travaux de réhabilitation et d'entretien de la piste ZAOUAT TAFILALT – TASDMERT sur une longueur de 6.62 km, située dans la commune territoriale de SIDI ABDELLAH OU SAID ET IMOULAS, province de TAROUDANT (Lot unique).",
-"places": [
-"TAROUDANNT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "67/2026/DRANEF/SM/DPANEF/Tar",
-"regions": [
-"Souss-Massa"
-],
-"reserved": false,
-"sectors": [
-"agriculture",
-"btp"
-],
-"slug": "ma-w7t-1046432-lexecution-travaux-rehabilitation-entretien-piste-zaouat-tafilalt-tasdmert-longu",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046432&orgAcronyme=w7t",
-"variant": "Non"
-},
-{
 "bond": 55000.0,
 "buyer": "DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE DRAA-TAFILALET",
 "category": "Travaux",
@@ -89329,40 +86153,6 @@
 "variant": "Non"
 },
 {
-"buyer": "DIRECTEUR PROVINCIAL D'AGRICULTURE CHEFCHAOUEN",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"env_clauses": false,
-"estimate": 1594800.0,
-"first_seen": "2026-10-12",
-"id": "ma-q1s-1042827",
-"object": "Assistance technique pour l’appui à la gestion du périmètre irrigué de Tassift-Tizgane, Province de Chefchaouen.",
-"places": [
-"MAROC",
-"CHEFCHAOUEN"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "N23/DPA.50/2026",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil"
-],
-"slug": "ma-q1s-1042827-assistance-technique-lappui-gestion-perimetre-irrigue-tassift-tizgane-province",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1042827&orgAcronyme=q1s",
-"variant": "Non"
-},
-{
 "buyer": "Direction Provinciale de l'Agriculture de Driouch",
 "category": "Services",
 "country": "Maroc",
@@ -89426,281 +86216,6 @@
 "slug": "ma-q1s-1024821-etude-architecturale-suivi-travaux-construction-dune-unite-valorisation-pam",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1024821&orgAcronyme=q1s",
-"variant": "Non"
-},
-{
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE FAHS ANJRA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"env_clauses": false,
-"estimate": 5250000.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046641",
-"object": "L’étude architecturale et suivi des travaux de création de l’école Ennahda, Commune Al Bahraouiyine, Province Fahs Anjra",
-"places": [
-"FAHS-ANJRA"
-],
-"procedure": "Consultation architecturale ouverte",
-"published": "2026-10-06",
-"reference": "02/CA/26/FA",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil"
-],
-"slug": "ma-p8x-1046641-letude-architecturale-suivi-travaux-creation-lecole-ennahda-commune-al",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046641&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 180000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T12:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 9250080.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046345",
-"object": "TRAVAUX DE CONSTRUCTION DU LYCEE AL YOUSR A AIN AOUDA - PREFECTURE SKHIRAT TEMARA- REGION DE RABAT SALE KENITRA EN LOT UNIQUE",
-"places": [
-"SKHIRATE-TEMARA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "28/DT/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1046345-travaux-construction-lycee-al-yousr-ain-aouda-prefecture-skhirat",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046345&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 180000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 9839580.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046292",
-"object": "TRAVAUX DE CONSTRUCTION DU COLLEGE EL FAOUZ A SKHIRAT - PREFECTURE SKHIRAT TEMARA- REGION DE RABAT SALE KENITRA EN LOT UNIQUE",
-"places": [
-"SKHIRATE-TEMARA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "27/DT/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1046292-travaux-construction-college-el-faouz-skhirat-prefecture-skhirat-temara",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046292&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 120000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TEMARA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 6093420.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046270",
-"object": "TRAVAUX DE CONSTRUCTION DE L’ECOLE PRIMAIRE AL JADIDA A AIN AOUDA - PREFECTURE SKHIRAT TEMARA- REGION DE RABAT SALE KENITRA EN LOT UNIQUE",
-"places": [
-"SKHIRATE-TEMARA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "26/DT/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1046270-travaux-construction-lecole-primaire-al-jadida-ain-aouda-prefecture",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046270&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 40000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE HAOUZ",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 2669640.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046202",
-"object": "Travaux de construction de 9 salles aux écoles primaires : SIDI DAOUD, LAMTOUGUI, DIAR, BELAATTAR, AZMIME et AIT MOULAY ALI ; relevant de la Province d’Al Haouz.",
-"places": [
-"Province d'Al Haouz",
-"MAROC"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "59/INV/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1046202-travaux-construction-9-salles-ecoles-primaires-sidi-daoud-lamtougui",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046202&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 40000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE HAOUZ",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 2351628.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1046193",
-"object": "Travaux de construction de 8 salles aux écoles primaires : TAMSOULTE, BOUIZMAOUNE, AGHBALOU TAZART et TASSOURT 2 ; relevant de la Province d’Al Haouz.",
-"places": [
-"Province d'Al Haouz",
-"MAROC"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "58/INV/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1046193-travaux-construction-8-salles-ecoles-primaires-tamsoulte-bouizmaoune-aghbalou",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046193&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 40000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE HAOUZ",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T09:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 2521128.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1045880",
-"object": "Travaux de construction 8 salles aux écoles primaires : TALAT NSAL, ADHAHRA, BOUHADDOU, OULAD BRAHIM et TAMASLOUHTE, relevant de la Province d’Al Haouz.",
-"places": [
-"Province d'Al Haouz",
-"MAROC"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "57/INV/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1045880-travaux-construction-8-salles-ecoles-primaires-talat-nsal-adhahra",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045880&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 40000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE HAOUZ",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T09:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 2433252.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1045871",
-"object": "Travaux de construction de 8 salles aux lycées qualifiants ECHOUITER, NOUVEAU LYCEE et TOUBKAL ; relevant de la Province d’Al Haouz.",
-"places": [
-"Province d'Al Haouz",
-"MAROC"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "56/INV/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1045871-travaux-construction-8-salles-lycees-qualifiants-echouiter-nouveau-lycee",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045871&orgAcronyme=p8x",
 "variant": "Non"
 },
 {
@@ -90127,162 +86642,6 @@
 "variant": "Non"
 },
 {
-"bond": 30000.0,
-"buyer": "AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services de technologies de l'information et télécommunications / Développement informatique et services connexes"
-],
-"env_clauses": false,
-"estimate": 1694400.0,
-"first_seen": "2026-10-12",
-"id": "ma-o4d-1045345",
-"object": "La maintenance preventive et curative :\n- du materiel informatique (micro-ordinateur, pc portable, imprimante et scanner) ;\n- des reseaux (lan) informatique et telecoms de l’anapec (routeur, switch, prise informatique et telephonique, poste telephonique et pabx).\n- du materiel de bureau (photocopieur et fax)",
-"places": [
-"TANGER-ASSILAH",
-"MDIQ-FNIDEQ",
-"TETOUAN",
-"FAHS-ANJRA",
-"LARACHE",
-"AL HOCEIMA",
-"CHEFCHAOUEN",
-"OUEZZANE",
-"OUJDA-ANGAD",
-"NADOR",
-"DRIOUCH",
-"JERADA",
-"BERKANE",
-"TAOURIRT",
-"GUERCIF",
-"FIGUIG",
-"FES",
-"MEKNES",
-"EL-HAJEB",
-"IFRANE",
-"MOULAY-YACOUB",
-"SEFROU",
-"BOULEMANE",
-"TAOUNATE",
-"TAZA",
-"RABAT",
-"SALE",
-"SKHIRATE-TEMARA",
-"KENITRA",
-"KHEMISSET",
-"SIDI KACEM",
-"SIDI SLIMANE",
-"BENI MELLAL",
-"AZILAL",
-"FQUIH BEN SALAH",
-"KHENIFRA",
-"KHOURIBGA",
-"CASABLANCA",
-"MOHAMMADIA",
-"EL JADIDA",
-"NOUACEUR",
-"MEDIOUNA",
-"BENSLIMANE",
-"BERRECHID",
-"SETTAT",
-"SIDI BENNOUR",
-"MARRAKECH",
-"CHICHAOUA",
-"AL HAOUZ",
-"EL KELAA DES SRAGHNA",
-"ESSAOUIRA",
-"REHAMNA",
-"SAFI",
-"YOUSSOUFIA",
-"ERRACHIDIA",
-"OUARZAZATE",
-"MIDELT",
-"TINGHIR",
-"ZAGORA",
-"AGADIR IDA OU TANANE",
-"INEZGANE-AIT MELLOUL",
-"CHTOUKA-AIT BAHA",
-"TAROUDANNT",
-"TIZNIT",
-"TATA",
-"GUELMIM",
-"ASSA-ZAG",
-"TAN-TAN",
-"SIDI IFNI",
-"LAAYOUNE",
-"BOUJDOUR",
-"TARFAYA",
-"ES-SEMARA",
-"OUED ED DAHAB",
-"AOUSSERD",
-"DAKHLA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "16/2026",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma",
-"L'Oriental",
-"Fès-Meknès",
-"Rabat-Salé-Kénitra",
-"Béni Mellal-Khénifra",
-"Casablanca-Settat",
-"Marrakech-Safi",
-"Drâa-Tafilalet",
-"Souss-Massa",
-"Guelmim-Oued Noun",
-"Laâyoune-Sakia El Hamra",
-"Dakhla-Oued Ed-Dahab"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"formation-evenementiel"
-],
-"slug": "ma-o4d-1045345-maintenance-preventive-curative-materiel-informatique-micro-ordinateur-pc-portab",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045345&orgAcronyme=o4d",
-"variant": "Non"
-},
-{
-"bond": 60000.0,
-"buyer": "AGENCE NATIONALE POUR LA PROMOTION DE L'EMPLOI ET DES COMPETENCES",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services de technologies de l'information et télécommunications / Développement informatique et services connexes"
-],
-"env_clauses": false,
-"estimate": 3000000.0,
-"first_seen": "2026-10-12",
-"id": "ma-o4d-1045342",
-"object": "L’assistance technique en matière de développement, maintenance, intégration et évolution des applications web et mobiles du système d'information de l'ANAPEC.",
-"places": [
-"CASABLANCA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "15/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"etudes-conseil"
-],
-"slug": "ma-o4d-1045342-lassistance-technique-matiere-developpement-maintenance-integration-evolution-ap",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045342&orgAcronyme=o4d",
-"variant": "Non"
-},
-{
 "bond": 5000.0,
 "buyer": "Commune urbaine de TAN-TAN",
 "category": "Fournitures",
@@ -90425,41 +86784,6 @@
 "slug": "ma-l1f-1046648-travaux-construction-blocs-sanitaires-etablissements-scolaires-region-tanger-tet",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046648&orgAcronyme=l1f",
-"variant": "Non"
-},
-{
-"bond": 38000.0,
-"buyer": "Collectivité Territoriale de ZOUADA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'éclairage publics"
-],
-"env_clauses": false,
-"estimate": 1984550.4,
-"first_seen": "2026-10-12",
-"id": "ma-l1f-1043905",
-"object": "Travaux d’éclairage public aux douars de la commune de Zouada.",
-"places": [
-"LARACHE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "10/2026",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-l1f-1043905-travaux-declairage-public-douars-commune-zouada",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043905&orgAcronyme=l1f",
 "variant": "Non"
 },
 {
@@ -90721,40 +87045,6 @@
 "slug": "ma-j8k-1046461-realisation-prestations-maintenance-corrective-evolutive-systeme-gestion-integre",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046461&orgAcronyme=j8k",
-"variant": "Non"
-},
-{
-"bond": 20000.0,
-"buyer": "SOCIETE AL OMRANE SOUSS MASSA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’étanchéité, isolation, plomberie et menuiserie / Travaux de menuiserie en bois, en aluminium, en PVC et métallique"
-],
-"env_clauses": true,
-"estimate": 1431900.0,
-"first_seen": "2026-10-12",
-"id": "ma-j8k-1044851",
-"object": "La réalisation des travaux de menuiserie aluminium en façades et de réaménagement du siège de la société Al Omrane Souss Massa.",
-"places": [
-"AGADIR IDA OU TANANE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "08FCT/2026/ALOMRANE_SOUSS_MASSA",
-"regions": [
-"Souss-Massa"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-j8k-1044851-realisation-travaux-menuiserie-aluminium-facades-reamenagement-siege-societe-al",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044851&orgAcronyme=j8k",
 "variant": "Non"
 },
 {
@@ -91102,41 +87392,6 @@
 "variant": "Non"
 },
 {
-"bond": 30000.0,
-"buyer": "Commune urbaine de SIDI KACEM",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services de location sans option d’achat / Matériels et équipements techniques, électriques, électroniques et scientifiques"
-],
-"env_clauses": false,
-"estimate": 1945200.0,
-"first_seen": "2026-10-12",
-"id": "ma-i1t-1045826",
-"object": "‘’Organisation des festivités du Moussem Sidi Kacem Bouasria\nau titre de l’année 2026 à la commune Sidi Kacem –Lot Unique-‘’",
-"places": [
-"SIDI KACEM"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "15/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"formation-evenementiel"
-],
-"slug": "ma-i1t-1045826-organisation-festivites-moussem-sidi-kacem-bouasria-titre-lannee-2026",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045826&orgAcronyme=i1t",
-"variant": "Non"
-},
-{
 "bond": 2000.0,
 "buyer": "DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT",
 "category": "Services",
@@ -91169,43 +87424,6 @@
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1018595&orgAcronyme=g8e",
 "variant": "Non"
-},
-{
-"bond": 717000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux de branchement électrique"
-],
-"env_clauses": false,
-"estimate": 35896680.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046591",
-"object": "Acquisition et mise en place d'un système de conduite des réseaux HTA-Région Marrakech Safi-",
-"places": [
-"MAROC",
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "414/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046591-acquisition-mise-place-systeme-conduite-reseaux-hta-region-marrakech",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046591&orgAcronyme=g3h",
-"variant": "Non",
-"visit": "15/10/2026 10:00"
 },
 {
 "bond": 11500.0,
@@ -91243,827 +87461,6 @@
 "variant": "Non"
 },
 {
-"bond": 83000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 4176414.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046425",
-"object": "Travaux d'entretien du réseau HTA aérien-Préfecture de Marrakech-.",
-"places": [
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "416/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046425-travaux-entretien-reseau-hta-aerien-prefecture-marrakech",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046425&orgAcronyme=g3h",
-"variant": "Non",
-"visit": "15/10/2026 10:00"
-},
-{
-"bond": 68000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange / fournitures électriques (lampes, disjoncteurs, prises……..)"
-],
-"env_clauses": false,
-"estimate": 3400199.35,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046407",
-"object": "Fourniture des équipements de protection collective pour exploitation électricité SRM-MS-Région Marrakech Safi-.",
-"places": [
-"MARRAKECH",
-"CHICHAOUA",
-"AL HAOUZ",
-"EL KELAA DES SRAGHNA",
-"ESSAOUIRA",
-"REHAMNA",
-"SAFI",
-"YOUSSOUFIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "415/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"vehicules-transport"
-],
-"slug": "ma-g3h-1046407-fourniture-equipements-protection-collective-exploitation-electricite-srm-ms-reg",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046407&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 9000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 480000.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046384",
-"object": "Travaux d'entretien des réseaux HTA aériens et souterrains-Direction provinciale REHAMNA.",
-"places": [
-"REHAMNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "377/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046384-travaux-entretien-reseaux-hta-aeriens-souterrains-direction-provinciale-rehamna",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046384&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 1200.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et maintenance des équipements techniques électriques, électroniques, électromécaniques, scientifiques y compris la fourniture des pièces de rechange"
-],
-"env_clauses": false,
-"estimate": 60000.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046373",
-"object": "Entretien et maintenance des OCR -Direction provinciale REHAMNA.",
-"places": [
-"REHAMNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "376/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"vehicules-transport"
-],
-"slug": "ma-g3h-1046373-entretien-maintenance-ocr-direction-provinciale-rehamna",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046373&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 78000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"env_clauses": false,
-"estimate": 3905896.98,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046371",
-"object": "Travaux de démolition et reconstruction de l'Agence ASNI",
-"places": [
-"AL HAOUZ"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "423/26/C",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-g3h-1046371-travaux-demolition-reconstruction-agence-asni",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046371&orgAcronyme=g3h",
-"variant": "Non",
-"visit": "15/10/2026 10:00"
-},
-{
-"bond": 23000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 1199797.2,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046367",
-"object": "Travaux d'entretien et Maintenance des postes MT/BT -Direction Provinciale REHAMNA.",
-"places": [
-"REHAMNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "374/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046367-travaux-entretien-maintenance-postes-mt-bt-direction-provinciale-rehamna",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046367&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 14000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 719976.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046317",
-"object": "Travaux d'entretien réseaux BT aériens et souterrains relevant de la direction provinciale de Rehamna.",
-"places": [
-"REHAMNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "373/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046317-travaux-entretien-reseaux-bt-aeriens-souterrains-relevant-direction-provinciale",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046317&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 38600.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 1930493.86,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046303",
-"object": "Renforcement et mise à niveau du réseau électrique de distribution BT dans la Province de REHAMNA (Installation des postes HTA/BT y compris raccordement HTA et réseaux de distribution BT).",
-"places": [
-"REHAMNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "367/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046303-renforcement-mise-niveau-reseau-electrique-distribution-bt-province-rehamna",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046303&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 22000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 1122269.22,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046272",
-"object": "Aménagement des réseaux HTA de la DPF province YOUSSOUFIA.",
-"places": [
-"YOUSSOUFIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "413/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046272-amenagement-reseaux-hta-dpf-province-youssoufia",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046272&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 95000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 4796698.8,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046254",
-"object": "Aménagement, mise en conformité, renforcement et développement des réseaux HTA de la province YOUSSOUFIA.",
-"places": [
-"YOUSSOUFIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "412/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046254-amenagement-mise-conformite-renforcement-developpement-reseaux-hta-province-yous",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046254&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 10000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 541200.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046235",
-"object": "Remplacement de 41 interrupteurs MT interne au niveau des postes HTA/BT type ouvert (EL KELAA DES SRAGHNA).",
-"places": [
-"EL KELAA DES SRAGHNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "411/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046235-remplacement-41-interrupteurs-mt-interne-niveau-postes-hta-bt",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046235&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 9000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange / Matériel électrique"
-],
-"env_clauses": false,
-"estimate": 456000.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046213",
-"object": "Acquisition d'un poste HTA/BT mobile de 400 KVA EL KELAA DES SRAGHNA",
-"places": [
-"EL KELAA DES SRAGHNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "410/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"vehicules-transport"
-],
-"slug": "ma-g3h-1046213-acquisition-poste-hta-bt-mobile-400-kva-el-kelaa",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046213&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 107900.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 5399080.33,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046196",
-"object": "Travaux de création d’un départ souterrain 22 Kv au poste source EL HAMDI province d'EL KELAA DES SRAGHNA",
-"places": [
-"EL KELAA DES SRAGHNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "404/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046196-travaux-creation-dun-depart-souterrain-22-kv-poste-source",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046196&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 59000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 2950800.06,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046189",
-"object": "Aménagement, mise en conformité, renforcement et développement des réseaux HTA Province EL KELAA DES SRAGHNA.",
-"places": [
-"EL KELAA DES SRAGHNA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "401/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046189-amenagement-mise-conformite-renforcement-developpement-reseaux-hta-province-el",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046189&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 3600.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et maintenance des équipements techniques électriques, électroniques, électromécaniques, scientifiques y compris la fourniture des pièces de rechange"
-],
-"env_clauses": false,
-"estimate": 180000.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046114",
-"object": "Prestation de maintenance des bornes interactives installées au niveau des 3 agences commerciales de la SRM-MS -Ville de Marrakech-",
-"places": [
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "421/26/C",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"vehicules-transport"
-],
-"slug": "ma-g3h-1046114-prestation-maintenance-bornes-interactives-installees-niveau-3-agences-commercia",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046114&orgAcronyme=g3h",
-"variant": "Non",
-"visit": "15/10/2026 10:00"
-},
-{
-"bond": 12000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Logiciels utilitaires, middlewares, sécurités, messageries, collaboration et autres"
-],
-"env_clauses": false,
-"estimate": 600000.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046107",
-"object": "Acquisition de licences perpétuelle de système d'exploitation serveur au profit de la Société Régionale Multiservices Marrakech-Safi",
-"places": [
-"MARRAKECH",
-"CHICHAOUA",
-"AL HAOUZ",
-"EL KELAA DES SRAGHNA",
-"ESSAOUIRA",
-"REHAMNA",
-"SAFI",
-"YOUSSOUFIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "418/26/I",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-g3h-1046107-acquisition-licences-perpetuelle-systeme-exploitation-serveur-profit-societe-reg",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046107&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 3240.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et maintenance des équipements informatiques (matériel, logiciels, progiciels )"
-],
-"env_clauses": false,
-"estimate": 162000.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046103",
-"object": "Maintenance des Firewalls DataCenter -Ville de Marrakech-",
-"places": [
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "417/26/I",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms"
-],
-"slug": "ma-g3h-1046103-maintenance-firewalls-datacenter-ville-marrakech",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046103&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 143000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 7151934.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046006",
-"object": "Remise en état des poteaux bois et réseau BT endommagés de la province ESSAOUIRA. Tranche 2.",
-"places": [
-"ESSAOUIRA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "385/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046006-remise-etat-poteaux-bois-reseau-bt-endommages-province-essaouira",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046006&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 189000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 9493187.59,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1046001",
-"object": "Renforcement et mise à niveau du réseau électrique de distribution BT dans la province D'Essaouira.",
-"places": [
-"ESSAOUIRA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "384/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1046001-renforcement-mise-niveau-reseau-electrique-distribution-bt-province-essaouira",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046001&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 71000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 3599903.5,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1045980",
-"object": "Renforcement et mise à niveau du réseau électrique de distribution BT dans la Province de CHICHAOUA.",
-"places": [
-"CHICHAOUA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "431/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1045980-renforcement-mise-niveau-reseau-electrique-distribution-bt-province-chichaoua",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045980&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 19000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 959997.84,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1045967",
-"object": "Renouvellement réseau basse tension pour le compte de la province CHICHAOUA",
-"places": [
-"CHICHAOUA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "430/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1045967-renouvellement-reseau-basse-tension-compte-province-chichaoua",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045967&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 14000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 719976.48,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1045950",
-"object": "Renouvellement du réseau moyenne tension pour le compte de la province CHICHAOUA.",
-"places": [
-"CHICHAOUA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "429/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": true,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1045950-renouvellement-reseau-moyenne-tension-compte-province-chichaoua",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045950&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 34000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES MARRAKECH - SAFI S.A",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"env_clauses": false,
-"estimate": 1713457.73,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1045944",
-"object": "La remise en état du réseau BT endommagé ainsi que la reprise des branchements Bt particuliers 2 fils et 4 fils suite au séisme au niveau des Ct rattachés à la province Chichaoua-Cercle IMINTANOUT Et MTOUGA.",
-"places": [
-"CHICHAOUA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "428/26/ELEC",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-g3h-1045944-remise-etat-reseau-bt-endommage-ainsi-que-reprise-branchements",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045944&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
 "bond": 2500.0,
 "buyer": "GOUVERNEUR DE LA PREFECTURE D'ARRONDISSEMENTS AL FIDA MERS SULTAN",
 "category": "Fournitures",
@@ -92095,40 +87492,6 @@
 "slug": "ma-g3h-1036862-achat-materiel-medical-mobilier-bureau-equipement-4-classes-destinees",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1036862&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 1500.0,
-"buyer": "Commune de IMI M'QOURNE",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Etudes d’ingénierie / Etude d’avant-projet, d’indentification, et de recueil des données"
-],
-"env_clauses": false,
-"estimate": 80000.0,
-"first_seen": "2026-10-12",
-"id": "ma-f9f-1046275",
-"object": "Elaboration Des Etudes Techniques, Assistance Technique Et Suivi Des Travaux De Dallage Des Pistes Des Douars Sidi Boumzguid, Igui Ouanou, Imaouen, Boulamen, Tamguart, Ait Rahou, Ait Masoud Et Taourirt Ouyaha A La Commune Imi M’qourne Province De Chtouka Ait Baha.",
-"places": [
-"Préfecture de Chtouka Ait Baha"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "15/2026",
-"regions": [
-"Souss-Massa"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil"
-],
-"slug": "ma-f9f-1046275-elaboration-etudes-techniques-assistance-technique-suivi-travaux-dallage-pistes",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046275&orgAcronyme=f9f",
 "variant": "Non"
 },
 {
@@ -92200,75 +87563,6 @@
 "variant": "Non"
 },
 {
-"bond": 13000.0,
-"buyer": "Commune urbaine de EL AIOUN SIDI MELLOUK",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T15:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'installation pour usage domestique de bâtiments courants"
-],
-"env_clauses": false,
-"estimate": 657897.84,
-"first_seen": "2026-10-12",
-"id": "ma-f8y-1042676",
-"object": "Travaux de raccordement 2° catégorie à 22 KV souterrain et la construction de poste transformateur du centre culturel de la ville d’El Aioun Sidi Mellouk Province de Taourirt.",
-"places": [
-"Province de Taourirt"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "07/2026",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-f8y-1042676-travaux-raccordement-2-categorie-22-kv-souterrain-construction-poste",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1042676&orgAcronyme=f8y",
-"variant": "Non"
-},
-{
-"bond": 45000.0,
-"buyer": "REGION de ORIENTAL",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T09:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 2287621.31,
-"first_seen": "2026-10-12",
-"id": "ma-f8y-1034450",
-"object": "TRAVAUX D’AMENAGEMENT DU PARC D’ANIMATION (EX SOUK LHAD) A LA VILLE DE JERADA",
-"places": [
-"JERADA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "42/2026/BRO",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-f8y-1034450-travaux-damenagement-parc-danimation-ex-souk-lhad-ville-jerada",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1034450&orgAcronyme=f8y",
-"variant": "Non"
-},
-{
 "bond": 21000.0,
 "buyer": "Commune urbaine de FES",
 "category": "Fournitures",
@@ -92335,41 +87629,6 @@
 "slug": "ma-d8t-1044913-travaux-amenagement-foyer-feminin-lalla-meryem-relevant-direction-provinciale",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044913&orgAcronyme=d8t",
-"variant": "Non"
-},
-{
-"bond": 35000.0,
-"buyer": "AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
-],
-"env_clauses": false,
-"estimate": 1821600.0,
-"first_seen": "2026-10-12",
-"id": "ma-d4q-1046475",
-"object": "Gardiennage et surveillance des bâtiments administratifs du siège de l’ABHBC - Marché reconductible.",
-"places": [
-"BENSLIMANE"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-06",
-"reference": "46/2026/ABHBC",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"btp",
-"services-generaux"
-],
-"slug": "ma-d4q-1046475-gardiennage-surveillance-batiments-administratifs-siege-labhbc-marche-reconducti",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046475&orgAcronyme=d4q",
 "variant": "Non"
 },
 {
@@ -92945,29 +88204,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00459635"
 },
 {
-"buyer": "Projet de Transport Multimodal et Logistique",
-"category": "Fournitures",
-"country": "Madagascar",
-"deadline": "2026-10-30T14:00",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-12",
-"id": "wb-op00459623",
-"method": "Request for Bids",
-"object": "Fourniture de matériels et équipements de sécurité dans les aéroports de Toamasina et Tolagnaro : système de télésurveillance de l'emprise, équipements de radiocommunication, système d'effarouchement",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P512330 – Multimodal Transport and Logistics Project.",
-"published": "2026-10-05",
-"reference": "02-ADEMA-F-PTML/2026",
-"regions": [],
-"sectors": [
-"formation-evenementiel"
-],
-"slug": "wb-op00459623-fourniture-materiels-equipements-securite-aeroports-toamasina-tolagnaro-systeme",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00459623"
-},
-{
 "buyer": "Hôpital Abderrahmane Mami de Pneumophistiologie",
 "category": "",
 "country": "Tunisie",
@@ -93361,40 +88597,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104050"
 },
 {
-"bond": 95570.0,
-"buyer": "CONSEIL PROVINCIAL DE FQUIH BEN SALAH",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Terrassements / Travaux de fouilles"
-],
-"env_clauses": false,
-"estimate": 4778880.0,
-"first_seen": "2026-10-12",
-"id": "ma-z9k-1041392",
-"object": "TRAVAUX DE DALLAGE AU DOUAR LASSARA A LA COMMUNE OULED ZMAM.",
-"places": [
-"FQUIH BEN SALAH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-05",
-"reference": "15/BP/2026",
-"regions": [
-"Béni Mellal-Khénifra"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-z9k-1041392-travaux-dallage-douar-lassara-commune-ouled-zmam",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1041392&orgAcronyme=z9k",
-"variant": "Non"
-},
-{
 "bond": 2400.0,
 "buyer": "FACULTE DE MEDECINE DENTAIRE DE RABAT",
 "category": "Services",
@@ -93428,42 +88630,6 @@
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045978&orgAcronyme=z7x",
 "variant": "Non",
 "visit": "26/10/2026 10:00"
-},
-{
-"bond": 9500.0,
-"buyer": "ECOLE NATIONALE SUPERIEURE D'ARTS ET METIERS - CASABLANCA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T09:45",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"env_clauses": false,
-"estimate": 532400.0,
-"first_seen": "2026-10-12",
-"id": "ma-z7x-1045206",
-"object": "Prestations de restauration relatives aux Congrès, Colloques, Séminaires, Evénements et Activités organisées par L’Ecole Nationale Supérieure d’Arts et Métiers de Casablanca, en lot unique.",
-"places": [
-"MAROC",
-"CASABLANCA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-05",
-"reference": "05F/ENSAM/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": true,
-"sectors": [
-"alimentation",
-"formation-evenementiel"
-],
-"slug": "ma-z7x-1045206-prestations-restauration-relatives-congres-colloques-seminaires-evenements-activ",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045206&orgAcronyme=z7x",
-"variant": "Non"
 },
 {
 "bond": 8000.0,
@@ -93667,41 +88833,6 @@
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1046087&orgAcronyme=w7t",
 "variant": "Non"
-},
-{
-"bond": 7000.0,
-"buyer": "INSTITUT DE TECHNOLOGIE DES PECHES MARITIMES TAN TAN",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et nettoyage des bâtiments administratifs"
-],
-"env_clauses": false,
-"estimate": 397485.5,
-"first_seen": "2026-10-12",
-"id": "ma-u6i-1043042",
-"object": "Entretien et nettoyage des locaux de l’institut de technologie des pêches maritimes de Tan-Tan, Commune El Ouatia, Province de Tan-Tan , Région Guelmim Oued Noun , en lot unique",
-"places": [
-"TAN-TAN"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-05",
-"reference": "09/2026",
-"regions": [
-"Guelmim-Oued Noun"
-],
-"reserved": false,
-"sectors": [
-"agriculture"
-],
-"slug": "ma-u6i-1043042-entretien-nettoyage-locaux-linstitut-technologie-peches-maritimes-tan-tan",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043042&orgAcronyme=u6i",
-"variant": "Non",
-"visit": "26/10/2026 10:00"
 },
 {
 "bond": 86000.0,
@@ -94694,41 +89825,6 @@
 "visit": "05/11/2026 11:00"
 },
 {
-"bond": 4000.0,
-"buyer": "REGION de ORIENTAL",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Etudes d’ingénierie / Etude d’avant-projet, d’indentification, et de recueil des données"
-],
-"env_clauses": false,
-"estimate": 200000.0,
-"first_seen": "2026-10-12",
-"id": "ma-f8y-1042325",
-"object": "l’étude technique et suivi des travaux d’aménagement des locaux du service réanimation pédiatrique au centre hospitalier universitaire Mohamed VI Oujda.",
-"places": [
-"OUJDA-ANGAD"
-],
-"procedure": "Appel d'offres ouvert simplifié",
-"published": "2026-10-05",
-"reference": "60/2026",
-"regions": [
-"L'Oriental"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil",
-"sante"
-],
-"slug": "ma-f8y-1042325-letude-technique-suivi-travaux-damenagement-locaux-service-reanimation-pediatriq",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1042325&orgAcronyme=f8y",
-"variant": "Non"
-},
-{
 "bond": 38400.0,
 "buyer": "OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
 "category": "Travaux",
@@ -94983,78 +90079,6 @@
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1033533&orgAcronyme=l1f",
 "variant": "Non"
-},
-{
-"bond": 20000.0,
-"buyer": "SDL - SOCIETE DAKHLA AMENAGEMENT ET DEVELOPPEMENT SA",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"env_clauses": true,
-"estimate": 1212000.0,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1045618",
-"object": "ÉTUDE DE CHOIX DE SITE POUR L'IMPLANTATION DU CENTRE D'ENFOUISSEMENT ET DE VALORISATION (CEV) DES DÉCHETS MÉNAGERS ET ASSIMILÉS DE LA VILLE DE DAKHLA",
-"places": [
-"OUED ED DAHAB",
-"DAKHLA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-03",
-"reference": "31/SDAD/2026",
-"regions": [
-"Dakhla-Oued Ed-Dahab"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil",
-"agriculture"
-],
-"slug": "ma-g3h-1045618-etude-choix-site-implantation-centre-enfouissement-valorisation-cev-dechets",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045618&orgAcronyme=g3h",
-"variant": "Non"
-},
-{
-"bond": 47000.0,
-"buyer": "Direction des Mosquées",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"env_clauses": false,
-"estimate": 3163776.0,
-"first_seen": "2026-10-12",
-"id": "ma-f4g-1043098",
-"object": "LES TRAVAUX DE RESTAURATION DE LA MOSQUEE SOUK EL HENNA ET SES DEPENDANCES A MARRAKECH, EN LOT UNIQUE",
-"places": [
-"MARRAKECH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-03",
-"reference": "45/SMTF/DM/FSH/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"alimentation",
-"btp"
-],
-"slug": "ma-f4g-1043098-travaux-restauration-mosquee-souk-el-henna-ses-dependances-marrakech",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043098&orgAcronyme=f4g",
-"variant": "Non",
-"visit": "14/10/2026 15:00"
 },
 {
 "buyer": "Ministry of Health and Fight against Aids",
@@ -95626,40 +90650,6 @@
 "visit": "Variante :"
 },
 {
-"buyer": "CENTRE HOSPITALIER PROVINCIAL DE NADOR",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et maintenance des équipements techniques électriques, électroniques, électromécaniques, scientifiques y compris la fourniture des pièces de rechange"
-],
-"env_clauses": false,
-"first_seen": "2026-10-12",
-"id": "ma-q9t-1042979",
-"lots": 2,
-"object": "La maintenance préventive et curative incluant la remise en service des générateurs d’hémodialyse et des unité du traitement d’eaux aux centres de dialyse et des maladies des reins HAY ALMATAR ,hôpital Mohamed VI AL AROUI relevant du CHP NADOR en deux (02) lots:\nLOT1 : La maintenance préventive et curative incluant la remise en service des générateurs d’hémodialyse marque FRESSENIUS et des unité du traitement d’eaux marque GRUNDFOS aux centres de dialyse et des maladies des reins HAY ALMATAR relevant du CHP NADOR.\nLOT 2 : La maintenance préventive et curative incluant la remise en service des générateurs d’hémodialyse marque B/BROUN à hôpital Mohamed VI AL AROUI relevant du CHP NADOR",
-"places": [
-"MAROC",
-"NADOR"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-02",
-"reference": "18/2026",
-"regions": [
-"L'Oriental"
-],
-"sectors": [
-"energie",
-"sante"
-],
-"slug": "ma-q9t-1042979-maintenance-preventive-curative-incluant-remise-service-generateurs-dhemodialyse",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1042979&orgAcronyme=q9t",
-"visit": "Variante :"
-},
-{
 "buyer": "AGENCE POUR LE DEVELOPPEMENT AGRICOLE",
 "category": "Services",
 "country": "Maroc",
@@ -95888,40 +90878,6 @@
 "variant": "Non"
 },
 {
-"bond": 200000.0,
-"buyer": "DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ESSAOUIRA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises non traitées et enduits superficiels"
-],
-"env_clauses": false,
-"estimate": 12865928.64,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1042260",
-"object": "Travaux d’élargissement et de renforcement de la RR211 (Ex RP2201) du PK 20+498 (Ex PK 82+934) au PK 28+600 (Ex PK 74+832) sur 8.102 km -province d’Essaouira-",
-"places": [
-"Province d'Essaouira"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-02",
-"reference": "28/2026/M3/DPEE",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-o8p-1042260-travaux-delargissement-renforcement-rr211-ex-rp2201-pk-20-498",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1042260&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
 "bond": 2400000.0,
 "buyer": "DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE D'IFRANE",
 "category": "Travaux",
@@ -96134,42 +91090,6 @@
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045341&orgAcronyme=g3h",
 "variant": "Non",
 "visit": "03/11/2026 10:00"
-},
-{
-"bond": 135000.0,
-"buyer": "SOCIETE REGIONALE MULTISERVICES CASABLANCA - SETTAT SA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T09:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux de branchement électrique"
-],
-"env_clauses": false,
-"estimate": 10426817.35,
-"first_seen": "2026-10-12",
-"id": "ma-g3h-1045256",
-"object": "Travaux d’extension des réseaux d’électricité pour l’alimentation des douars Kridid, Laagagcha, Kodiat Bni Dghough, Ouled Amrane et Tamda",
-"places": [
-"SIDI BENNOUR"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-02",
-"reference": "509/2026/SRMCS",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"alimentation"
-],
-"slug": "ma-g3h-1045256-travaux-dextension-reseaux-delectricite-lalimentation-douars-kridid-laagagcha-ko",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045256&orgAcronyme=g3h",
-"variant": "Oui",
-"visit": "12/10/2026 10:00"
 },
 {
 "buyer": "SOCIETE REGIONALE MULTISERVICES CASABLANCA - SETTAT SA",
@@ -96473,52 +91393,6 @@
 "buyer": "Girls Learning and Empowerment Project",
 "category": "Travaux",
 "country": "RD Congo",
-"deadline": "2026-10-30T13:00",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-12",
-"id": "wb-op00472560",
-"method": "Request for Bids",
-"object": "Travaux de Construction de deux écoles (Dimbelenge 2 et 3) dans la Province de KASAI-CENTRAL",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P178684 – DRC Girls Learning and Empowerment Project",
-"published": "2026-10-01",
-"reference": "ZR-PAAF-544780-CW-RFB",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "wb-op00472560-travaux-construction-deux-ecoles-dimbelenge-2-3-province-kasai",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00472560"
-},
-{
-"buyer": "Girls Learning and Empowerment Project",
-"category": "Travaux",
-"country": "RD Congo",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-12",
-"id": "wb-op00472552",
-"method": "Request for Bids",
-"object": "Travaux de Construction de deux écoles (Kazumba Sud 2) dans la Province de KASAI-CENTRAL",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P178684 – DRC Girls Learning and Empowerment Project",
-"published": "2026-10-01",
-"reference": "ZR-PAAF-544782-CW-RFB",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "wb-op00472552-travaux-construction-deux-ecoles-kazumba-sud-2-province-kasai",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00472552"
-},
-{
-"buyer": "Girls Learning and Empowerment Project",
-"category": "Travaux",
-"country": "RD Congo",
 "deadline": "2026-11-02T13:00",
 "delisted": "2026-11-03",
 "first_seen": "2026-10-12",
@@ -96537,29 +91411,6 @@
 "slug": "wb-op00472550-travaux-construction-deux-ecoles-kazumba-centre-province-kasai-central",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00472550"
-},
-{
-"buyer": "Girls Learning and Empowerment Project",
-"category": "Travaux",
-"country": "RD Congo",
-"deadline": "2026-10-30T15:00",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-12",
-"id": "wb-op00472524",
-"method": "Request for Bids",
-"object": "Travaux de Construction de trois écoles (Luiza 2 et 3) dans la Province de KASAI-CENTRAL",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P178684 – DRC Girls Learning and Empowerment Project",
-"published": "2026-10-01",
-"reference": "ZR-PAAF-544777-CW-RFB",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "wb-op00472524-travaux-construction-trois-ecoles-luiza-2-3-province-kasai",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00472524"
 },
 {
 "buyer": "Girls Learning and Empowerment Project",
@@ -96982,41 +91833,6 @@
 "variant": "Non"
 },
 {
-"bond": 13000.0,
-"buyer": "ESPACE - DISTRICT SANITAIRE AL HOCEIMA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:30",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et matériel médical, médico-technique et biomédical"
-],
-"env_clauses": false,
-"estimate": 660000.0,
-"first_seen": "2026-10-12",
-"id": "ma-q9t-1044403",
-"object": "Fourniture et installation des bistouris électriques destinés au bloc opératoire de l'hôpital Mohamed VI relevant du District Sanitaire Al Hoceima",
-"places": [
-"AL HOCEIMA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-01",
-"reference": "44/2026/dsah",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"sante"
-],
-"slug": "ma-q9t-1044403-fourniture-installation-bistouris-electriques-destines-bloc-operatoire-hopital-m",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044403&orgAcronyme=q9t",
-"variant": "Non"
-},
-{
 "buyer": "CENTRE HOSPITALIER REGIONAL D'OUJDA",
 "category": "Fournitures",
 "country": "Maroc",
@@ -97082,111 +91898,6 @@
 "slug": "ma-q1s-1043392-fourniture-installation-materiels-dequipement-dune-chaine-continue-trituration-o",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043392&orgAcronyme=q1s",
-"variant": "Non"
-},
-{
-"bond": 3700.0,
-"buyer": "Commune de OUED NAAM",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T12:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'éclairage publics"
-],
-"env_clauses": false,
-"estimate": 191520.0,
-"first_seen": "2026-10-12",
-"id": "ma-q0x-1044720",
-"object": "Travaux installation des Lampadaires LED pour l’éclairage publics aux différents Ksours de la Commune Territoriale Oued Naam, Province Errachidia",
-"places": [
-"MAROC",
-"ERRACHIDIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-01",
-"reference": "17/2026",
-"regions": [
-"Drâa-Tafilalet"
-],
-"reserved": false,
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "ma-q0x-1044720-travaux-installation-lampadaires-led-leclairage-publics-differents-ksours-commun",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044720&orgAcronyme=q0x",
-"variant": "Non"
-},
-{
-"bond": 200000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE HAOUZ",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Construction d'ouvrages d'art / Ouvrages d'art en béton armé ou compacté au rouleau, en acier et maçonnerie"
-],
-"env_clauses": false,
-"estimate": 10900260.0,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1044772",
-"object": "Travaux de construction du lycée collégial HASSANE IBN TABIT à la C.T. Tahnaout, relevant de la Province d’Al Haouz.",
-"places": [
-"Province d'Al Haouz",
-"MAROC"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-01",
-"reference": "55/INV/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1044772-travaux-construction-lycee-collegial-hassane-ibn-tabit-c-t",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044772&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 6000.0,
-"buyer": "Commune de LABYAR",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Services / Services de location sans option d’achat / Mobiliers"
-],
-"env_clauses": false,
-"estimate": 1000.0,
-"first_seen": "2026-10-12",
-"id": "ma-m8x-1044992",
-"object": "Location et exploitation du complexe touristique « Azlako » dans la commune de Labyar",
-"places": [
-"GUELMIM"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-01",
-"reference": "03/2026/CL",
-"regions": [
-"Guelmim-Oued Noun"
-],
-"reserved": false,
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "ma-m8x-1044992-location-exploitation-complexe-touristique-azlako-commune-labyar",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1044992&orgAcronyme=m8x",
 "variant": "Non"
 },
 {
@@ -100349,29 +95060,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-103899"
 },
 {
-"buyer": "AGIR",
-"category": "Services",
-"country": "Centrafrique",
-"deadline": "2026-10-30T10:30",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-12",
-"id": "wb-op00471142",
-"method": "Request for Bids",
-"object": "CONCEPTION, FOURNITURE ET INSTALLATION D’UN SYSTÈME INTEGRE DE GESTION DES RESSOURCES HUMAINES DE L’ETAT (SIGRHE)",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P174620 – CAR- Public Sector Digital Governance Project",
-"published": "2026-09-25",
-"reference": "157",
-"regions": [],
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "wb-op00471142-conception-fourniture-installation-dun-systeme-integre-gestion-ressources-humain",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00471142"
-},
-{
 "buyer": "AGEROUTE",
 "category": "Fournitures",
 "country": "Sénégal",
@@ -100625,40 +95313,6 @@
 "slug": "ma-q9t-1039663-maintenance-preventive-curative-materiel-medico-technique-centres-dhemodialyse-r",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1039663&orgAcronyme=q9t",
-"variant": "Non"
-},
-{
-"bond": 26500.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'EL JADIDA",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": false,
-"estimate": 1443893.4,
-"first_seen": "2026-10-12",
-"id": "ma-p8x-1042883",
-"object": "TRAVAUX D’EXTENSION DE L’ECOLE TNINE CHTOUKA, PAR (6) SIX SALLES DE CLASSE, A LA COMMUNE TERRITORIALE CHTOUKA. PROVINCE D’EL JADIDA",
-"places": [
-"EL JADIDA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-09-25",
-"reference": "68J./INV/2026",
-"regions": [
-"Casablanca-Settat"
-],
-"reserved": false,
-"sectors": [
-"btp"
-],
-"slug": "ma-p8x-1042883-travaux-dextension-lecole-tnine-chtouka-6-six-salles-classe",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1042883&orgAcronyme=p8x",
 "variant": "Non"
 },
 {
@@ -101426,30 +96080,6 @@
 "slug": "wb-op00470683-recrutement-cabinet-developpement-deploiement-dun-systeme-passation-marches-publ",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00470683"
-},
-{
-"buyer": "Ministry of Infrastructure, Equipment and Social Housing",
-"category": "Travaux",
-"country": "Burundi",
-"deadline": "2026-10-30T00:00",
-"delisted": "2026-10-31",
-"first_seen": "2026-10-12",
-"id": "wb-op00470525",
-"method": "Request for Bids",
-"object": "Travaux d'installation des plaques solaires au niveau des bassins de traitement des eaux usées de BUTERERE",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P177146 – Urban Resilience Emergency Project",
-"published": "2026-09-23",
-"reference": "BI-MIELS-PIU-573766-CW-RFB",
-"regions": [],
-"sectors": [
-"energie",
-"btp"
-],
-"slug": "wb-op00470525-travaux-installation-plaques-solaires-niveau-bassins-traitement-eaux-usees",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00470525"
 },
 {
 "buyer": "Présidence de la République",
@@ -102221,41 +96851,6 @@
 "slug": "ma-o8p-1042067-travaux-construction-mise-niveau-linstitut-agronomique-veterinaire-hassan-ii",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1042067&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
-"bond": 91758.0,
-"buyer": "LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI KACEM",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’équipements de la route et des voiries"
-],
-"env_clauses": true,
-"estimate": 4587900.0,
-"first_seen": "2026-10-12",
-"id": "ma-o8p-1040675",
-"object": "Travaux de signalisation verticale et dispositifs de sécurité des routes relevant du réseau routier de la DPETL de Sidi Kacem (PA2026)\n–Lot unique Province de Sidi Kacem-",
-"places": [
-"SIDI KACEM"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-09-22",
-"reference": "SK48/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"sante",
-"btp"
-],
-"slug": "ma-o8p-1040675-travaux-signalisation-verticale-dispositifs-securite-routes-relevant-reseau-rout",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1040675&orgAcronyme=o8p",
 "variant": "Non"
 },
 {
@@ -103685,42 +98280,6 @@
 "variant": "Non"
 },
 {
-"bond": 140000.0,
-"buyer": "TRESORERIE GENERALE DU ROYAUME",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T10:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"env_clauses": false,
-"estimate": 7382400.0,
-"first_seen": "2026-10-12",
-"id": "ma-g8e-1031070",
-"object": "L’acquisition, l’installation et la mise en œuvre d’une solution Réseau DATA CENTER (matériels et logiciels) pour le compte de la Trésorerie Générale du Royaume ainsi que les prestations de formation et de maintenance y afférentes, en lot unique.",
-"places": [
-"RABAT"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-09-15",
-"reference": "44/2026/TGR",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"informatique-telecoms",
-"vehicules-transport"
-],
-"slug": "ma-g8e-1031070-lacquisition-linstallation-mise-uvre-dune-solution-reseau-data-center",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1031070&orgAcronyme=g8e",
-"variant": "Non",
-"visit": "22/10/2026 11:00"
-},
-{
 "bond": 50000.0,
 "buyer": "OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
 "category": "Travaux",
@@ -104007,40 +98566,6 @@
 "slug": "wb-op00462357-acquisition-dune-draisine-denregistrement-parametres-geometriques-voie-ferree",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00462357"
-},
-{
-"bond": 120000.0,
-"buyer": "Commune urbaine Khemisset",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-10-30T11:00",
-"delisted": "2026-10-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et matériel médical, médico-technique et biomédical"
-],
-"env_clauses": false,
-"estimate": 7806360.0,
-"first_seen": "2026-10-12",
-"id": "ma-s3z-1025388",
-"object": "Acquisition, installation des équipements au profit de la morgue de khemisset. (en lot unique)",
-"places": [
-"KHEMISSET"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-09-11",
-"reference": "17/2026",
-"regions": [
-"Rabat-Salé-Kénitra"
-],
-"reserved": false,
-"sectors": [
-"sante"
-],
-"slug": "ma-s3z-1025388-acquisition-installation-equipements-profit-morgue-khemisset",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1025388&orgAcronyme=s3z",
-"variant": "Non"
 },
 {
 "bond": 18000.0,
