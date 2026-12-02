@@ -1,5 +1,93 @@
 [
 {
+"buyer": "UGP STAR EST",
+"category": "Travaux",
+"country": "RD Congo",
+"deadline": "2027-01-20T11:00",
+"first_seen": "2026-12-02",
+"id": "wb-op00484735",
+"method": "Request for Bids",
+"object": "Travaux de construction de 20 Infrastructures communautaire de Développement de Base (IDB)dans la province du Mai-Ndombe dans le cadre de la mise en œuvre du Projet STAR RDC",
+"places": [],
+"procedure": "Appel d'offres",
+"project": "P175834 – Stabilization and Recovery in Eastern DRC",
+"published": "2026-11-30",
+"reference": "ZR-STAR EST-585073-CW-RFB",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "wb-op00484735-travaux-construction-20-infrastructures-communautaire-developpement-base-idb-pro",
+"source": "BM",
+"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484735"
+},
+{
+"buyer": "Madagascar Youth Skills for Economic Transformation and Jobs Project",
+"category": "Services de consultants",
+"country": "Madagascar",
+"deadline": "2026-12-04T16:00",
+"first_seen": "2026-12-02",
+"id": "wb-op00484646",
+"method": "Individual Consultant Selection",
+"object": "Recrutement 01 RAF",
+"places": [],
+"procedure": "Appel à manifestation d'intérêt",
+"project": "P510605 – Madagascar Youth Skills for Economic Transformation and Jobs Project",
+"published": "2026-11-30",
+"reference": "MG-MYSET49-4-563834-CS-INDV",
+"regions": [],
+"sectors": [
+"autre"
+],
+"slug": "wb-op00484646-recrutement-01-raf",
+"source": "BM",
+"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484646"
+},
+{
+"buyer": "UGP STAR EST",
+"category": "Travaux",
+"country": "RD Congo",
+"deadline": "2027-01-18T11:00",
+"first_seen": "2026-12-02",
+"id": "wb-op00484623",
+"method": "Request for Bids",
+"object": "Travaux de construction de 28 Infrastructures communautaire de Développement de Base (IDB) dans la province du KWANGO dans le cadre de la mise en œuvre du Projet STAR RDC",
+"places": [],
+"procedure": "Appel d'offres",
+"project": "P175834 – Stabilization and Recovery in Eastern DRC",
+"published": "2026-11-30",
+"reference": "ZR-STAR EST-585076-CW-RFB",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "wb-op00484623-travaux-construction-28-infrastructures-communautaire-developpement-base-idb-pro",
+"source": "BM",
+"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484623"
+},
+{
+"buyer": "Ministry of Infrastructure, Equipment and Social Housing",
+"category": "Services de consultants",
+"country": "Burundi",
+"deadline": "2026-12-17T00:00",
+"first_seen": "2026-12-02",
+"id": "wb-op00484505",
+"method": "Consultant Qualification  Selection",
+"object": "Recrutement d'un Cabinet /firme pour l' élaboration des études d'impact environnemental et social ( EIES) des infrastructures à faible regret du projet pour la protection des rives du Lac Tanganyika & pour la Lutte contre les Inondations de Gatumba",
+"places": [],
+"procedure": "Appel à manifestation d'intérêt",
+"project": "P177146 – Urban Resilience Emergency Project",
+"published": "2026-11-30",
+"reference": "BI-MIELS-PIU-584416-CS-CQS",
+"regions": [],
+"sectors": [
+"etudes-conseil"
+],
+"slug": "wb-op00484505-recrutement-cabinet-firme-elaboration-etudes-impact-environnemental-social-eies",
+"source": "BM",
+"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484505"
+},
+{
 "buyer": "Agence pour la Gestion de la Logistique des Officiels",
 "category": "Fournitures",
 "country": "Bénin",
@@ -2263,6 +2351,7 @@
 "category": "Fournitures",
 "country": "Afrique de l'Ouest et du Centre (régional)",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "first_seen": "2026-11-18",
 "id": "wb-op00482218",
 "method": "Request for Quotations",
@@ -2757,6 +2846,7 @@
 "category": "Services de consultants",
 "country": "Madagascar",
 "deadline": "2026-12-01T23:00",
+"delisted": "2026-12-02",
 "first_seen": "2026-11-17",
 "id": "wb-op00481671",
 "method": "Individual Consultant Selection",
@@ -5321,6 +5411,7 @@
 "category": "Services de consultants",
 "country": "Côte d'Ivoire",
 "deadline": "2026-12-01T11:00",
+"delisted": "2026-12-02",
 "first_seen": "2026-11-11",
 "id": "wb-op00480370",
 "method": "Quality And Cost-Based Selection",
@@ -5344,6 +5435,7 @@
 "category": "Services de consultants",
 "country": "Côte d'Ivoire",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "first_seen": "2026-11-11",
 "id": "wb-op00480365",
 "method": "Quality And Cost-Based Selection",
@@ -5964,6 +6056,7 @@
 "category": "Services",
 "country": "Bénin",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "first_seen": "2026-11-10",
 "id": "bj-1261280",
 "object": "Accord-cadre à bons de commande de trois (3) ans pour l'entretien des espaces verts du campus d'Abomey-Calavi au profit du Rectorat.",
@@ -6423,6 +6516,7 @@
 "category": "Services de consultants",
 "country": "Bénin",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "first_seen": "2026-11-09",
 "id": "bj-1260595",
 "object": "Recrutement d’un cabinet pour l'étude d'Impact Environnemental et social du projet de construction du cimetière communal de Banamè (lot 1) et d’un cabinet pour les études de faisabilité technique et financière du projet de construction et d’équipement d’un cimetière à Banamè dans la Commune de Zagnanado (lot 2).",
@@ -7298,6 +7392,7 @@
 "category": "Travaux",
 "country": "Bénin",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "first_seen": "2026-11-06",
 "id": "bj-1259637",
 "lots": 3,
@@ -10253,6 +10348,7 @@
 "category": "Travaux",
 "country": "Niger",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "first_seen": "2026-10-30",
 "id": "wb-op00478021",
 "method": "Request for Bids",
@@ -18339,6 +18435,7 @@
 "category": "Services",
 "country": "Maroc",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
@@ -23101,6 +23198,7 @@
 "category": "Fournitures",
 "country": "Maroc",
 "deadline": "2026-12-01T10:30",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Fournitures / Matériel et articles de literie, de couchage, de cuisine et de buanderie / Matériel et articles de literie et de couchage"
@@ -25849,6 +25947,7 @@
 "category": "Fournitures",
 "country": "Maroc",
 "deadline": "2026-12-01T11:00",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Fournitures / Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange"
@@ -31671,6 +31770,7 @@
 "category": "Fournitures",
 "country": "Maroc",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Fournitures / Matériel technique, de lutte contre l’incendie et pièces de rechange / Matériel technique"
@@ -36926,6 +37026,7 @@
 "category": "Fournitures",
 "country": "Maroc",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
@@ -40306,6 +40407,7 @@
 "category": "Fournitures",
 "country": "Maroc",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Médicaments et produits pharmaceutiques et parapharmaceutiques"
@@ -40337,6 +40439,7 @@
 "category": "Fournitures",
 "country": "Maroc",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Médicaments et produits pharmaceutiques et parapharmaceutiques"
@@ -47796,6 +47899,7 @@
 "category": "Services",
 "country": "Maroc",
 "deadline": "2026-12-01T10:00",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
@@ -51083,6 +51187,7 @@
 "category": "Fournitures",
 "country": "Maroc",
 "deadline": "2026-12-01T11:00",
+"delisted": "2026-12-02",
 "detail_checked": true,
 "domains": [
 "Fournitures / Matériel et articles de literie, de couchage, de cuisine et de buanderie / Appareils et ustensiles de cuisine"
