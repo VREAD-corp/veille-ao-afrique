@@ -243,18 +243,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-a2a-1039935": {
-"bond": 40000.0,
-"buyer_full": "MATEEE / MATEEE - MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL, DE L'URBANISME, DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE",
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Véhicules à moteur (automobiles, navires, avions….)"
-],
-"estimate": 2600249.94,
-"fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-a2a-1044614": {
 "bond": 15000.0,
 "buyer_full": "MATEEE / MATEEE - MINISTERE DE L'AMENAGEMENT DU TERRITOIRE NATIONAL, DE L'URBANISME, DE L'HABITAT ET DE LA POLITIQUE DE LA VILLE",
@@ -315,19 +303,6 @@
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
-},
-"ma-b1d-1045339": {
-"bond": 50000.0,
-"buyer_full": "RLB / CUL - Commune urbaine de LAAYOUNE",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d'entretien des routes, voirie et voies ferrées"
-],
-"estimate": 5346000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "29/10/2026 11:00"
 },
 "ma-b1d-1050837": {
 "bond": 22000.0,
@@ -424,36 +399,12 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-d0q-1046081": {
-"bond": 33600.0,
-"buyer_full": "RTAH / PT / CAPT - COMMUNE D'AJDIR PROVINCE DE TAZA",
-"domains": [
-"Travaux / Terrassements / Travaux de fouilles"
-],
-"estimate": 1679796.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-d0q-1046366": {
 "buyer_full": "RTAH / CRL - Commune rurale de LAMRIJA",
 "domains": [
 "Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers"
 ],
 "fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d0q-1047003": {
-"bond": 17600.0,
-"buyer_full": "RTAH / CRSM - Commune rurale de SIDI MOKHFI",
-"domains": [
-"Fournitures / Engins de chantier, matériel de manutention et de levage / Engins de chantier"
-],
-"estimate": 880000.0,
-"fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -469,42 +420,6 @@
 "meeting": "Date et heure : Visites des lieux : Variante :",
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
-},
-"ma-d0q-1047271": {
-"bond": 10000.0,
-"buyer_full": "RTAH / CRT - Commune rurale de TAFRANT",
-"domains": [
-"Services / Services de location sans option d’achat / Mobiliers"
-],
-"estimate": 161800.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d0q-1047275": {
-"bond": 3000.0,
-"buyer_full": "RTAH / CRT - Commune rurale de TAFRANT",
-"domains": [
-"Services / Services de location sans option d’achat / Mobiliers"
-],
-"estimate": 10000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d0q-1047807": {
-"bond": 10000.0,
-"buyer_full": "RTAH / CRZ - COMMUNE RURALE DE ZRARDA",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"estimate": 170000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
 },
 "ma-d0q-1048227": {
 "bond": 50000.0,
@@ -776,20 +691,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-d4q-1038378": {
-"bond": 1200000.0,
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Travaux / Travaux hydrauliques, maritimes et fluviaux / Travaux d'installation d'équipements hydro électromécaniques pour ouvrages hydrauliques"
-],
-"estimate": 118200000.0,
-"fetched": "2026-10-18",
-"meeting": "Date et heure : 17/09/2026 10:00",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Oui",
-"visit": "24/09/2026 10:00"
-},
 "ma-d4q-1038498": {
 "allotment": "2 Lots",
 "buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
@@ -802,29 +703,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-d4q-1038869": {
-"bond": 18000.0,
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Travaux / Travaux d’installation / Travaux d’installation de matériel et équipements hydro-électromécaniques, électroniques, électromécaniques et similaires"
-],
-"estimate": 1800000.0,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1039322": {
-"bond": 50000.0,
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Pose de conduites d'eau potable"
-],
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-d4q-1039331": {
 "bond": 9000.0,
 "buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
@@ -832,18 +710,6 @@
 "Travaux / Construction d'ouvrages d'art / Ouvrages d'art en béton armé ou compacté au rouleau, en acier et maçonnerie"
 ],
 "estimate": 900000.0,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1039341": {
-"bond": 89800.0,
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Pose de conduites d'eau potable"
-],
-"estimate": 8973180.0,
 "fetched": "2026-10-18",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -1070,18 +936,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-d4q-1046248": {
-"buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
-"domains": [
-"Travaux / Travaux d’installation / Travaux d'installation de climatisation et chauffage"
-],
-"estimate": 493182.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non",
-"visit": "14/10/2026 10:00"
-},
 "ma-d4q-1046419": {
 "allotment": "3 Lots",
 "buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
@@ -1192,80 +1046,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-d4q-1048195": {
-"bond": 1000.0,
-"buyer_full": "MEMEE / ABHSMD - AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA",
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Mobilier de bureau"
-],
-"estimate": 111000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d4q-1048200": {
-"bond": 30000.0,
-"buyer_full": "MEMEE / ABHSMD - AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"estimate": 2995200.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1048215": {
-"bond": 12000.0,
-"buyer_full": "MEMEE / ABHSMD - AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA",
-"domains": [
-"Travaux / Travaux hydrauliques, maritimes et fluviaux / Travaux d'installation d'équipements hydro électromécaniques pour ouvrages hydrauliques"
-],
-"estimate": 1191600.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d4q-1048225": {
-"bond": 11000.0,
-"buyer_full": "MEMEE / ABHSMD - AGENCE DU BASSIN HYDRAULIQUE DE SOUSS MASSA",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 1041810.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d4q-1048432": {
-"bond": 30000.0,
-"buyer_full": "MEMEE / ABHBC - AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA",
-"domains": [
-"Travaux / Travaux hydrauliques, maritimes et fluviaux / Travaux maritimes et fluviaux sous l'eau"
-],
-"estimate": 1680000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non",
-"visit": "29/10/2026 10:00"
-},
-"ma-d4q-1048437": {
-"bond": 15000.0,
-"buyer_full": "MEMEE / ABHBC - AGENCE DU BASSAIN HYDRAULIQUE DU BOUREGREG ET DE LA CHAOUIA",
-"domains": [
-"Travaux / Travaux hydrauliques, maritimes et fluviaux / Travaux maritimes et fluviaux sous l'eau"
-],
-"estimate": 924000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non",
-"visit": "29/10/2026 10:00"
-},
 "ma-d4q-1048509": {
 "bond": 50000.0,
 "buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
@@ -1289,30 +1069,6 @@
 "meeting": "Date et heure : Visites des lieux : Variante :",
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
-},
-"ma-d4q-1048664": {
-"bond": 60000.0,
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Travaux / Fondations, injections, parois moulées, sondages et forages / Forage hydrogéologique"
-],
-"estimate": 6000000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1048717": {
-"bond": 20000.0,
-"buyer_full": "MEMEE / ABHOER - AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 2084268.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
 },
 "ma-d4q-1048734": {
 "bond": 500000.0,
@@ -1399,30 +1155,6 @@
 "variant": "Non",
 "visit": "27/10/2026 10:00"
 },
-"ma-d4q-1049121": {
-"bond": 70000.0,
-"buyer_full": "MEMEE / ABHOER - AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes et enquêtes statistiques et de recensement"
-],
-"estimate": 4499280.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d4q-1049144": {
-"bond": 7000.0,
-"buyer_full": "MEMEE / ABHOER - AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA",
-"domains": [
-"Services / Services courants / Impression de documents, brochures, maquettes et services connexes"
-],
-"estimate": 407280.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-d4q-1049145": {
 "bond": 20000.0,
 "buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
@@ -1430,102 +1162,6 @@
 "Travaux / Travaux d’électricité / Travaux d'installation pour usage industriel"
 ],
 "estimate": 1161000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1049158": {
-"bond": 9000.0,
-"buyer_full": "MEMEE / ABHOER - AGENCE DU BASSIN HYDRAULIQUE DE L'OUM-ER-RBIA",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Accompagnement dans la mise en œuvre de projet, pilotage des travaux Et coordination"
-],
-"estimate": 493200.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1049184": {
-"bond": 2500.0,
-"buyer_full": "MEMEE / ABHMO - AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"estimate": 180000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d4q-1049195": {
-"bond": 13500.0,
-"buyer_full": "MEMEE / ABHMO - AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Progiciels"
-],
-"estimate": 990000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1049197": {
-"bond": 4500.0,
-"buyer_full": "MEMEE / ABHMO - AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"estimate": 444662.4,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d4q-1049199": {
-"bond": 40000.0,
-"buyer_full": "MEMEE / ABHMO - AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 2040000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1049200": {
-"bond": 3000.0,
-"buyer_full": "MEMEE / ABHMO - AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 200000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d4q-1049202": {
-"bond": 6000.0,
-"buyer_full": "MEMEE / ABHMO - AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 350000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-d4q-1049203": {
-"bond": 15000.0,
-"buyer_full": "MEMEE / ABHMO - AGENCE DU BASSIN HYDRAULIQUE DE MOULOUYA",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 2148378.12,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -2189,18 +1825,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-d8t-1040356": {
-"bond": 42000.0,
-"buyer_full": "MJS / DPSDEAEMCJB - DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 2184329.28,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-d8t-1046669": {
 "bond": 58000.0,
 "buyer_full": "MJS / DPSDEAEMCJB - DELEGUE PROVINCIAL DU SECRETARIAT D'ETAT AUPRES DU 1ER MINISTRE CHARGE DE LA JEUNESSE A BOUJDOUR",
@@ -2260,19 +1884,6 @@
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
-},
-"ma-e5w-1048342": {
-"bond": 26800.0,
-"buyer_full": "RFM / CUF - Commune urbaine de FES",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 1341900.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "28/10/2026 11:00"
 },
 "ma-e5w-1048405": {
 "bond": 28000.0,
@@ -2402,18 +2013,6 @@
 ],
 "estimate": 379200.0,
 "fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-e5w-1050405": {
-"bond": 1600.0,
-"buyer_full": "RFM / AA - Arrondissement AGDAL",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et maintenance des équipements informatiques (matériel, logiciels, progiciels )"
-],
-"estimate": 82440.0,
-"fetched": "2026-10-16",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -2571,28 +2170,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-f4g-1049237": {
-"bond": 60000.0,
-"buyer_full": "MHAI / DM - Direction des Mosquées",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-f4g-1049239": {
-"bond": 54000.0,
-"buyer_full": "MHAI / DM - Direction des Mosquées",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-f4g-1050300": {
 "bond": 65000.0,
 "buyer_full": "MHAI / DH - DIRECTEUR DES HABOUS",
@@ -2611,17 +2188,6 @@
 "Services / Etudes d’ingénierie / Etude de diagnostic, de qualité et de mise à niveau"
 ],
 "fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-f4g-1051174": {
-"bond": 10000.0,
-"buyer_full": "MHAI / MHAI - MINISTERE DES HABOUS ET DES AFFAIRES ISLAMIQUES",
-"domains": [
-"Travaux / Travaux d’étanchéité, isolation, plomberie et menuiserie / Travaux d'étanchéité"
-],
-"fetched": "2026-10-19",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -2709,18 +2275,6 @@
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
-},
-"ma-f8y-1048631": {
-"allotment": "2 Lots",
-"buyer_full": "RO / CUN - Commune urbaine de NAIMA",
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Matériel de bureau"
-],
-"fetched": "2026-10-13",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
 },
 "ma-f8y-1049947": {
 "bond": 55000.0,
@@ -2951,18 +2505,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-f9f-1043597": {
-"bond": 2500.0,
-"buyer_full": "RSMD / CUDE - Commune urbaine de DCHEIRA ELJIHADIA",
-"domains": [
-"Services / Etudes d’ingénierie / Etude d’avant-projet, d’indentification, et de recueil des données"
-],
-"estimate": 139200.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-f9f-1044264": {
 "bond": 20000.0,
 "buyer_full": "RSMD / CUT - Commune urbaine de TAFRAOUT",
@@ -2995,18 +2537,6 @@
 ],
 "estimate": 1280000.0,
 "fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-f9f-1045629": {
-"bond": 17000.0,
-"buyer_full": "RSMD / CUO - Commune urbaine de OUARZAZATE",
-"domains": [
-"Fournitures / Engins de chantier, matériel de manutention et de levage / Engins de chantier"
-],
-"estimate": 996000.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -3105,18 +2635,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-f9f-1047437": {
-"bond": 100000.0,
-"buyer_full": "RSMD / CRTN - Commune rurale de TIDSI-NISSENDALENE",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux des structures de chaussées en enrobé à froid, grave émulsion ou grave ciment"
-],
-"estimate": 5064840.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
 "ma-f9f-1047450": {
 "bond": 85000.0,
 "buyer_full": "RSMD / PZ - Province de ZAGORA",
@@ -3161,18 +2679,6 @@
 ],
 "estimate": 956172.0,
 "fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-f9f-1047735": {
-"bond": 10000.0,
-"buyer_full": "RSMD / CRA - Commune AOUGUENZ",
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'éclairage publics"
-],
-"estimate": 479520.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -3437,18 +2943,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1027578": {
-"bond": 14000.0,
-"buyer_full": "M6 / MI - MINISTERE DE L'INTERIEUR",
-"domains": [
-"Fournitures / Matériel et articles de literie, de couchage, de cuisine et de buanderie / Appareils et ustensiles de cuisine"
-],
-"estimate": 987876.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
 "ma-g3h-1027582": {
 "bond": 20000.0,
 "buyer_full": "M6 / MI - MINISTERE DE L'INTERIEUR",
@@ -3457,18 +2951,6 @@
 ],
 "estimate": 1872000.0,
 "fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1028626": {
-"bond": 72130.0,
-"buyer_full": "M6 / CSNF - CHEF DE LA SURETE NATIONALE A FES",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et nettoyage des bâtiments administratifs"
-],
-"estimate": 3606564.0,
-"fetched": "2026-10-17",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -3654,18 +3136,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1040126": {
-"bond": 70000.0,
-"buyer_full": "M6 / GPY - Gouverneur de la Province de Youssoufia",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 4968600.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-g3h-1040157": {
 "bond": 200000.0,
 "buyer_full": "M6 / SISC - SOCIETE DES INFRASTRUCTURES SPORTIVES DE CASABLANCA - CASAREGIONSPORT S.A",
@@ -3736,18 +3206,6 @@
 ],
 "estimate": 4323996.0,
 "fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1041777": {
-"bond": 15000.0,
-"buyer_full": "M6 / GPS - GOUVERNEUR DE LA PROVINCE DE SETTAT",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 890075.04,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -3833,18 +3291,6 @@
 ],
 "estimate": 577356.0,
 "fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-g3h-1043866": {
-"bond": 10900.0,
-"buyer_full": "M6 / PM - Province de Midelt",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises traitées et enrobées à chaud"
-],
-"estimate": 546864.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": true,
 "variant": "Non"
@@ -3957,17 +3403,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1044783": {
-"buyer_full": "M6 / WRBKGPB - WALI DE LA REGION DE BENIMELLAL KHENIFRA ET GOUVERNEUR DE LA PROVINCE DE BENI MELLAL",
-"domains": [
-"Fournitures / Objets d’art, articles artistiques, de divertissement et de médiathèque / objets d’art (Tableau, sculpture…..)"
-],
-"estimate": 1569624.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-g3h-1044839": {
 "bond": 10000.0,
 "buyer_full": "M6 / WRDTGPE - WALI DE LA REGION DRAA - TAFILALET ET GOUVERNEUR DE LA PROVINCE D'ERRACHIDIA",
@@ -3987,18 +3422,6 @@
 "Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
 ],
 "estimate": 199969.2,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1045024": {
-"bond": 25000.0,
-"buyer_full": "M6 / GPFA - GOUVERNEUR DE LA PROVINCE DE FAHS-ANJRA",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 1525239.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -4138,30 +3561,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1045866": {
-"bond": 40000.0,
-"buyer_full": "M6 / WREGCBHGPK - GOUVERNEUR PROVINCIAL DE KENITRA",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 2418826.8,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-g3h-1045977": {
-"bond": 15000.0,
-"buyer_full": "M6 / GDI - GOUVERNEUR DE LA PROVINCE D'IFRANE",
-"domains": [
-"Travaux / Travaux de revêtement, platerie et peinture / Revêtements en parquets et synthétiques"
-],
-"estimate": 1195872.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-g3h-1046198": {
 "bond": 1000.0,
 "buyer_full": "M6 / GPS - GOUVERNEUR DE LA PROVINCE DE SETTAT",
@@ -4246,90 +3645,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1046954": {
-"bond": 5000.0,
-"buyer_full": "M6 / GK - GOUVERNEUR DE KHOURIBGA",
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Fournitures de bureau"
-],
-"estimate": 296696.4,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-g3h-1046957": {
-"bond": 3000.0,
-"buyer_full": "M6 / GK - GOUVERNEUR DE KHOURIBGA",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"estimate": 197946.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-g3h-1047008": {
-"allotment": "2 Lots",
-"buyer_full": "M6 / AUN - AGENCE URBAINE DE NADOR",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"fetched": "2026-10-14",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
-"ma-g3h-1047013": {
-"bond": 3000.0,
-"buyer_full": "M6 / AUN - AGENCE URBAINE DE NADOR",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Logiciels utilitaires, middlewares, sécurités, messageries, collaboration et autres"
-],
-"estimate": 179083.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1047063": {
-"bond": 1000.0,
-"buyer_full": "M6 / AUN - AGENCE URBAINE DE NADOR",
-"domains": [
-"Services / Services de technologies de l'information et télécommunications / Hébergement, infogérance des systèmes d'information et services connexe"
-],
-"estimate": 60000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1047167": {
-"bond": 2500.0,
-"buyer_full": "M6 / AUN - AGENCE URBAINE DE NADOR",
-"domains": [
-"Services / Transport, collecte et services connexes / Transport de personnel et des délégations"
-],
-"estimate": 158400.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1047354": {
-"allotment": "2 Lots",
-"buyer_full": "M6 / SRMCS - SOCIETE REGIONALE MULTISERVICES CASABLANCA - SETTAT SA",
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"fetched": "2026-10-13",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
 "ma-g3h-1047361": {
 "bond": 9000.0,
 "buyer_full": "M6 / PM - Province de Midelt",
@@ -4362,18 +3677,6 @@
 ],
 "estimate": 4113603.0,
 "fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1047478": {
-"bond": 70000.0,
-"buyer_full": "M6 / GPY - Gouverneur de la Province de Youssoufia",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 4998600.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -4498,18 +3801,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1047949": {
-"bond": 6500.0,
-"buyer_full": "M6 / SRMCS - SOCIETE REGIONALE MULTISERVICES CASABLANCA - SETTAT SA",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Accompagnement dans la mise en œuvre de projet, pilotage des travaux Et coordination"
-],
-"estimate": 506880.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Oui"
-},
 "ma-g3h-1047964": {
 "bond": 10000.0,
 "buyer_full": "M6 / WRFBGPFJDD - WALI DE LA REGION FES-BOULMANE ET GOUVERNEUR PREFECTORAL FES JDID DAR DBIBAGH",
@@ -4546,18 +3837,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1048320": {
-"bond": 6500.0,
-"buyer_full": "M6 / GPF - GOUVERNEUR DE LA PROVINCE DE FIGUIG",
-"domains": [
-"Fournitures / Produits alimentaires, d’élevage, de la pêche, d’agriculture, d’horticulture et pépinière / Produits alimentaires pour usage humain"
-],
-"estimate": 325584.0,
-"fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
 "ma-g3h-1048462": {
 "bond": 6000.0,
 "buyer_full": "M6 / WROGPOA - WALI LA REGION DE L'ORIENTAL ET GOUVERNEUR DE LA PREFECTURE OUJDA ANGAD",
@@ -4570,30 +3849,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1048473": {
-"bond": 19500.0,
-"buyer_full": "M6 / SRMRSK - SOCIETE REGIONALE MULTISERVICES RABAT - SALE - KENITRA SA",
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'installation pour usages courants de grands ensembles d'habitat ou de lieux publics"
-],
-"estimate": 1063918.44,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1048480": {
-"bond": 22000.0,
-"buyer_full": "M6 / SRMRSK - SOCIETE REGIONALE MULTISERVICES RABAT - SALE - KENITRA SA",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Travaux de réseaux téléphoniques"
-],
-"estimate": 1200000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
 "ma-g3h-1048486": {
 "bond": 45000.0,
 "buyer_full": "M6 / GK - GOUVERNEUR DE KHOURIBGA",
@@ -4602,42 +3857,6 @@
 ],
 "estimate": 2256000.0,
 "fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1048491": {
-"bond": 43500.0,
-"buyer_full": "M6 / SRMRSK - SOCIETE REGIONALE MULTISERVICES RABAT - SALE - KENITRA SA",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Ouvrages d'assainissement"
-],
-"estimate": 2391600.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1048540": {
-"bond": 3000.0,
-"buyer_full": "M6 / AASLM - AGENCE POUR L'AMENAGEMENT DU SITE DE LA LAGUNE DE MARCHICA",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et nettoyage des bâtiments administratifs"
-],
-"estimate": 303121.73,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1048542": {
-"bond": 8000.0,
-"buyer_full": "M6 / AASLM - AGENCE POUR L'AMENAGEMENT DU SITE DE LA LAGUNE DE MARCHICA",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
-],
-"estimate": 796474.56,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -4673,18 +3892,6 @@
 "Fournitures / Matériel, mobilier et fournitures de bureau / Matériel de bureau"
 ],
 "estimate": 568080.0,
-"fetched": "2026-10-12",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1048771": {
-"bond": 260000.0,
-"buyer_full": "M6 / SDLASMA - Société de Développement Local Agadir Souss Massa Aménagement SA",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement"
-],
-"estimate": 17500188.0,
 "fetched": "2026-10-12",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -5149,19 +4356,6 @@
 "meeting": "Date et heure : Visites des lieux : Variante :",
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
-},
-"ma-g3h-1049704": {
-"bond": 65000.0,
-"buyer_full": "M6 / REDAL - REDAL",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Ouvrages d'assainissement"
-],
-"estimate": 4082400.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "28/10/2026 10:00"
 },
 "ma-g3h-1049731": {
 "bond": 37500.0,
@@ -6240,18 +5434,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-g8e-1034913": {
-"bond": 10000.0,
-"buyer_full": "MEF / DDIIR - DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 1188600.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-g8e-1036755": {
 "bond": 9000.0,
 "buyer_full": "MEF / DDIIR - DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT",
@@ -6433,42 +5615,6 @@
 ],
 "estimate": 3144996.0,
 "fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g8e-1048760": {
-"allotment": "2 Lots",
-"buyer_full": "MEF / RRA - RABAT REGION AMENAGEMENT",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"fetched": "2026-10-12",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
-"ma-g8e-1048764": {
-"bond": 170000.0,
-"buyer_full": "MEF / RRA - RABAT REGION AMENAGEMENT",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 11494750.6,
-"fetched": "2026-10-12",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g8e-1048767": {
-"bond": 170000.0,
-"buyer_full": "MEF / RRA - RABAT REGION AMENAGEMENT",
-"domains": [
-"Travaux / Travaux d’installation / Travaux d'installation de climatisation et chauffage"
-],
-"estimate": 11333805.12,
-"fetched": "2026-10-12",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -6739,18 +5885,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-h5r-1048620": {
-"bond": 4000.0,
-"buyer_full": "RCO / CRMG - Commune de M'GARTO",
-"domains": [
-"Services / Services de location sans option d’achat / Mobiliers"
-],
-"estimate": 8600.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
 "ma-h5r-1049427": {
 "allotment": "3 Lots",
 "buyer_full": "RCO / CRBY - COMMUNE DE BNI YKHLEF",
@@ -6882,30 +6016,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-i1t-1047817": {
-"bond": 140000.0,
-"buyer_full": "RGCBH / CRSR - Commune rurale de SIDI REDOUAN",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"estimate": 560000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-i1t-1047839": {
-"bond": 42000.0,
-"buyer_full": "RGCBH / CRSR - Commune rurale de SIDI REDOUAN",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"estimate": 10500.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-i1t-1049733": {
 "bond": 16000.0,
 "buyer_full": "RGCBH / CRSAAH - Commune SIDI AMEUR AL HADI",
@@ -6975,18 +6085,6 @@
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
-"variant": "Non"
-},
-"ma-j0w-1034952": {
-"bond": 6000.0,
-"buyer_full": "RMTA / CRA - Commune AGAFAY",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 421500.0,
-"fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": true,
 "variant": "Non"
 },
 "ma-j0w-1036684": {
@@ -7080,18 +6178,6 @@
 "Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Travaux d’adduction d’eau potable"
 ],
 "estimate": 259992.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j0w-1044808": {
-"bond": 6000.0,
-"buyer_full": "RMTA / CRLT - Commune LALLA TAKARKOUST",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 300000.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -7588,18 +6674,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-j8k-1042004": {
-"bond": 70000.0,
-"buyer_full": "MHUAE / AUR - AGENCE URBAINE DE RABAT-SALE",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 10000000.0,
-"fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-j8k-1046654": {
 "bond": 2800000.0,
 "buyer_full": "MHUAE / AOTTAH - AL OMRANE TANGER TETOUAN AL HOCEIMA",
@@ -7608,18 +6682,6 @@
 ],
 "estimate": 186659313.17,
 "fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j8k-1047447": {
-"bond": 86000.0,
-"buyer_full": "MHUAE / SAODT - Société AL Omrane Draa-Tafilalet",
-"domains": [
-"Travaux / Travaux de revêtement, platerie et peinture / Peinture générale de bâtiment"
-],
-"estimate": 5745960.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -7648,78 +6710,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-j8k-1048502": {
-"bond": 450000.0,
-"buyer_full": "MHUAE / SOF - SOCIETE AL OMRANE FES MEKNES",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 23245542.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j8k-1048644": {
-"bond": 750000.0,
-"buyer_full": "MHUAE / SOF - SOCIETE AL OMRANE FES MEKNES",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Routes et voiries en béton"
-],
-"estimate": 47498217.06,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j8k-1048694": {
-"bond": 400000.0,
-"buyer_full": "MHUAE / SOF - SOCIETE AL OMRANE FES MEKNES",
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'installation pour usage domestique de bâtiments courants"
-],
-"estimate": 24056682.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j8k-1048774": {
-"bond": 90000.0,
-"buyer_full": "MHUAE / AOTTAH - AL OMRANE TANGER TETOUAN AL HOCEIMA",
-"domains": [
-"Travaux / Travaux d’électricité / Travaux de branchement électrique"
-],
-"estimate": 6204354.0,
-"fetched": "2026-10-12",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j8k-1048775": {
-"bond": 21100.0,
-"buyer_full": "MHUAE / AOTTAH - AL OMRANE TANGER TETOUAN AL HOCEIMA",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises traitées et enrobées à chaud"
-],
-"estimate": 1412832.0,
-"fetched": "2026-10-12",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j8k-1048810": {
-"bond": 7500.0,
-"buyer_full": "MHUAE / AUKH - AGENCE URBAINE DE KHENIFRA",
-"domains": [
-"Services / Services architecturales et topographiques / Cartographie des zones urbaines et rurales"
-],
-"estimate": 395000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-j8k-1048811": {
 "buyer_full": "MHUAE / SOF - SOCIETE AL OMRANE FES MEKNES",
 "domains": [
@@ -7739,30 +6729,6 @@
 "Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
 ],
 "estimate": 16551554.83,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j8k-1048836": {
-"bond": 11000.0,
-"buyer_full": "MHUAE / AUKH - AGENCE URBAINE DE KHENIFRA",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 590000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-j8k-1048844": {
-"bond": 5500.0,
-"buyer_full": "MHUAE / AUKH - AGENCE URBAINE DE KHENIFRA",
-"domains": [
-"Services / Services architecturales et topographiques / Services d'architecture paysagère"
-],
-"estimate": 295000.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -8381,19 +7347,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-k2q-1034214": {
-"bond": 20000.0,
-"buyer_full": "MDMEMEE / DMN - DIRECTEUR DE LA METEOROLOGIE NATIONALE",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 2160132.0,
-"fetched": "2026-10-13",
-"meeting": "Date et heure : 28/10/2026 10:00",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-k2q-1034733": {
 "bond": 20000.0,
 "buyer_full": "MDMEMEE / DMN - DIRECTEUR DE LA METEOROLOGIE NATIONALE",
@@ -8444,18 +7397,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "04/11/2026 10:00"
-},
-"ma-k2q-1044215": {
-"bond": 5000.0,
-"buyer_full": "MDMEMEE / DRMNEF - DIRECTION REGIONALE DE LA METEOROLOGIE DU NORD EST FES",
-"domains": [
-"Fournitures / Matériel technique, de lutte contre l’incendie et pièces de rechange / Matériel technique"
-],
-"estimate": 255600.0,
-"fetched": "2026-10-20",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-k2q-1046769": {
 "allotment": "2 Lots",
@@ -8622,19 +7563,6 @@
 "variant": "Non",
 "visit": "09/11/2026 10:00"
 },
-"ma-k2q-1048520": {
-"bond": 10000.0,
-"buyer_full": "MDMEMEE / DMN - DIRECTEUR DE LA METEOROLOGIE NATIONALE",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 842712.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "29/10/2026 10:00"
-},
 "ma-k2q-1048819": {
 "bond": 60000.0,
 "buyer_full": "MDMEMEE / DAHR - DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES",
@@ -8709,30 +7637,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-l1f-1041276": {
-"bond": 5000.0,
-"buyer_full": "RTT / CUC - Commune urbaine de CHEFCHAOUEN",
-"domains": [
-"Fournitures / Matériaux de construction, plomberie, quincaillerie et outillages / Matériaux de construction"
-],
-"estimate": 299152.2,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-l1f-1046296": {
-"bond": 20000.0,
-"buyer_full": "RTT / CRKA - Commune rurale de KHEMIS ANJRA",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Pistes"
-],
-"estimate": 1174094.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-l1f-1046648": {
 "bond": 500000.0,
 "buyer_full": "RTT / AREPRTTH - AGENCE REGIONALE D'EXECUTION DES PROJETS DE LA REGION TANGER-TETOUAN-AL HOCEIMA",
@@ -8765,30 +7669,6 @@
 ],
 "estimate": 1327200.0,
 "fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-l1f-1047073": {
-"bond": 16400.0,
-"buyer_full": "RTT / CRS - Collectivité Territoriale de SAHEL",
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Véhicules à moteur (automobiles, navires, avions….)"
-],
-"estimate": 820000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-l1f-1049002": {
-"bond": 35000.0,
-"buyer_full": "RTT / PT - Province de TETOUAN",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Routes et voiries en béton"
-],
-"estimate": 21795325.2,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -8898,18 +7778,6 @@
 ],
 "estimate": 4199400.0,
 "fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-m1w-1048718": {
-"bond": 127000.0,
-"buyer_full": "MICIEN / PM - POSTE MAROC",
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Véhicules à moteur (automobiles, navires, avions….)"
-],
-"estimate": 6393600.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -9058,78 +7926,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-m8x-1049231": {
-"bond": 4000.0,
-"buyer_full": "RGON / AREPGON - AGENCE REGIONALE D'EXECUTION DES PROJETS GUELMIM OUED NOUN",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Audit des marchés"
-],
-"estimate": 228000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-m8x-1049234": {
-"bond": 3800.0,
-"buyer_full": "RGON / AREPGON - AGENCE REGIONALE D'EXECUTION DES PROJETS GUELMIM OUED NOUN",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Accompagnement dans la mise en œuvre de projet, pilotage des travaux Et coordination"
-],
-"estimate": 213900.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-m8x-1049238": {
-"bond": 150000.0,
-"buyer_full": "RGON / AREPGON - AGENCE REGIONALE D'EXECUTION DES PROJETS GUELMIM OUED NOUN",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 9890502.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-m8x-1049240": {
-"bond": 2000.0,
-"buyer_full": "RGON / AREPGON - AGENCE REGIONALE D'EXECUTION DES PROJETS GUELMIM OUED NOUN",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Accompagnement dans la mise en œuvre de projet, pilotage des travaux Et coordination"
-],
-"estimate": 113520.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-m8x-1049241": {
-"bond": 500000.0,
-"buyer_full": "RGON / AREPGON - AGENCE REGIONALE D'EXECUTION DES PROJETS GUELMIM OUED NOUN",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 28030206.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-m8x-1049242": {
-"allotment": "2 Lots",
-"buyer_full": "RGON / AREPGON - AGENCE REGIONALE D'EXECUTION DES PROJETS GUELMIM OUED NOUN",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Fournitures et consommables informatiques"
-],
-"fetched": "2026-10-14",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
 "ma-m8x-1049694": {
 "bond": 37000.0,
 "buyer_full": "RGON / AREPGON - AGENCE REGIONALE D'EXECUTION DES PROJETS GUELMIM OUED NOUN",
@@ -9221,19 +8017,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-o4d-1048526": {
-"bond": 215000.0,
-"buyer_full": "MEFPE / OFPPT - OFFICE DE LA FORMATION PROFESSIONNELLE ET DE LA PROMOTION DU TRAVAIL",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 13737000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "28/10/2026 11:00"
-},
 "ma-o4d-1048691": {
 "bond": 35000.0,
 "buyer_full": "MEFPE / CNSS / POLY-HAYHASSANI - POLYCLINIQUE CNSS – HAY HASSANI",
@@ -9241,18 +8024,6 @@
 "Travaux / Aménagement de jardins, d'espaces verts / Aménagement d'espaces verts et jardins et apports de terres végétales"
 ],
 "estimate": 1837704.6,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o4d-1049182": {
-"bond": 8000.0,
-"buyer_full": "MEFPE / OFPPT / DRTTA - OFPPT/ DIRECTION REGIONALE TANGER - TETOUAN - AL HOCEIMA",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"estimate": 408100.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -9329,18 +8100,6 @@
 "fetched": "2026-10-16",
 "notice_type": "Annonce de consultation",
 "reserved": false,
-"variant": "Non"
-},
-"ma-o4d-1050247": {
-"bond": 2212.0,
-"buyer_full": "MEFPE / OFPPT / CFPSSK - OFPPT / COMPLEXE DE FORMATION PROFESSIONNELLE SEBOU SAKNIA - KENITRA",
-"domains": [
-"Fournitures / Produits alimentaires, d’élevage, de la pêche, d’agriculture, d’horticulture et pépinière / Produits alimentaires pour usage humain"
-],
-"estimate": 126347.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": true,
 "variant": "Non"
 },
 "ma-o4d-1050259": {
@@ -9474,19 +8233,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1036760": {
-"bond": 430000.0,
-"buyer_full": "M3 / ANP / ANPDPSR - AGENCE NATIONALE DES PORTS/ DIRECTION DU PORT DE SAFI ET REGION",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Logiciels utilitaires, middlewares, sécurités, messageries, collaboration et autres"
-],
-"estimate": 27839290.8,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non",
-"visit": "01/10/2026 11:00"
-},
 "ma-o8p-1036773": {
 "bond": 180000.0,
 "buyer_full": "M3 / DPET - LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE TIZNIT",
@@ -9533,18 +8279,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1039883": {
-"bond": 90000.0,
-"buyer_full": "M3 / DPED - DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises non traitées et enduits superficiels"
-],
-"estimate": 4858509.6,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-o8p-1039893": {
 "bond": 30000.0,
 "buyer_full": "M3 / DGH - DIRECTION GENERALE DE L'HYDRAULIQUE",
@@ -9581,30 +8315,6 @@
 "variant": "Non",
 "visit": "03/11/2026 10:00"
 },
-"ma-o8p-1041028": {
-"bond": 80000.0,
-"buyer_full": "M3 / ANEP / DRANEPCO - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE OUEST",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 4876114.8,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1041274": {
-"bond": 6138.0,
-"buyer_full": "M3 / DPESK - LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI KACEM",
-"domains": [
-"Services / Prestations d’essais, de contrôle et de laboratoire / Essais routiers et d’ouvrages d’art"
-],
-"estimate": 306948.0,
-"fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-o8p-1041301": {
 "bond": 428000.0,
 "buyer_full": "M3 / DPESK - LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI KACEM",
@@ -9625,42 +8335,6 @@
 ],
 "estimate": 2529120.0,
 "fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1041682": {
-"bond": 47294.0,
-"buyer_full": "M3 / DPESK - LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SIDI KACEM",
-"domains": [
-"Travaux / Construction d'ouvrages d'art / Travaux de réparation et de confortement de structures des ouvrages d'art"
-],
-"estimate": 2364720.0,
-"fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1042064": {
-"bond": 30000.0,
-"buyer_full": "M3 / DPDEK - DIRECTEUR PROVINCIAL D'EQUIPEMENT DE KHOURIBGA",
-"domains": [
-"Travaux / Construction d'ouvrages d'art / Travaux de réparation et de confortement de structures des ouvrages d'art"
-],
-"estimate": 2000035.92,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1042067": {
-"bond": 11000000.0,
-"buyer_full": "M3 / ANEP / DRANEPRR - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DE RABAT -SALE - KENITRA",
-"domains": [
-"Travaux / Terrassements / Terrassements en masse"
-],
-"estimate": 688124733.6,
-"fetched": "2026-10-17",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -9785,15 +8459,6 @@
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": true,
-"variant": "Non"
-},
-"ma-o8p-1043064": {
-"bond": 660000.0,
-"buyer_full": "M3 / CSETLB - CHEF DE SERVICE DE L'EQUIPEMENT, DU TRANSPORT ET DE LA LOGISTIQUE DE BERRECHID",
-"estimate": 43533134.4,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
 "variant": "Non"
 },
 "ma-o8p-1043140": {
@@ -10184,18 +8849,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1045309": {
-"bond": 130000.0,
-"buyer_full": "M3 / DRDEMTDPEM - LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE MEKNES",
-"domains": [
-"Travaux / Construction d'ouvrages d'art / Ouvrages d'art en béton armé ou compacté au rouleau, en acier et maçonnerie"
-],
-"estimate": 6740641.2,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-o8p-1045311": {
 "bond": 4800.0,
 "buyer_full": "M3 / DPETLED - Direction Provinciale de l'Equipement ,du Transport , de la Logistique et de l'Eau de DAKHLA",
@@ -10256,18 +8909,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-o8p-1045484": {
-"bond": 2500.0,
-"buyer_full": "M3 / DPETLEF - DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE FES",
-"domains": [
-"Services / Prestations d’essais, de contrôle et de laboratoire / Essais routiers et d’ouvrages d’art"
-],
-"estimate": 140220.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-o8p-1045608": {
 "bond": 210000.0,
 "buyer_full": "M3 / DPETO - Direction Provinciale de l'Equipement et du Transport de Ouazzane",
@@ -10312,30 +8953,6 @@
 "Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
 ],
 "estimate": 626400.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1046434": {
-"allotment": "3 Lots",
-"buyer_full": "M3 / ONCF - OFFICE NATIONAL DES CHEMINS DE FER",
-"domains": [
-"Services / Services architecturales et topographiques / Prestation de topographie et bathymétrie"
-],
-"fetched": "2026-10-14",
-"lots": 3,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
-"ma-o8p-1046555": {
-"bond": 5000.0,
-"buyer_full": "M3 / ANEP / DRANEPS - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU SUD",
-"domains": [
-"Services / Services de location sans option d’achat / Moyens de transport des personnes"
-],
-"estimate": 267840.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -10401,18 +9018,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1046827": {
-"bond": 25000.0,
-"buyer_full": "M3 / AM - AUTOROUTES DU MAROC",
-"domains": [
-"Services / Prestations d’essais, de contrôle et de laboratoire / Expertises et contrôles techniques de génie civil des sols et des ouvrages d’art"
-],
-"estimate": 1726200.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-o8p-1046876": {
 "allotment": "3 Lots",
 "buyer_full": "M3 / ONCF - OFFICE NATIONAL DES CHEMINS DE FER",
@@ -10421,18 +9026,6 @@
 ],
 "fetched": "2026-10-14",
 "lots": 3,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
-"ma-o8p-1046897": {
-"allotment": "2 Lots",
-"buyer_full": "M3 / AM - AUTOROUTES DU MAROC",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux de signalisation de la route et des voiries"
-],
-"fetched": "2026-10-14",
-"lots": 2,
 "meeting": "Date et heure : Visites des lieux : Variante :",
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
@@ -10554,30 +9147,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1047157": {
-"bond": 110000.0,
-"buyer_full": "M3 / DPED - DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises non traitées et enduits superficiels"
-],
-"estimate": 10214302.56,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1047185": {
-"bond": 2200.0,
-"buyer_full": "M3 / DPED - DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL",
-"domains": [
-"Services / Prestations d’essais, de contrôle et de laboratoire / Essais routiers et d’ouvrages d’art"
-],
-"estimate": 144456.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-o8p-1047187": {
 "bond": 4000.0,
 "buyer_full": "M3 / DPED - DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL",
@@ -10600,18 +9169,6 @@
 "fetched": "2026-10-16",
 "notice_type": "Annonce de consultation",
 "reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1047270": {
-"bond": 4500.0,
-"buyer_full": "M3 / ANP / ANPDPSR - AGENCE NATIONALE DES PORTS/ DIRECTION DU PORT DE SAFI ET REGION",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"estimate": 230400.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
 "variant": "Non"
 },
 "ma-o8p-1047284": {
@@ -10759,18 +9316,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "16/11/2026 10:00"
-},
-"ma-o8p-1047581": {
-"allotment": "4 Lots",
-"buyer_full": "M3 / ONCF - OFFICE NATIONAL DES CHEMINS DE FER",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"fetched": "2026-10-13",
-"lots": 4,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
 },
 "ma-o8p-1047641": {
 "bond": 22000.0,
@@ -11042,19 +9587,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1048430": {
-"bond": 3000.0,
-"buyer_full": "M3 / SNTL - SOCIETE NATIONALE DES TRANSPORTS ET DE LA LOGISTIQUE",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et maintenance des équipements techniques électriques, électroniques, électromécaniques, scientifiques y compris la fourniture des pièces de rechange"
-],
-"estimate": 190080.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non",
-"visit": "22/10/2026 10:30"
-},
 "ma-o8p-1048544": {
 "bond": 950000.0,
 "buyer_full": "M3 / DPETLEL - DIRECTION PROVINCIALE DE L'EQUIPEMENT ,DU TRANSPORT , DE LA LOGISTIQUE ET DE L’EAU DE LAAYOUNE",
@@ -11075,18 +9607,6 @@
 ],
 "estimate": 12829479.72,
 "fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1048633": {
-"bond": 15000.0,
-"buyer_full": "M3 / AM - AUTOROUTES DU MAROC",
-"domains": [
-"Services / Services de technologies de l'information et télécommunications / Accompagnement dans la mise en œuvre de projet, pilotage des travaux Et coordination"
-],
-"estimate": 1368000.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -11175,18 +9695,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1048856": {
-"bond": 82000.0,
-"buyer_full": "M3 / SNTL - SOCIETE NATIONALE DES TRANSPORTS ET DE LA LOGISTIQUE",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"estimate": 5472000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-o8p-1048863": {
 "bond": 4000.0,
 "buyer_full": "M3 / DPET - LE DIRECTEUR PROVINCIAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE TAOUNATE",
@@ -11230,18 +9738,6 @@
 "Services / Prestations d’essais, de contrôle et de laboratoire / Essais routiers et d’ouvrages d’art"
 ],
 "estimate": 146736.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1048945": {
-"bond": 300.0,
-"buyer_full": "M3 / ANEP / DRANEPO - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DE L'ORIENTAL",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 18000.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -11936,19 +10432,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1051209": {
-"bond": 21600.0,
-"buyer_full": "M3 / ONCF - OFFICE NATIONAL DES CHEMINS DE FER",
-"domains": [
-"Fournitures / Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange / Matériel électromécanique"
-],
-"estimate": 1440000.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "27/10/2026 10:00"
-},
 "ma-o8p-1051309": {
 "bond": 72000.0,
 "buyer_full": "M3 / ONCF - OFFICE NATIONAL DES CHEMINS DE FER",
@@ -12057,18 +10540,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-p1v-1046919": {
-"bond": 7000.0,
-"buyer_full": "RDA / CRE - Commune ESBIAAT",
-"domains": [
-"Services / Etudes d’ingénierie / Etude d’avant-projet, d’indentification, et de recueil des données"
-],
-"estimate": 390000.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-p1v-1047209": {
 "allotment": "7 Lots",
 "buyer_full": "RDA / CRL - Commune rurale de LAAOUNATE",
@@ -12104,18 +10575,6 @@
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
-},
-"ma-p1v-1048318": {
-"allotment": "5 Lots",
-"buyer_full": "RDA / CRSS - Commune rurale de SEBT SAISS",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"fetched": "2026-10-13",
-"lots": 5,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
 },
 "ma-p1v-1048781": {
 "bond": 4000.0,
@@ -12257,18 +10716,6 @@
 ],
 "estimate": 173808.0,
 "fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1041979": {
-"bond": 260000.0,
-"buyer_full": "MENESFC / DARDEFRLBSH - ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION LAAYOUNE-SAKIA EL HAMRA",
-"domains": [
-"Fournitures / Documentation, manuels, fournitures scolaires et d’enseignement / fournitures scolaires et d’enseignement"
-],
-"estimate": 13496544.0,
-"fetched": "2026-10-17",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -12503,18 +10950,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-p8x-1048273": {
-"bond": 40000.0,
-"buyer_full": "MENESFC / DARDEFRGC - ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION CASABLANCA-SETTAT",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 2714089.5,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-p8x-1048287": {
 "bond": 12000.0,
 "buyer_full": "MENESFC / DARDEFRGC - ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION CASABLANCA-SETTAT",
@@ -12587,18 +11022,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-p8x-1048438": {
-"allotment": "4 Lots",
-"buyer_full": "MENESFC / DPS - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SAFI",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"fetched": "2026-10-13",
-"lots": 4,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
 "ma-p8x-1048525": {
 "bond": 16000.0,
 "buyer_full": "MENESFC / DPS - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SAFI",
@@ -12622,17 +11045,6 @@
 "meeting": "Date et heure : Visites des lieux : Variante :",
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
-},
-"ma-p8x-1048787": {
-"buyer_full": "MENESFC / DPMENSS - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SIDI SLIMANE",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 7200000.0,
-"fetched": "2026-10-12",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-p8x-1048834": {
 "bond": 26000.0,
@@ -12718,27 +11130,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-p8x-1048963": {
-"bond": 130000.0,
-"buyer_full": "MENESFC / AREFODOA - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D’OUJDA ANGAD",
-"estimate": 6563234.16,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-p8x-1049025": {
-"bond": 120000.0,
-"buyer_full": "MENESFC / ASMSPAI - AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux de construction traditionnelle en pierre, en terre banchée et en brique de terre"
-],
-"estimate": 6194388.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-p8x-1049033": {
 "bond": 21000.0,
 "buyer_full": "MENESFC / DCRMEFDT - CENTRE REGIONAL DES METIERS DE L'EDUCATION ET DE FORMATION DRAA TAFILALET",
@@ -12751,18 +11142,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-p8x-1049036": {
-"bond": 130000.0,
-"buyer_full": "MENESFC / ASMSPAI - AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux de construction traditionnelle en pierre, en terre banchée et en brique de terre"
-],
-"estimate": 6874881.6,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-p8x-1049045": {
 "bond": 200000.0,
 "buyer_full": "MENESFC / ASMSPAI - AREF SOUS MASSA / DIRECTION PROVINCIALE D'AGADIR IDAOUTANANE",
@@ -12770,54 +11149,6 @@
 "Travaux / Travaux de construction et d’aménagement / Travaux de construction traditionnelle en pierre, en terre banchée et en brique de terre"
 ],
 "estimate": 11939736.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049088": {
-"bond": 17000.0,
-"buyer_full": "MENESFC / DPG - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 905400.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049095": {
-"bond": 24000.0,
-"buyer_full": "MENESFC / DPG - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 1297200.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049104": {
-"bond": 17000.0,
-"buyer_full": "MENESFC / DPG - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 905400.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049110": {
-"bond": 11000.0,
-"buyer_full": "MENESFC / DPG - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE GUERCIF",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 618720.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -12867,42 +11198,6 @@
 ],
 "estimate": 10214647.2,
 "fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049224": {
-"bond": 3500.0,
-"buyer_full": "MENESFC / DPENL - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 252000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049226": {
-"bond": 15000.0,
-"buyer_full": "MENESFC / DPENL - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 1200000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049227": {
-"bond": 15000.0,
-"buyer_full": "MENESFC / DPENL - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE LAAYOUNE",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 1267838.52,
-"fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -13269,39 +11564,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-p8x-1049631": {
-"buyer_full": "MENESFC / DDARDEFRSZZ - ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION RABAT-SALE- KENITRA",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 403200.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-p8x-1049644": {
-"buyer_full": "MENESFC / DDARDEFRSZZ - ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION RABAT-SALE- KENITRA",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 1267200.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049649": {
-"buyer_full": "MENESFC / DDARDEFRSZZ - ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION RABAT-SALE- KENITRA",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 1152000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-p8x-1049695": {
 "bond": 150000.0,
 "buyer_full": "MENESFC / DPE - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'ERRACHIDIA",
@@ -13313,18 +11575,6 @@
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
-},
-"ma-p8x-1049752": {
-"allotment": "2 Lots",
-"buyer_full": "MENESFC / AREFGCDMCA - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE CASA-ANFA",
-"domains": [
-"Fournitures / Imprimés, produits d’impression, de reproduction, et de photographie / Consommables d'impression et de reproduction (encre, plaques…)."
-],
-"fetched": "2026-10-15",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
 },
 "ma-p8x-1049881": {
 "bond": 200000.0,
@@ -14293,18 +12543,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-q0x-1036804": {
-"bond": 80000.0,
-"buyer_full": "RMT / CRAN - Commune rurale de AIT NAAMANE",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d'entretien des routes, voirie et voies ferrées"
-],
-"estimate": 4106092.3,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-q0x-1037463": {
 "bond": 11000.0,
 "buyer_full": "RMT / CPM - CONSEIL DE LA PREFECTURE DE MEKNES",
@@ -14327,18 +12565,6 @@
 "fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": false,
-"variant": "Non"
-},
-"ma-q0x-1040552": {
-"bond": 11000.0,
-"buyer_full": "RMT / CUO - Commune urbaine de OUISLANE",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux de signalisation de la route et des voiries"
-],
-"estimate": 551400.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
 "variant": "Non"
 },
 "ma-q0x-1042061": {
@@ -14607,18 +12833,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-q1s-1039978": {
-"bond": 20000.0,
-"buyer_full": "M4 / DPDAG - DIRECTEUR PROVINCIAL D'AGRICULTURE-GUELMIM",
-"domains": [
-"Travaux / Travaux hydrauliques, maritimes et fluviaux / Travaux d'installation d'équipements hydro électromécaniques pour ouvrages hydrauliques"
-],
-"estimate": 1268742.4,
-"fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-q1s-1040746": {
 "bond": 200000.0,
 "buyer_full": "M4 / DORMVAT - OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET",
@@ -14641,55 +12855,6 @@
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
-},
-"ma-q1s-1041788": {
-"bond": 4800.0,
-"buyer_full": "M4 / DPAG - DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE GUERCIF",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 240000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-q1s-1041821": {
-"bond": 10000.0,
-"buyer_full": "M4 / DRAMTEH - Direction Régionale d'Agriculture de Marrakech Safi",
-"domains": [
-"Services / Etudes d’ingénierie / Etude d’avant-projet, d’indentification, et de recueil des données"
-],
-"estimate": 558000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-q1s-1042744": {
-"bond": 5000.0,
-"buyer_full": "M4 / DPDAD - DIRECTEUR PROVINCIAL D'AGRICULTURE D'ELHAJEB",
-"domains": [
-"Fournitures / Matériel technique, de lutte contre l’incendie et pièces de rechange / Matériel technique"
-],
-"estimate": 288720.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-q1s-1042756": {
-"bond": 15000.0,
-"buyer_full": "M4 / DORMVALL - OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE LOUKKOUS",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 990360.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "29/10/2026 10:00"
 },
 "ma-q1s-1042863": {
 "buyer_full": "M4 / DPDAT - DIRECTEUR PROVINCIAL D'AGRICULTURE TIZNIT",
@@ -15030,18 +13195,6 @@
 "variant": "Non",
 "visit": "04/11/2026 09:00"
 },
-"ma-q1s-1047442": {
-"allotment": "2 Lots",
-"buyer_full": "M4 / DPDAC - DIRECTEUR PROVINCIAL D'AGRICULTURE CHICHAOUA",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Réseau d’irrigation"
-],
-"fetched": "2026-10-13",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
 "ma-q1s-1047572": {
 "bond": 10900.0,
 "buyer_full": "M4 / DPAT - Direction Provinciale de l'Agriculture de Taourirt",
@@ -15066,17 +13219,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "05/11/2026 10:00"
-},
-"ma-q1s-1047931": {
-"buyer_full": "M4 / DPAJ - DIRECTION PROVINCIALE DE L'AGRICULTURE DE JERADA",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 499200.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-q1s-1047968": {
 "allotment": "2 Lots",
@@ -15161,18 +13303,6 @@
 "meeting": "Date et heure : Visites des lieux : Variante :",
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
-},
-"ma-q1s-1048889": {
-"bond": 85000.0,
-"buyer_full": "M4 / DRORTT - OFFICE NATIONAL DE SECURITE SANITAIRE DES PRODUITS ALIMENTAIRES - DIRECTION REGIONALE DE LA REGION TANGER -TETOUAN - AL HOUCEIMA",
-"domains": [
-"Services / Services agricoles, d’élevage, de pêche / Services liés à la production agricole"
-],
-"estimate": 4262400.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-q1s-1048909": {
 "bond": 20000.0,
@@ -15276,66 +13406,6 @@
 "fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": false,
-"variant": "Non"
-},
-"ma-q1s-1049243": {
-"bond": 3800.0,
-"buyer_full": "M4 / ANPDZOA - AGENCE NATIONALE POUR LE DEVELOPPEMENT DES ZONES OASIENNES ET DE L’ARGANIER",
-"domains": [
-"Travaux / Aménagement de jardins, d'espaces verts / Travaux de plantation et pépinière"
-],
-"estimate": 195000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-q1s-1049246": {
-"bond": 80000.0,
-"buyer_full": "M4 / ANPDZOA - AGENCE NATIONALE POUR LE DEVELOPPEMENT DES ZONES OASIENNES ET DE L’ARGANIER",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 4029650.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
-"ma-q1s-1049247": {
-"bond": 56000.0,
-"buyer_full": "M4 / ANPDZOA - AGENCE NATIONALE POUR LE DEVELOPPEMENT DES ZONES OASIENNES ET DE L’ARGANIER",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 2801412.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-q1s-1049248": {
-"bond": 82000.0,
-"buyer_full": "M4 / ANPDZOA - AGENCE NATIONALE POUR LE DEVELOPPEMENT DES ZONES OASIENNES ET DE L’ARGANIER",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 4142690.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-q1s-1049249": {
-"bond": 35000.0,
-"buyer_full": "M4 / ANPDZOA - AGENCE NATIONALE POUR LE DEVELOPPEMENT DES ZONES OASIENNES ET DE L’ARGANIER",
-"domains": [
-"Travaux / Aménagement de jardins, d'espaces verts / Travaux de plantation et pépinière"
-],
-"estimate": 1754000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": true,
 "variant": "Non"
 },
 "ma-q1s-1049285": {
@@ -15693,17 +13763,6 @@
 "variant": "Non",
 "visit": "03/11/2026 10:00"
 },
-"ma-q1s-1050709": {
-"buyer_full": "M4 / DORMVAO - OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE",
-"domains": [
-"Services / Services architecturales et topographiques / Architecture, agencement et décoration"
-],
-"estimate": 525000.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-q1s-1050711": {
 "bond": 7500.0,
 "buyer_full": "M4 / DORMVAE - OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE D'EL HAOUZ",
@@ -15716,17 +13775,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "03/11/2026 10:00"
-},
-"ma-q1s-1050728": {
-"buyer_full": "M4 / DORMVAO - OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE OUARZAZATE",
-"domains": [
-"Services / Services architecturales et topographiques / Architecture, agencement et décoration"
-],
-"estimate": 525000.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-q1s-1050873": {
 "bond": 6000.0,
@@ -15996,19 +14044,6 @@
 "variant": "Non",
 "visit": "28/10/2026 11:00"
 },
-"ma-q9t-1031720": {
-"bond": 60000.0,
-"buyer_full": "MS / CHRM - CENTRE HOSPITALIER REGIONAL DE MARRAKECH",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"estimate": 3118500.0,
-"fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "28/10/2026 10:00"
-},
 "ma-q9t-1037014": {
 "allotment": "2 Lots",
 "buyer_full": "MS / DRSDT - DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET",
@@ -16069,18 +14104,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "29/10/2026 10:00"
-},
-"ma-q9t-1038425": {
-"bond": 100000.0,
-"buyer_full": "MS / CHPK - CENTRE HOSPITALIER PROVINCIAL DE KHENIFRA",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"estimate": 5046580.0,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-q9t-1038578": {
 "allotment": "3 Lots",
@@ -16155,18 +14178,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-q9t-1042802": {
-"bond": 8000.0,
-"buyer_full": "MS / DMSPE - DELEGUE DU MINISTERE DE LA SANTE A LA PROVINCE ERRACHIDIA",
-"domains": [
-"Services / Transport, collecte et services connexes / Collecte des déchets biologiques chimiques et pharmaceutiques du laboratoire."
-],
-"estimate": 403200.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-q9t-1042840": {
 "allotment": "4 Lots",
 "buyer_full": "MS / ISPITSC - INSTITUT SUPERIEUR DES PROFESSIONS INFIRMIERES ET TESCHNIQUES DE SANTE - CASABLANCA",
@@ -16178,18 +14189,6 @@
 "meeting": "Date et heure : Visites des lieux : Variante :",
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
-},
-"ma-q9t-1043013": {
-"bond": 11000.0,
-"buyer_full": "MS / CRHBM - CENTRE HOSPITALIER REGIONAL DE BENI MELLAL",
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Fongibles et consommables médicaux"
-],
-"estimate": 590808.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-q9t-1043139": {
 "allotment": "31 Lots",
@@ -16226,19 +14225,6 @@
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
-},
-"ma-q9t-1043412": {
-"bond": 2496.0,
-"buyer_full": "MS / CHPB - CENTRE HOSPITALIER PROVINCIAL DE BERKANE",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et maintenance des équipements techniques électriques, électroniques, électromécaniques, scientifiques y compris la fourniture des pièces de rechange"
-],
-"estimate": 124800.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "22/10/2026 10:30"
 },
 "ma-q9t-1043456": {
 "bond": 960.0,
@@ -16337,18 +14323,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-q9t-1045546": {
-"allotment": "2 Lots",
-"buyer_full": "MS / GSTTTH / DSL - DISTRICT SANITAIRE LARACHE",
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et fournitures pour imagerie médical"
-],
-"fetched": "2026-10-15",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
 "ma-q9t-1045559": {
 "bond": 400000.0,
 "buyer_full": "MS / CHMVIO - CENTRE HOSPITALIER UNIVERSITAIRE MOHAMMED VI - OUJDA",
@@ -16361,18 +14335,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "03/11/2026 10:00"
-},
-"ma-q9t-1045568": {
-"allotment": "5 Lots",
-"buyer_full": "MS / GSTTTH / DSL - DISTRICT SANITAIRE LARACHE",
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et matériel médical, médico-technique et biomédical"
-],
-"fetched": "2026-10-15",
-"lots": 5,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
 },
 "ma-q9t-1046486": {
 "bond": 64000.0,
@@ -16495,31 +14457,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-q9t-1047841": {
-"bond": 15000.0,
-"buyer_full": "MS / GSTRSK / INOSMBA - GSTRSK - INSTITUT NATIONAL D'ONCOLOGIE SIDI MOHAMED BEN ABDELLAH",
-"domains": [
-"Travaux / Travaux d’installation / Travaux d’installation de matériel et équipements hydro-électromécaniques, électroniques, électromécaniques et similaires"
-],
-"estimate": 863430.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "22/10/2026 11:00"
-},
-"ma-q9t-1047875": {
-"bond": 60000.0,
-"buyer_full": "MS / GSTRSK / INOSMBA - GSTRSK - INSTITUT NATIONAL D'ONCOLOGIE SIDI MOHAMED BEN ABDELLAH",
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Fongibles et consommables médicaux"
-],
-"estimate": 3291300.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-q9t-1047916": {
 "allotment": "6 Lots",
 "buyer_full": "MS / GSTCS - GROUPEMENT SANITAIRE TERRITORIAL CASABLANCA - SETTAT",
@@ -16600,18 +14537,6 @@
 "Fournitures / Matériel informatique, logiciels et pièces de rechanges / Fournitures et consommables informatiques"
 ],
 "estimate": 3575470.8,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-q9t-1048807": {
-"bond": 29000.0,
-"buyer_full": "MS / GSTTTH / DSO - DISTRICT SANITAIRE DE OUEZZANE",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et nettoyage des bâtiments administratifs"
-],
-"estimate": 1485216.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -16723,18 +14648,6 @@
 ],
 "fetched": "2026-10-14",
 "lots": 11,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
-"ma-q9t-1049734": {
-"allotment": "8 Lots",
-"buyer_full": "MS / GSTTTH / DSL - DISTRICT SANITAIRE LARACHE",
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et matériel médical, médico-technique et biomédical"
-],
-"fetched": "2026-10-15",
-"lots": 8,
 "meeting": "Date et heure : Visites des lieux : Variante :",
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
@@ -16931,18 +14844,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-q9t-1050571": {
-"bond": 13000.0,
-"buyer_full": "MS / GSTCS / DSHH - DISTRICT SANITAIRE HAY HASSANI",
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et fournitures pour imagerie médical"
-],
-"estimate": 778200.0,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-q9t-1050645": {
 "allotment": "15 Lots",
 "buyer_full": "MS / GSTFM - GROUPEMENT SANITAIRE TERRITORIAL FES - MEKNES",
@@ -17015,30 +14916,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "03/11/2026 10:00"
-},
-"ma-q9t-1051224": {
-"allotment": "4 Lots",
-"buyer_full": "MS / GSTTTH / DSL - DISTRICT SANITAIRE LARACHE",
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et fournitures pour imagerie médical"
-],
-"fetched": "2026-10-19",
-"lots": 4,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
-"ma-q9t-1051248": {
-"bond": 15000.0,
-"buyer_full": "MS / GSTCS / DSHH - DISTRICT SANITAIRE HAY HASSANI",
-"domains": [
-"Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et matériel médical, médico-technique et biomédical"
-],
-"estimate": 765000.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-q9t-1051253": {
 "bond": 3000.0,
@@ -17136,42 +15013,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-s3d-1048758": {
-"bond": 5000.0,
-"buyer_full": "MJS / SONARGES - SOCIETE NATIONALE DE REALISATION ET DE GESTION DES ÉQUIPEMENTS SPORTIFS",
-"domains": [
-"Services / Etudes d’ingénierie / Etude d’organisation et de gestion"
-],
-"estimate": 252000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-s3d-1048769": {
-"bond": 12000.0,
-"buyer_full": "MJS / SONARGES - SOCIETE NATIONALE DE REALISATION ET DE GESTION DES ÉQUIPEMENTS SPORTIFS",
-"domains": [
-"Travaux / Travaux d’installation / Travaux d’installation de matériel et équipements hydro-électromécaniques, électroniques, électromécaniques et similaires"
-],
-"estimate": 619640.0,
-"fetched": "2026-10-12",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-s3d-1048770": {
-"bond": 5000.0,
-"buyer_full": "MJS / SONARGES - SOCIETE NATIONALE DE REALISATION ET DE GESTION DES ÉQUIPEMENTS SPORTIFS",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 350000.0,
-"fetched": "2026-10-12",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-s3d-1050850": {
 "bond": 5000.0,
 "buyer_full": "MJS / SONARGES - SOCIETE NATIONALE DE REALISATION ET DE GESTION DES ÉQUIPEMENTS SPORTIFS",
@@ -17232,18 +15073,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-s3z-1033800": {
-"bond": 38000.0,
-"buyer_full": "RRSK / CUSAAK - Commune urbaine de Sidi Abi AL Kanadil",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises traitées et enrobées à chaud"
-],
-"estimate": 1962984.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-s3z-1041911": {
 "bond": 30424.44,
 "buyer_full": "RRSK / CRJMB - Commune rurale de JEMAAT MOUL BLAD",
@@ -17267,18 +15096,6 @@
 "meeting": "Date et heure : 12/11/2026 11:00",
 "notice_type": "Annonce de consultation",
 "reserved": false,
-"variant": "Non"
-},
-"ma-s3z-1043675": {
-"bond": 3700.0,
-"buyer_full": "RRSK / AL - Arrondissement de LAYAYDA",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"estimate": 188160.0,
-"fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": true,
 "variant": "Non"
 },
 "ma-s3z-1044296": {
@@ -17375,30 +15192,6 @@
 "fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": true,
-"variant": "Non"
-},
-"ma-s3z-1046901": {
-"bond": 31200.0,
-"buyer_full": "RRSK / CRAJ - Commune rurale Ain Johra – Sidi Boukhelkhal",
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Véhicules à moteur (automobiles, navires, avions….)"
-],
-"estimate": 1560000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-s3z-1046942": {
-"bond": 6000.0,
-"buyer_full": "RRSK / CRAJ - Commune rurale Ain Johra – Sidi Boukhelkhal",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"estimate": 5762.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
 "variant": "Non"
 },
 "ma-s3z-1048608": {
@@ -17718,19 +15511,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-t5y-1043817": {
-"bond": 9000.0,
-"buyer_full": "M1 / DPJE - DIRECTION PROVINCIALE DE LA JUSTICE D'ERRACHIDIA",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux d’aménagement, d’entretien et réhabilitation des bâtiments"
-],
-"estimate": 450122.8,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non",
-"visit": "28/10/2026 10:00"
-},
 "ma-t5y-1044873": {
 "bond": 55000.0,
 "buyer_full": "M1 / DPJL - DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE",
@@ -17761,18 +15541,6 @@
 "Fournitures / Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange / Matériel électromécanique"
 ],
 "estimate": 1194468.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-t5y-1046834": {
-"bond": 27000.0,
-"buyer_full": "M1 / CSRHAFCJCAR - CHEF DU SERVICE DES RESSOURCES HUMAINES ET DES AFFAIRES FINANCIÈRES AUPRÈS DE LA CIRCONSCRIPTION JUDICIAIRE DE LA COUR D'APPEL DE RABAT",
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Mobilier de bureau"
-],
-"estimate": 1399560.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -17815,15 +15583,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "28/10/2026 11:00"
-},
-"ma-u9g-1049177": {
-"bond": 20000.0,
-"buyer_full": "FMVPASLF / FMVPASLF - FONDATION MOHAMMED VI POUR LA PROMOTION DES OEUVRES SOCIALES DE L'EDUCATION-FORMATION",
-"estimate": 1000000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-u9g-1049916": {
 "bond": 27000.0,
@@ -17888,66 +15647,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "29/10/2026 11:30"
-},
-"ma-w7t-1025976": {
-"bond": 9000.0,
-"buyer_full": "ANEF / DRANEFFM - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES",
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Véhicules à moteur (automobiles, navires, avions….)"
-],
-"estimate": 470400.0,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-w7t-1043738": {
-"bond": 9500.0,
-"buyer_full": "ANEF / DRANEFFM - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES",
-"domains": [
-"Travaux / Fondations, injections, parois moulées, sondages et forages / Travaux de fondations"
-],
-"estimate": 568500.0,
-"fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-w7t-1043745": {
-"bond": 8000.0,
-"buyer_full": "ANEF / DRANEFFM - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 402000.0,
-"fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-w7t-1043754": {
-"bond": 10000.0,
-"buyer_full": "ANEF / DRANEFFM - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 504000.0,
-"fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-w7t-1043761": {
-"bond": 6000.0,
-"buyer_full": "ANEF / DRANEFFM - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES",
-"domains": [
-"Services / Services architecturales et topographiques / Etude de la morphologie des zones urbaine, de l’habitat, de l’architecture et du patrimoine bâti"
-],
-"estimate": 360000.0,
-"fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-w7t-1049920": {
 "bond": 12000.0,
@@ -18081,18 +15780,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-x6c-1041926": {
-"bond": 60000.0,
-"buyer_full": "MC / MC - DOMAINE DE LA COMMUNICATION",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation événementiel, d’organisation de manifestations"
-],
-"estimate": 3000000.0,
-"fetched": "2026-10-17",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-x6c-1049280": {
 "bond": 45000.0,
 "buyer_full": "MC / SNRT - LA SOCIETE NATIONALE DE RADIODIFFUSION ET DE TELEVISION",
@@ -18149,17 +15836,6 @@
 "Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
 ],
 "estimate": 1237440.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-x8h-1043999": {
-"buyer_full": "ROE / ROE - REGION de OUED EDDAHAB",
-"domains": [
-"Services / Services architecturales et topographiques / Prestations architecturales pour les opérations de lotissement"
-],
-"estimate": 29900000.0,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -18261,18 +15937,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-z7x-1048073": {
-"bond": 71800.0,
-"buyer_full": "MENESFC / PUIZA - PRESIDENCE DE L'UNIVERSITE IBN ZOHR AGADIR",
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Mobilier de bureau"
-],
-"estimate": 4784856.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-z7x-1048136": {
 "bond": 24000.0,
 "buyer_full": "MENESFC / EMI - ECOLE MOHAMMADIA D'INGENIEURS",
@@ -18286,30 +15950,6 @@
 "variant": "Non",
 "visit": "30/10/2026 10:00"
 },
-"ma-z7x-1048442": {
-"bond": 9000.0,
-"buyer_full": "MENESFC / FSAO - FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
-],
-"estimate": 614880.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-z7x-1048470": {
-"bond": 5300.0,
-"buyer_full": "MENESFC / FSAO - FACULTE DES SCIENCES APPLIQUEES - OUARZAZATE",
-"domains": [
-"Services / Services courants / Recrutement"
-],
-"estimate": 351360.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-z7x-1048591": {
 "bond": 50000.0,
 "buyer_full": "MENESFC / UHIC - PRESIDENT DE L'UNIVERSITE HASSAN II DE CASABLANCA",
@@ -18317,43 +15957,6 @@
 "Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
 ],
 "estimate": 2937600.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-z7x-1048654": {
-"bond": 8600.0,
-"buyer_full": "MENESFC / ESTA - ECOLE SUPERIEURE DE TECHNOLOGIE - AGADIR",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"estimate": 571200.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-z7x-1048687": {
-"bond": 47000.0,
-"buyer_full": "MENESFC / EMI - ECOLE MOHAMMADIA D'INGENIEURS",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
-],
-"estimate": 2369050.02,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "29/10/2026 11:00"
-},
-"ma-z7x-1048719": {
-"bond": 70000.0,
-"buyer_full": "MENESFC / FSJPM - FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES DE MARRAKECH",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
-],
-"estimate": 3705091.2,
 "fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
@@ -18383,30 +15986,6 @@
 "reserved": true,
 "variant": "Non",
 "visit": "02/11/2026 10:00"
-},
-"ma-z7x-1048915": {
-"bond": 75000.0,
-"buyer_full": "MENESFC / UM5S - FACULTE DES SCIENCES JURIDIQUES,ECONOMIQUES ET SOCIALE – SOUISSI",
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Mobilier de bureau"
-],
-"estimate": 3779880.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-z7x-1049181": {
-"bond": 53900.0,
-"buyer_full": "MENESFC / UCAM - PRESIDENT DE L'UNIVERSITE CADI AYYAD",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement"
-],
-"estimate": 2699842.66,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-z7x-1049189": {
 "bond": 43300.0,
@@ -18638,29 +16217,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-z9k-1046462": {
-"buyer_full": "RTA / CRK - Commune de Krifate",
-"domains": [
-"Services / Services architecturales et topographiques / Exécution de plans, sommaires, d’exécutions et de détails"
-],
-"estimate": 2400000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-z9k-1048289": {
-"bond": 50000.0,
-"buyer_full": "RTA / CUKT - Commune de KASBAT TADLA",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"estimate": 700000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-z9k-1048294": {
 "bond": 25000.0,
 "buyer_full": "RTA / CUKT - Commune de KASBAT TADLA",
@@ -18695,18 +16251,6 @@
 "fetched": "2026-10-16",
 "notice_type": "Annonce de consultation",
 "reserved": false,
-"variant": "Non"
-},
-"ma-z9k-1049217": {
-"bond": 20767.0,
-"buyer_full": "RTA / CRSB - Commune rurale de SIDI BOULKHALF",
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'installation pour usages courants de grands ensembles d'habitat ou de lieux publics"
-],
-"estimate": 1038365.1,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
 "variant": "Non"
 },
 "ma-z9k-1049472": {
