@@ -1,5 +1,27 @@
 [
 {
+"buyer": "Agence Nationale des Soins de Santé Primaires (ANSSP)",
+"category": "Services de consultants",
+"country": "Bénin",
+"deadline": "2026-12-22T10:00",
+"first_seen": "2026-12-07",
+"id": "bj-1278289",
+"object": "Formation des gestionnaires du programme élargi de vaccination (Central, départemental et périphérique) sur la gestion du programme de vaccination (GesProVac) par accord cadre annuel à bon de commande (relance)",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/5019604122026_Pj_AMI%20GESPROVAC%20RELANCE.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-07",
+"reference": "PI_DVL_128617",
+"regions": [],
+"sectors": [
+"sante",
+"formation-evenementiel"
+],
+"slug": "bj-1278289-formation-gestionnaires-programme-elargi-vaccination-central-departemental-perip",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=PI_DVL_128617"
+},
+{
 "buyer": "Livestock Sector Resilience and Competitiveness Support Project",
 "category": "Travaux",
 "country": "Burkina Faso",
@@ -4168,6 +4190,7 @@
 "category": "Travaux",
 "country": "Bénin",
 "deadline": "2026-12-07T10:00",
+"delisted": "2026-12-07",
 "first_seen": "2026-11-16",
 "id": "bj-1264252",
 "lots": 2,
@@ -18355,6 +18378,7 @@
 "category": "Fournitures",
 "country": "Maroc",
 "deadline": "2026-12-07T10:00",
+"delisted": "2026-12-07",
 "detail_checked": true,
 "domains": [
 "Fournitures / Equipements et produits médicaux, pharmaceutiques et de laboratoire / Equipements et matériel médical, médico-technique et biomédical"
