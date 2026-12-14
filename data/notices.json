@@ -1,5 +1,110 @@
 [
 {
+"buyer": "Commissariat Regional au Developpement Agricole de Zaghouan",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-15T10:00",
+"first_seen": "2026-12-14",
+"id": "tn-105211",
+"object": "Electrification des stations de pompage des PPI par photovolataique",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "Tender-105211",
+"regions": [],
+"sectors": [
+"energie"
+],
+"slug": "tn-105211-electrification-stations-pompage-ppi-photovolataique",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105211"
+},
+{
+"buyer": "Municipalite de Soukra",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-15T10:00",
+"first_seen": "2026-12-14",
+"id": "tn-105209",
+"object": "Projet de Construction d' un Parc municipal au titre de l’année 2022",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "Tender-105209",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105209-projet-construction-parc-municipal-titre-lannee-2022",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105209"
+},
+{
+"buyer": "Commissariat régional de l'éducation de Gafsa",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-18T09:30",
+"first_seen": "2026-12-14",
+"id": "tn-105208",
+"object": "Construction d’un clôture à l’Ecole Primaire El Waha d’El Guetar - Gafsa",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "Tender-105208",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105208-construction-dun-cloture-lecole-primaire-el-waha-del-guetar",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105208"
+},
+{
+"buyer": "Société Tunisienne d’Electricité et de Gaz",
+"category": "",
+"country": "Tunisie",
+"deadline": "2026-12-23T09:00",
+"first_seen": "2026-12-14",
+"id": "tn-105207",
+"object": "Cables HTA souterrains 10, 15 et 30KV",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "Tender-105207",
+"regions": [],
+"sectors": [
+"autre"
+],
+"slug": "tn-105207-cables-hta-souterrains-10-15-30kv",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105207"
+},
+{
+"buyer": "Hôpital Régional de Tataouine",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-20T09:00",
+"first_seen": "2026-12-14",
+"id": "tn-105204",
+"object": "Acquisition des accessoires médicaux de service laboratoire durant l'année 2027.",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "Tender-105204",
+"regions": [],
+"sectors": [
+"sante"
+],
+"slug": "tn-105204-acquisition-accessoires-medicaux-service-laboratoire-durant-annee-2027",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105204"
+},
+{
 "buyer": "Centre D’Essais et des Techniques de Construction",
 "category": "",
 "country": "Tunisie",
@@ -20,6 +125,73 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105201"
+},
+{
+"buyer": "INSTITUT NATIONAL DES RECHERCHES AGRICOLES DU BÉNIN",
+"category": "Travaux",
+"country": "Bénin",
+"deadline": "2027-01-04T10:00",
+"first_seen": "2026-12-14",
+"id": "bj-1283239",
+"lots": 3,
+"object": "Construction de laboratoire et autres infrastructures au profit de l'Institut National des Recherches Agricoles du Bénin",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/4436614122026_Pj_6_AVIS%20AOON_TRAVAUX_INRAB_2026.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "T_DG_128402",
+"regions": [],
+"sectors": [
+"agriculture",
+"btp"
+],
+"slug": "bj-1283239-construction-laboratoire-autres-infrastructures-profit-institut-national-recherc",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=T_DG_128402"
+},
+{
+"buyer": "INSTITUT NATIONAL DES RECHERCHES AGRICOLES DU BÉNIN",
+"category": "Services",
+"country": "Bénin",
+"deadline": "2027-01-05T10:00",
+"first_seen": "2026-12-14",
+"id": "bj-1283216",
+"object": "Expédition des semences et autres végétaux de palmier à huile du CRA-PP de l'Institut National des Recherches Agricoles du Bénin (Accord-cadre à bon de commande sur 2 ans)",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/3745614122026_Pj_6_AVIS%20AOON_EXPEDITION%20SEMENCES_INRAB_2026.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "S_CRA-PP_128404",
+"regions": [],
+"sectors": [
+"agriculture",
+"formation-evenementiel"
+],
+"slug": "bj-1283216-expedition-semences-autres-vegetaux-palmier-huile-cra-pp-institut",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=S_CRA-PP_128404"
+},
+{
+"buyer": "Société Nationale des Eaux du Bénin",
+"category": "Fournitures",
+"country": "Bénin",
+"deadline": "2027-02-02T09:30",
+"first_seen": "2026-12-14",
+"id": "bj-1282697",
+"object": "Acquisition de 5.000 kits de branchements particuliers dans le cadre du projet de renforcement du système d'alimentation en eau potable des villes de Lokossa, Athiémé et environs",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/35031114122026_Pj_AVIS%20N%C2%B0046-26_ACQUISITION%20DE%205000%20KITS_LOKOSSA.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "F_DDPE_115132",
+"regions": [],
+"sectors": [
+"eau-assainissement",
+"alimentation"
+],
+"slug": "bj-1282697-acquisition-5-000-kits-branchements-particuliers-cadre-projet-renforcement",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=F_DDPE_115132"
 },
 {
 "buyer": "Commune de Bonou",
@@ -63,6 +235,95 @@
 "slug": "bj-1282055-construction-trois-03-dalots-realisation-ouvrages-franchissement-amenagements-co",
 "source": "BJ",
 "url": "https://www.marches-publics.bj/appels-doffres?search=T_ST_126490"
+},
+{
+"buyer": "Commune de Kandi",
+"category": "Travaux",
+"country": "Bénin",
+"deadline": "2027-01-06T10:00",
+"first_seen": "2026-12-14",
+"id": "bj-1281972",
+"lots": 2,
+"object": "Construction de diverses infrastructures marchandes et scolaires : quatre (04) modules de hangars de douze (12) places avec deux (02) blocs de latrines à quatre (04) cabines au marché de Pèdè, un module de boutiques modernes et extensible au centre de loisirs LEMAN FARI, un module de quatre (04) salles de classes + équipements au CEG 3 de Kandi puis un module de trois (03) salles de classes, avec BM et équipements à l’EPP Sonsoro dans la Commune de Kandi",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/3316314122026_Pj_Avis%20AOO%20Construction%20divers%20ouvrages%20MKDI_11122026.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-14",
+"reference": "T_DST_120338",
+"regions": [],
+"sectors": [
+"btp",
+"fournitures-mobilier"
+],
+"slug": "bj-1281972-construction-diverses-infrastructures-marchandes-scolaires-quatre-04-modules-han",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=T_DST_120338"
+},
+{
+"buyer": "ECOWAS - Directorate for Energy and Mines",
+"category": "Services de consultants",
+"country": "Afrique de l'Ouest et du Centre (régional)",
+"deadline": "2027-01-29T05:00",
+"first_seen": "2026-12-14",
+"id": "wb-op00487195",
+"method": "Consultant Qualification  Selection",
+"object": "Preparation of Resettlement Action Plans (RAPs) in Togo",
+"places": [],
+"procedure": "Appel à manifestation d'intérêt",
+"project": "P167569 – Regional Electricity Access and BEST Project",
+"published": "2026-12-13",
+"reference": "NG-ECOWAS-DEM-583677-CS-CQS",
+"regions": [],
+"sectors": [
+"services-generaux"
+],
+"slug": "wb-op00487195-preparation-of-resettlement-action-plans-raps-in-togo",
+"source": "BM",
+"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487195"
+},
+{
+"buyer": "AGENCE DJIBOUTIENNE DES ROUTES",
+"category": "Services de consultants",
+"country": "Djibouti",
+"deadline": "2027-01-06T15:30",
+"first_seen": "2026-12-14",
+"id": "wb-op00487189",
+"method": "Consultant Qualification  Selection",
+"object": "Audit Technique du Projet",
+"places": [],
+"procedure": "Appel à manifestation d'intérêt",
+"project": "P174300 – Horn of Africa Initiative: Djibouti Regional Economic Corridor Project",
+"published": "2026-12-13",
+"reference": "DJ-ADR-555824-CS-CQS",
+"regions": [],
+"sectors": [
+"etudes-conseil"
+],
+"slug": "wb-op00487189-audit-technique-projet",
+"source": "BM",
+"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487189"
+},
+{
+"buyer": "Chad-Integrated Project for Flood Control and Urban Resilience in N'djamena",
+"category": "Fournitures",
+"country": "Tchad",
+"deadline": "2027-01-28T10:00",
+"first_seen": "2026-12-14",
+"id": "wb-op00485986",
+"method": "Request for Bids",
+"object": "Recrutement d'une entreprise pour la Conception et réalisation d'un Bac pour la traversée du fleuve Chari à Bousso",
+"places": [],
+"procedure": "Appel d'offres",
+"project": "P177044 – N’Djamena Urban Resilience Project",
+"published": "2026-12-13",
+"reference": "TD-PILIER-551798-GO-RFB",
+"regions": [],
+"sectors": [
+"autre"
+],
+"slug": "wb-op00485986-recrutement-entreprise-conception-realisation-bac-traversee-fleuve-chari-bousso",
+"source": "BM",
+"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485986"
 },
 {
 "buyer": "Community Nutrition National Program Unit",
@@ -11457,6 +11718,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-14T12:00",
+"delisted": "2026-12-14",
 "first_seen": "2026-11-12",
 "id": "tn-104740",
 "object": "AO 93/2026 Travaux de réhabilitation de quartier Menze Hbib Commune Menzel Hbib Gouvernorat de Gabes",
@@ -11499,6 +11761,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-14T12:00",
+"delisted": "2026-12-14",
 "first_seen": "2026-11-12",
 "id": "tn-104738",
 "object": "AO 92 /2026 Travaux de réhabilitation du quartier El Gharbi dans la Commune de Dhiba Gouvernorat de Tataouine",
