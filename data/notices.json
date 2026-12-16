@@ -1,5 +1,26 @@
 [
 {
+"buyer": "Commissariat régional de l'éducation de Medenine",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-14T09:00",
+"first_seen": "2026-12-16",
+"id": "tn-105250",
+"object": "2027 Fourniture de Bureau",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-16",
+"reference": "Tender-105250",
+"regions": [],
+"sectors": [
+"fournitures-mobilier"
+],
+"slug": "tn-105250-2027-fourniture-bureau",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105250"
+},
+{
 "buyer": "Municipalité de l'Ariana",
 "category": "",
 "country": "Tunisie",
@@ -188,6 +209,28 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-103784"
+},
+{
+"buyer": "Commune de Zè",
+"category": "Travaux",
+"country": "Bénin",
+"deadline": "2027-01-06T10:00",
+"first_seen": "2026-12-16",
+"id": "bj-1283917",
+"lots": 2,
+"object": "Ouverture des voies dans les périmètres de lotissement de la tranche 1 (lot 1) et de la tranche 2 (lot 2) de l'arrondissement de Yokpo dans la commune de Zè.",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/5616716122026_Pj_AVIS%20DAO%20OUVERTURE%20DE%20VOIES_0001_0001.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-16",
+"reference": "T_ST_116445",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "bj-1283917-ouverture-voies-perimetres-lotissement-tranche-1-1-tranche-2",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=T_ST_116445"
 },
 {
 "buyer": "Ministère du Cadre de Vie et des Transport en charge du Développement Durable",
