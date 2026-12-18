@@ -1,5 +1,26 @@
 [
 {
+"buyer": "Commissariat régional de l'éducation de Sousse",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-18T10:00",
+"first_seen": "2026-12-18",
+"id": "tn-105273",
+"object": "Programme de maintenance des établissements éducatifs touchés par les intempéries. tranche 7",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-18",
+"reference": "Tender-105273",
+"regions": [],
+"sectors": [
+"services-generaux"
+],
+"slug": "tn-105273-programme-maintenance-etablissements-educatifs-touches-intemperies-tranche-7",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105273"
+},
+{
 "buyer": "Assemblée des Représentants du Peuple",
 "category": "",
 "country": "Tunisie",
@@ -231,6 +252,28 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105242"
+},
+{
+"buyer": "Université d'Abomey-Calavi",
+"category": "Services",
+"country": "Bénin",
+"deadline": "2027-01-14T10:00",
+"first_seen": "2026-12-18",
+"id": "bj-1285392",
+"object": "Accord cadre à bons de commande de deux (02) ans pour le recrutement de deux (02) services traiteurs pour la restauration des participants dans le cadre des diverses activités académiques au profit de certaines entités (Rectorat, Conseil Scientifique, FADESP, FSS, autres) de l'UAC",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/4441418122026_Pj_restauration%20AVIS%20N%C2%B0%20024-2026%20DU%2015%C2%A712%C2%A72026_0001.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-18",
+"reference": "S_UAC_121582",
+"regions": [],
+"sectors": [
+"etudes-conseil",
+"alimentation"
+],
+"slug": "bj-1285392-accord-cadre-bons-commande-deux-02-ans-recrutement-deux",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=S_UAC_121582"
 },
 {
 "buyer": "Ministère de l'Agriculture, de l'Elevage et de la Pêche",
@@ -3278,7 +3321,7 @@
 "buyer": "Pharmacie Centrale de Tunisie",
 "category": "",
 "country": "Tunisie",
-"deadline": "2026-12-23T10:00",
+"deadline": "2027-01-05T10:00",
 "first_seen": "2026-12-09",
 "id": "tn-105127",
 "object": "APPEL D’OFFRES INTERNATIONAL INSULINE HUMAINE POUR LE SECTEUR OFFICINAL 2027-2028 POSTES INFRUCTUEUX AOI N° INS H 2027-2028 PI (POSTES 2-3-4)",
@@ -4021,7 +4064,7 @@
 "buyer": "Société Tunisienne d’Electricité et de Gaz",
 "category": "",
 "country": "Tunisie",
-"deadline": "2026-12-22T09:00",
+"deadline": "2027-01-13T09:00",
 "first_seen": "2026-12-08",
 "id": "tn-105100",
 "object": "Cordage",
