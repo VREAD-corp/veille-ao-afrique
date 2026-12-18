@@ -1,14 +1,14 @@
 {
-"checked": "2026-12-18T01:43+00:00",
+"checked": "2026-12-18T11:28+00:00",
 "sources": {
 "BJ": {
-"at": "2026-12-18T01:43+00:00",
-"count": 104,
+"at": "2026-12-18T11:28+00:00",
+"count": 106,
 "ok": true,
-"open": 34
+"open": 35
 },
 "BM": {
-"at": "2026-12-18T01:43+00:00",
+"at": "2026-12-18T11:28+00:00",
 "count": 363,
 "ok": true,
 "open": 138
@@ -16,8 +16,8 @@
 "PMMP": {
 "at": "2026-10-29T13:40+00:00",
 "count": 133,
-"error": "request failed after 3 attempts: https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseAdvancedSearch&searchAnnCons: HTTP Error 503: Service Unavailable",
-"failed_at": "2026-12-18T01:43+00:00",
+"error": "PMMP: 0 lignes lues pour 2684 annoncées",
+"failed_at": "2026-12-18T11:28+00:00",
 "full_at": "2026-10-29T13:40+00:00",
 "listed": 0,
 "mode": "complet",
@@ -25,11 +25,11 @@
 "requests": 3
 },
 "TN": {
-"at": "2026-12-18T01:43+00:00",
-"count": 549,
+"at": "2026-12-18T11:28+00:00",
+"count": 557,
 "ok": true,
-"open": 250
+"open": 249
 }
 },
-"updated": "2026-12-18T01:43+00:00"
+"updated": "2026-12-18T11:28+00:00"
 }
