@@ -4427,6 +4427,7 @@
 "category": "Services de consultants",
 "country": "Côte d'Ivoire",
 "deadline": "2026-12-18T10:00",
+"delisted": "2026-12-19",
 "first_seen": "2026-12-05",
 "id": "wb-op00485712",
 "method": "Consultant Qualification  Selection",
@@ -4450,6 +4451,7 @@
 "category": "Services de consultants",
 "country": "Côte d'Ivoire",
 "deadline": "2026-12-18T10:00",
+"delisted": "2026-12-19",
 "first_seen": "2026-12-05",
 "id": "wb-op00485699",
 "method": "Consultant Qualification  Selection",
@@ -4473,6 +4475,7 @@
 "category": "Services de consultants",
 "country": "Côte d'Ivoire",
 "deadline": "2026-12-18T10:00",
+"delisted": "2026-12-19",
 "first_seen": "2026-12-05",
 "id": "wb-op00485693",
 "method": "Consultant Qualification  Selection",
@@ -4677,6 +4680,7 @@
 "category": "Services de consultants",
 "country": "Congo",
 "deadline": "2026-12-18T16:00",
+"delisted": "2026-12-19",
 "first_seen": "2026-12-05",
 "id": "wb-op00485564",
 "method": "Quality And Cost-Based Selection",
@@ -4721,6 +4725,7 @@
 "category": "Travaux",
 "country": "Burkina Faso",
 "deadline": "2026-12-18T10:00",
+"delisted": "2026-12-19",
 "first_seen": "2026-10-29",
 "id": "wb-op00476682",
 "method": "Request for Bids",
@@ -6367,6 +6372,7 @@
 "category": "Services de consultants",
 "country": "Côte d'Ivoire",
 "deadline": "2026-12-18T10:30",
+"delisted": "2026-12-19",
 "first_seen": "2026-12-02",
 "id": "wb-op00484969",
 "method": "Consultant Qualification  Selection",
@@ -11421,29 +11427,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481930"
 },
 {
-"buyer": "Projet Intégré de Développement Urbain et de Résilience Multisectorielle",
-"category": "Services de consultants",
-"country": "Niger",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-11-17",
-"id": "wb-op00481924",
-"method": "Consultant Qualification  Selection",
-"object": "Actualisation des etudes techniques et environnementales pour la Construction d’un centre national de référence de la drépanocytose à Niamey",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P175857 – Niger Integrated Urban Development and Multi-sectoral Resilience Project",
-"published": "2026-11-16",
-"reference": "NE-PIDUREM-544954-CS-CQS",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "wb-op00481924-actualisation-etudes-techniques-environnementales-construction-dun-centre-nation",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481924"
-},
-{
 "buyer": "Mali Connectivity and Road Resilience Program",
 "category": "Fournitures",
 "country": "Mali",
@@ -16402,6 +16385,7 @@
 "category": "Travaux",
 "country": "Madagascar",
 "deadline": "2026-12-18T09:00",
+"delisted": "2026-12-19",
 "first_seen": "2026-11-06",
 "id": "wb-op00475661",
 "method": "Request for Bids",
@@ -16867,29 +16851,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479370"
 },
 {
-"buyer": "Ministry of Agriculture, Water, Fisheries and Livestock, in charge of Halieutic Resources",
-"category": "Services de consultants",
-"country": "Djibouti",
-"deadline": "2026-11-18T08:30",
-"delisted": "2026-11-19",
-"first_seen": "2026-11-05",
-"id": "wb-op00479344",
-"method": "Individual Consultant Selection",
-"object": "Recrutement d'un consultant pour la Conception, mise en place et accompagnement d'une plateforme interprofessionnelle pilote de la filière maraîchère",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P178836 – Djibouti Agri-Food Value Chain Development Project",
-"published": "2026-11-04",
-"reference": "DJ-UGP MAEPE-RH-564193-CS-INDV",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "wb-op00479344-recrutement-consultant-conception-mise-place-accompagnement-plateforme-interprof",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479344"
-},
-{
 "buyer": "Mali - Malian Electricity Sector Improvment Project",
 "category": "Services de consultants",
 "country": "Mali",
@@ -16936,29 +16897,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479305"
 },
 {
-"buyer": "INSEED _ Preparation MSME",
-"category": "Services de consultants",
-"country": "Tchad",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-11-05",
-"id": "wb-op00479300",
-"method": "Consultant Qualification  Selection",
-"object": "Recrutement d'un consultant chargé du diagnostic de l'écosystème soutenant le développement du secteur privé (incubateurs, accélérateurs, etc.)",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P182134 – Chad MSME Development and Access To Finance Project",
-"published": "2026-11-04",
-"reference": "TD-INSEED_PREP_MSME-538619-CS-CQS",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "wb-op00479300-recrutement-consultant-charge-diagnostic-ecosysteme-soutenant-developpement-sect",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479300"
-},
-{
 "buyer": "Inter-State Committee against Drought in the Sahel",
 "category": "Services de consultants",
 "country": "Afrique de l'Ouest et du Centre (régional)",
@@ -16981,29 +16919,6 @@
 "slug": "wb-op00479296-recrutement-dun-cabinet-national-surveillance-suivi-architectural-technique-trav",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479296"
-},
-{
-"buyer": "INSEED _ Preparation MSME",
-"category": "Services de consultants",
-"country": "Tchad",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-11-05",
-"id": "wb-op00479280",
-"method": "Individual Consultant Selection",
-"object": "Sélection d'un consultant individuel chargé d'étudier la cartographie des acteurs gouvernementaux responsables des thèmes B-READY",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P182134 – Chad MSME Development and Access To Finance Project",
-"published": "2026-11-04",
-"reference": "TD-INSEED_PREP_MSME-538624-CS-INDV",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "wb-op00479280-selection-consultant-individuel-charge-etudier-cartographie-acteurs-gouvernement",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479280"
 },
 {
 "buyer": "Municipalité Ben Arous",
@@ -17299,29 +17214,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479014"
 },
 {
-"buyer": "CAMEROON NATIONAL INSTITUTE OF STATISTICS",
-"category": "Services de consultants",
-"country": "Afrique de l'Ouest et du Centre (régional)",
-"deadline": "2026-11-18T16:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-11-04",
-"id": "wb-op00478937",
-"method": "Individual Consultant Selection",
-"object": "Recrutement d'un CI pour la conduite de la revue à mi-parcours du Projet d'Harmonisation et d'Amélioration des Statistiques en Afrique de l'Ouest et du Centre",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P180085 – Harmonizing and Improving Statistics in West and Central Africa - Series of Projects Two (HISWACA -",
-"published": "2026-11-03",
-"reference": "CM-INS-576852-CS-INDV",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "wb-op00478937-recrutement-ci-conduite-revue-mi-parcours-projet-harmonisation-amelioration",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478937"
-},
-{
 "buyer": "Burundi Development Agency",
 "category": "Services de consultants",
 "country": "Burundi",
@@ -17365,28 +17257,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104572"
-},
-{
-"buyer": "Centre national du cinéma et de l'image",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T12:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-11-03",
-"id": "tn-104571",
-"object": "Appel d’offres n°05/2026 selon les Procédures simplifiées LOCATION DE MATRIEL DE SONORISATION, LUMIERE, PROJECTEUR VIDEO, SCENE ET STRUCTURE ALUMINIUM AU PROFIT DES JCC 2026",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-03",
-"reference": "Tender-104571",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "tn-104571-appel-doffres-n05-2026-selon-procedures-simplifiees-location-matriel",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104571"
 },
 {
 "buyer": "Office de la Marine Marchande et des Ports",
@@ -17565,29 +17435,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104559"
 },
 {
-"buyer": "Unité de coordination de la Gestion des déchets solides (UCG)",
-"category": "Services de consultants",
-"country": "Sénégal",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-11-03",
-"id": "wb-op00478719",
-"method": "Individual Consultant Selection",
-"object": "RECRUTEMENT D’UN EXPERT PAR JUNIOR POUR LA POURSUITE DE LA MISE EN ŒUVRE DU PAR ET DU PRMS DE LA DECHARGE DE MBEUBEUSS",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P161477 – Senegal Municipal Solid Waste Management Project",
-"published": "2026-11-02",
-"reference": "SN-PROMOGED-576755-CS-INDV",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "wb-op00478719-recrutement-dun-expert-junior-poursuite-mise-uvre-prms-decharge",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478719"
-},
-{
 "buyer": "Ministry of Communication, Information Technology and Media - Executive Secretariat for ICT (SETIC)",
 "category": "Services de consultants",
 "country": "Burundi",
@@ -17610,29 +17457,6 @@
 "slug": "wb-op00478716-mfben-dsi-at-cabinet-recrutement-consultant-formation-certification-techniciens",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478716"
-},
-{
-"buyer": "Unité de coordination de la Gestion des déchets solides (UCG)",
-"category": "Services de consultants",
-"country": "Sénégal",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-11-03",
-"id": "wb-op00478711",
-"method": "Individual Consultant Selection",
-"object": "Recrutement d’un (1) socio-économiste, chargé de piloter les activités relatives à la restauration des moyens de subsistance, à la reconversion professionnelle, à l’insertion économique et au suivi des parcours des PAP et autres bénéficiaires",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P161477 – Senegal Municipal Solid Waste Management Project",
-"published": "2026-11-02",
-"reference": "SN-PROMOGED-576753-CS-INDV",
-"regions": [],
-"sectors": [
-"alimentation"
-],
-"slug": "wb-op00478711-recrutement-dun-1-socio-economiste-charge-piloter-activites-relatives",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478711"
 },
 {
 "buyer": "Unite FilletsSociaux",
@@ -17680,29 +17504,6 @@
 "slug": "wb-op00478641-recrutement-cabinet-charge-evaluation-environnementale-sociale-strategique-eess",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478641"
-},
-{
-"buyer": "Agence Nationale d’Identification des Personnes - WURI Benin",
-"category": "Services de consultants",
-"country": "Afrique de l'Ouest et du Centre (régional)",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-11-03",
-"id": "wb-op00478613",
-"method": "Consultant Qualification  Selection",
-"object": "Recrutement d'un cabinet pour l'évaluation d'usage du système fiD",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P169594 – West Africa Unique Identification for Regional Integration and Inclusion - Phase 2",
-"published": "2026-11-02",
-"reference": "BJ-WURI - BENIN-565381-CS-CQS",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "wb-op00478613-recrutement-cabinet-evaluation-usage-systeme-fid",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478613"
 },
 {
 "buyer": "CEMAC-CAR - COORDINATION OF TRANSPORT-TRANSIT FACILITY PROJECT",
@@ -18444,29 +18245,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478017"
 },
 {
-"buyer": "Institut National de la Statistique",
-"category": "Services de consultants",
-"country": "Afrique de l'Ouest et du Centre (régional)",
-"deadline": "2026-11-18T16:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-10-30",
-"id": "wb-op00477984",
-"method": "Individual Consultant Selection",
-"object": "RECRUTEMENT D'UN (01) EXPERT EN DÉVELOPPEMENT SOCIAL DU PROJET PHASAOC",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P178497 – Harmonizing and Improving Statistics in West and Central Africa - Series of Projects 1 (HISWACA - SO",
-"published": "2026-10-29",
-"reference": "NE-INS-NIGER-579736-CS-INDV",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "wb-op00477984-recrutement-01-expert-developpement-social-projet-phasaoc",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477984"
-},
-{
 "buyer": "Centre d'Encadrement et d'Orientation Sociale de Tunis",
 "category": "",
 "country": "Tunisie",
@@ -18687,29 +18465,6 @@
 "slug": "wb-op00477741-acquisition-equipements-collectes-donnees-tracabilite-tablette-kits-satellitaire",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477741"
-},
-{
-"buyer": "DECIM",
-"category": "Services de consultants",
-"country": "Madagascar",
-"deadline": "2026-11-18T23:45",
-"delisted": "2026-11-19",
-"first_seen": "2026-10-29",
-"id": "wb-op00477625",
-"method": "Consultant Qualification  Selection",
-"object": "Elaboration d’un plan de continuité des services essentiels du secteur numérique et TIC en cas de catastrophes",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P178701 – Digital and Energy Connectivity for Inclusion in Madagascar Project",
-"published": "2026-10-28",
-"reference": "MG-DECIM-P178701-564410-CS-CQS",
-"regions": [],
-"sectors": [
-"informatique-telecoms"
-],
-"slug": "wb-op00477625-elaboration-dun-plan-continuite-services-essentiels-secteur-numerique-tic",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477625"
 },
 {
 "buyer": "FOREST INVESTMENT PROJECT 2",
@@ -19404,28 +19159,6 @@
 "slug": "bj-1253058-acquisition-installation-equipements-licences-fourniture-service-support-techniq",
 "source": "BJ",
 "url": "https://www.marches-publics.bj/appels-doffres?search=F_DAF_125034"
-},
-{
-"buyer": "Projet d'Appui au Développement des Filières Lait et Viande et à la Promotion des Entreprises d'Elevage (PRODEFILAV-PEL)",
-"category": "Services de consultants",
-"country": "Bénin",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-18",
-"first_seen": "2026-10-27",
-"id": "bj-1251943",
-"object": "Recrutement d'un cabinet pour réaliser l'audit comptable et financier du projet des exercices 2026, 2027, 2028 et premier semestre 2029",
-"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/0706427102026_Pj_2026%2010%2020%20AMI%20audit%20comptable%202026-2029.pdf",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-27",
-"reference": "PI_RAF_125880",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "bj-1251943-recrutement-cabinet-realiser-audit-comptable-financier-projet-exercices-2026",
-"source": "BJ",
-"url": "https://www.marches-publics.bj/appels-doffres?search=PI_RAF_125880"
 },
 {
 "buyer": "Agence Nationale de Météorologie",
@@ -21079,28 +20812,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104351"
 },
 {
-"buyer": "Municipalité Enfidha",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T11:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-20",
-"id": "tn-104347",
-"object": "Projet de collecte des ordures ménagères",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-20",
-"reference": "Tender-104347",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "tn-104347-projet-collecte-ordures-menageres",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104347"
-},
-{
 "buyer": "Société Tunisienne d’Electricité et de Gaz",
 "category": "",
 "country": "Tunisie",
@@ -21187,28 +20898,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104336"
-},
-{
-"buyer": "Agence Nationale de Protection de l'Environnement",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-20",
-"id": "tn-104334",
-"object": "Préparation d'un manuel des procédures administratives, financières et comptables",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-20",
-"reference": "Tender-104334",
-"regions": [],
-"sectors": [
-"services-generaux"
-],
-"slug": "tn-104334-preparation-manuel-procedures-administratives-financieres-comptables",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104334"
 },
 {
 "buyer": "Office National de la Protection Civile",
@@ -21516,28 +21205,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104318"
 },
 {
-"buyer": "Commissariat Régional au Développement Agricole de Jendouba",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-19",
-"id": "tn-104316",
-"object": "Acquisition et transport de sac de culture biodégradable et filet d’ombrage",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-19",
-"reference": "Tender-104316",
-"regions": [],
-"sectors": [
-"vehicules-transport"
-],
-"slug": "tn-104316-acquisition-transport-sac-culture-biodegradable-filet-dombrage",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104316"
-},
-{
 "buyer": "Centre de Calcul Khawarizmi",
 "category": "",
 "country": "Tunisie",
@@ -21581,28 +21248,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104313"
-},
-{
-"buyer": "Ministère de l'équipement, de l'habitat et de l'aménagement du territoire",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T09:30",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-19",
-"id": "tn-104311",
-"object": "Travaux de protection d'un tronçon du littoral à Sounine_Bizerte Lot 1 2ème Avis",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-19",
-"reference": "Tender-104311",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "tn-104311-travaux-protection-troncon-littoral-sounine-bizerte-1-2eme-avis",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104311"
 },
 {
 "buyer": "Assemblée des Représentants du Peuple",
@@ -22369,28 +22014,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104290"
 },
 {
-"buyer": "Commissariat Regional au Developpement Agricole de Zaghouan",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-17",
-"id": "tn-104289",
-"object": "Acquisition de matériel d'appui à la SMSA Malyen",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-17",
-"reference": "Tender-104289",
-"regions": [],
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "tn-104289-acquisition-materiel-appui-smsa-malyen",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104289"
-},
-{
 "buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE Driouch",
 "category": "Services",
 "country": "Maroc",
@@ -22422,30 +22045,6 @@
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043470&orgAcronyme=p8x",
 "variant": "Non"
-},
-{
-"buyer": "COORDINATION UNIT OF NIGER SMART VILLAGES PROJECT",
-"category": "Fournitures",
-"country": "Niger",
-"deadline": "2026-11-18T09:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-10-17",
-"id": "wb-op00475757",
-"method": "Request for Bids",
-"object": "Fourniture, installation et mise en service d’équipements solaires pour 32 centres numériques multiservices",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P167543 – Niger: Smart Villages for rural growth and digital inclusion",
-"published": "2026-10-16",
-"reference": "NE-PCU-SV-575287-GO-RFB",
-"regions": [],
-"sectors": [
-"energie",
-"informatique-telecoms"
-],
-"slug": "wb-op00475757-fourniture-installation-mise-service-dequipements-solaires-32-centres-numeriques",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00475757"
 },
 {
 "buyer": "Office National de l'Assainissement",
@@ -22556,50 +22155,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104273"
-},
-{
-"buyer": "Commissariat régional de l'éducation de Tataouine",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T09:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-16",
-"id": "tn-104267",
-"object": "Entretien ecole primaires",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-16",
-"reference": "Tender-104267",
-"regions": [],
-"sectors": [
-"services-generaux"
-],
-"slug": "tn-104267-entretien-ecole-primaires",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104267"
-},
-{
-"buyer": "Commissariat régional de l'éducation de Gafsa",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T09:30",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-16",
-"id": "tn-104261",
-"object": "Construction d'une salle de permanence à l'Ecole Préparatoire Chabiba Gafsa Nord",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-16",
-"reference": "Tender-104261",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "tn-104261-construction-salle-permanence-ecole-preparatoire-chabiba-gafsa-nord",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104261"
 },
 {
 "bond": 55000.0,
@@ -23919,28 +23474,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104231"
 },
 {
-"buyer": "Société Tunisienne des Industries de Raffinage",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-14",
-"id": "tn-104229",
-"object": "Acquisition des lots de matériels informatiques",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-14",
-"reference": "Tender-104229",
-"regions": [],
-"sectors": [
-"informatique-telecoms"
-],
-"slug": "tn-104229-acquisition-lots-materiels-informatiques",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104229"
-},
-{
 "buyer": "Société Nationale des Chemins de Fer Tunisiens",
 "category": "",
 "country": "Tunisie",
@@ -24521,28 +24054,6 @@
 "slug": "wb-op00474797-fournitures-dequipements-materiels-consommables-traitement-leau-systemes-dalimen",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00474797"
-},
-{
-"buyer": "Commissariat régional de l'éducation de Medenine",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T09:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-13",
-"id": "tn-104225",
-"object": "Construction d'une classe normale et une classe spécialisée au lycée 02 Mars 1934 Zarzis",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-13",
-"reference": "Tender-104225",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "tn-104225-construction-classe-normale-classe-specialisee-lycee-02-mars-1934",
-"sme": true,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104225"
 },
 {
 "buyer": "Société Tunisienne d’Electricité et de Gaz",
@@ -26605,29 +26116,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00473367"
 },
 {
-"buyer": "Ministry of Budget",
-"category": "Fournitures",
-"country": "Djibouti",
-"deadline": "2026-11-18T08:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-10-12",
-"id": "wb-op00473351",
-"method": "Request for Bids",
-"object": "Acquisition d'équipements informatiques et mobiliers de bureau pour l'UCEP",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P180696 – Economic and Financial Governance Project",
-"published": "2026-10-07",
-"reference": "DJ-MB-570104-GO-RFB",
-"regions": [],
-"sectors": [
-"informatique-telecoms"
-],
-"slug": "wb-op00473351-acquisition-equipements-informatiques-mobiliers-bureau-ucep",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00473351"
-},
-{
 "bond": 100000.0,
 "buyer": "DIRECTION GENERALE DE LA PROTECTION CIVILE",
 "category": "Fournitures",
@@ -26871,29 +26359,6 @@
 "buyer": "DECIM",
 "category": "Fournitures",
 "country": "Madagascar",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-10-12",
-"id": "wb-op00473177",
-"method": "Request for Bids",
-"object": "FOURNITURE DE 09 VEHICULES 4X4 PICK-UP POUR LE SUIVI, CONTROLE ET MISE EN ŒUVRE DES 50 900 BRANCHEMENTS JIRAMA (LOT UNIQUE)",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P178701 – Digital and Energy Connectivity for Inclusion in Madagascar Project",
-"published": "2026-10-05",
-"reference": "MG-DECIM-P178701-562718-GO-RFB",
-"regions": [],
-"sectors": [
-"vehicules-transport"
-],
-"slug": "wb-op00473177-fourniture-09-vehicules-4x4-pick-up-suivi-controle-mise",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00473177"
-},
-{
-"buyer": "DECIM",
-"category": "Fournitures",
-"country": "Madagascar",
 "deadline": "2026-11-19T10:00",
 "delisted": "2026-11-20",
 "first_seen": "2026-10-12",
@@ -26935,30 +26400,6 @@
 "slug": "wb-op00473121-fourniture-60-motocross-suivi-controle-mise-uvre-50-900",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00473121"
-},
-{
-"buyer": "Projet de Transport Multimodal et Logistique",
-"category": "Fournitures",
-"country": "Madagascar",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-19",
-"first_seen": "2026-10-12",
-"id": "wb-op00464825",
-"method": "Request for Quotations",
-"object": "Fourniture de matériels et équipements de sécurité dans l'aéroport de Toliara : machine traceur (marques de piste)",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P512330 – Multimodal Transport and Logistics Project.",
-"published": "2026-10-05",
-"reference": "17-ADEMA-F-PTML/2026",
-"regions": [],
-"sectors": [
-"btp",
-"fournitures-mobilier"
-],
-"slug": "wb-op00464825-fourniture-materiels-equipements-securite-aeroport-toliara-machine-traceur-marqu",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00464825"
 },
 {
 "buyer": "Société Tunisienne d’Electricité et de Gaz",
@@ -27062,133 +26503,6 @@
 "slug": "wb-op00472639-achat-telephones-mobiles-agents-sante-communautaires",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00472639"
-},
-{
-"buyer": "Société Tunisienne d’Electricité et de Gaz",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-18T09:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-02",
-"id": "tn-104014",
-"object": "Isolateurs pour réseau HTA",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-02",
-"reference": "Tender-104014",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "tn-104014-isolateurs-reseau-hta",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104014"
-},
-{
-"bond": 20400.0,
-"buyer": "OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-18",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux hydrauliques, maritimes et fluviaux / Travaux d'installation d'équipements hydro électromécaniques pour stations de pompage"
-],
-"env_clauses": true,
-"estimate": 2040000.0,
-"first_seen": "2026-10-12",
-"id": "ma-d4q-1045457",
-"object": "Renforcement de la production de l’UP de Goulmima-Tinjdad à partir du forage N°4/712- Tranche 1- Lot 3 : Equipement",
-"places": [
-"ERRACHIDIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-02",
-"reference": "48/DRD/CD/D/2026",
-"regions": [
-"Drâa-Tafilalet"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"btp"
-],
-"slug": "ma-d4q-1045457-renforcement-production-lup-goulmima-tinjdad-partir-forage-n4-712",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045457&orgAcronyme=d4q",
-"variant": "Non"
-},
-{
-"bond": 28800.0,
-"buyer": "OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-18",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"env_clauses": true,
-"estimate": 2880000.0,
-"first_seen": "2026-10-12",
-"id": "ma-d4q-1045441",
-"object": "Renforcement de la production de l'UP de Goulmima-Tinjdad à partir du forage N°4/712- Tranche 1 Lot 2 : Génie Civil",
-"places": [
-"ERRACHIDIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-02",
-"reference": "47/DRD/CD/D/2026",
-"regions": [
-"Drâa-Tafilalet"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"btp"
-],
-"slug": "ma-d4q-1045441-renforcement-production-up-goulmima-tinjdad-partir-forage-n4-712",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045441&orgAcronyme=d4q",
-"variant": "Non"
-},
-{
-"bond": 138000.0,
-"buyer": "OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"category": "Travaux",
-"country": "Maroc",
-"deadline": "2026-11-18T10:00",
-"delisted": "2026-11-18",
-"detail_checked": true,
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Travaux d’adduction d’eau potable"
-],
-"env_clauses": true,
-"estimate": 13800000.0,
-"first_seen": "2026-10-12",
-"id": "ma-d4q-1045434",
-"object": "Renforcement de la production de l’UP de Goulmima-Tinjdad à partir du forage N°4/712- Tranche 1- Lot 1 : Conduite",
-"places": [
-"ERRACHIDIA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-02",
-"reference": "46/DRD/CD/D/2026",
-"regions": [
-"Drâa-Tafilalet"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"btp"
-],
-"slug": "ma-d4q-1045434-renforcement-production-lup-goulmima-tinjdad-partir-forage-n4-712",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1045434&orgAcronyme=d4q",
-"variant": "Non"
 },
 {
 "buyer": "Office National de la Télédiffusion",
