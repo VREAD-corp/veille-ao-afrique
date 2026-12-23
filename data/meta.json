@@ -1,23 +1,23 @@
 {
-"checked": "2026-12-22T23:30+00:00",
+"checked": "2026-12-23T12:29+00:00",
 "sources": {
 "BJ": {
-"at": "2026-12-22T23:30+00:00",
-"count": 104,
+"at": "2026-12-23T12:29+00:00",
+"count": 108,
 "ok": true,
-"open": 35
+"open": 37
 },
 "BM": {
-"at": "2026-12-22T23:30+00:00",
-"count": 321,
+"at": "2026-12-23T12:29+00:00",
+"count": 320,
 "ok": true,
-"open": 120
+"open": 107
 },
 "PMMP": {
 "at": "2026-10-29T13:40+00:00",
 "count": 96,
-"error": "PMMP: 0 lignes lues pour 2511 annoncées",
-"failed_at": "2026-12-22T23:30+00:00",
+"error": "PMMP: 0 lignes lues pour 2249 annoncées",
+"failed_at": "2026-12-23T12:29+00:00",
 "full_at": "2026-10-29T13:40+00:00",
 "listed": 0,
 "mode": "complet",
@@ -25,11 +25,11 @@
 "requests": 3
 },
 "TN": {
-"at": "2026-12-22T23:30+00:00",
-"count": 548,
+"at": "2026-12-23T12:29+00:00",
+"count": 555,
 "ok": true,
-"open": 243
+"open": 238
 }
 },
-"updated": "2026-12-22T22:12+00:00"
+"updated": "2026-12-23T12:29+00:00"
 }
