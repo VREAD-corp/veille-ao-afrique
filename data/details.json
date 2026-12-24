@@ -23,18 +23,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-d0q-1044888": {
-"bond": 10000.0,
-"buyer_full": "RTAH / CUG - Commune urbaine de GUERCIF",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"estimate": 1500.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": true,
-"variant": "Non"
-},
 "ma-d0q-1044902": {
 "bond": 1500.0,
 "buyer_full": "RTAH / CUG - Commune urbaine de GUERCIF",
@@ -336,18 +324,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g8e-1027190": {
-"bond": 60000.0,
-"buyer_full": "MEF / DDIIR - DIRECTEUR DES DOUANES ET IMPOTS INDIRECTS RABAT",
-"domains": [
-"Fournitures / Effets d’habillement et accessoires / Vêtements de sport"
-],
-"estimate": 3768000.0,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-g8e-1049703": {
 "bond": 2500000.0,
 "buyer_full": "MEF / RRA - RABAT REGION AMENAGEMENT",
@@ -441,18 +417,6 @@
 ],
 "estimate": 8928000.0,
 "fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-k2q-1034733": {
-"bond": 20000.0,
-"buyer_full": "MDMEMEE / DMN - DIRECTEUR DE LA METEOROLOGIE NATIONALE",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"estimate": 2820000.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -680,42 +644,6 @@
 "variant": "Non",
 "visit": "04/11/2026 10:00"
 },
-"ma-p8x-1048332": {
-"bond": 360000.0,
-"buyer_full": "MENESFC / DPT - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"estimate": 18376050.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1048333": {
-"bond": 340000.0,
-"buyer_full": "MENESFC / DPT - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"estimate": 17430050.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1048336": {
-"bond": 490000.0,
-"buyer_full": "MENESFC / DPT - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAZA",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"estimate": 24633620.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-p8x-1048409": {
 "bond": 170000.0,
 "buyer_full": "MENESFC / DPT - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT",
@@ -932,18 +860,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-q9t-1044789": {
-"allotment": "2 Lots",
-"buyer_full": "MS / DRSROE - DIRECTION REGIONALE DE LA SANTE A LA REGION DE L'ORIENTAL",
-"domains": [
-"Services / Transport, collecte et services connexes / Collecte des déchets biologiques chimiques et pharmaceutiques du laboratoire."
-],
-"fetched": "2026-10-13",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
 "ma-q9t-1046486": {
 "bond": 64000.0,
 "buyer_full": "MS / DPMSAPFBS - DELEGUE PROVINCIAL DE MINISTERE DE LA SANTE PROVINCE DE FKIH BEN SALAH",
@@ -1110,18 +1026,6 @@
 ],
 "estimate": 2755980.0,
 "fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-y5l-1048842": {
-"bond": 300000.0,
-"buyer_full": "MDSFSDS / EN - ENTRAIDE NATIONALE",
-"domains": [
-"Fournitures / Produits alimentaires, d’élevage, de la pêche, d’agriculture, d’horticulture et pépinière / Produits alimentaires pour usage humain"
-],
-"estimate": 17042427.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
