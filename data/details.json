@@ -96,18 +96,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-d4q-1045350": {
-"bond": 60000.0,
-"buyer_full": "MEMEE / MTEDDDTE - MINISTERE DE LA TRANSITION ENERGETIQUE ET DU DEVELOPPEMENT DURABLE, DEPARTEMENT DE LA TRANSITION ENERGETIQUE",
-"domains": [
-"Services / Services de location sans option d’achat / Licences d'utilisation de logiciels"
-],
-"estimate": 3230000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-d4q-1048734": {
 "bond": 500000.0,
 "buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
@@ -151,18 +139,6 @@
 ],
 "estimate": 26670960.0,
 "fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-f9f-1050440": {
-"bond": 7500.0,
-"buyer_full": "RSMD / CRSB - C.T. de SIDI BOUMOUSSA",
-"domains": [
-"Fournitures / Matériaux de construction, plomberie, quincaillerie et outillages / Matériaux de construction"
-],
-"estimate": 377568.0,
-"fetched": "2026-10-16",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -247,31 +223,6 @@
 ],
 "estimate": 1920000.0,
 "fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1049826": {
-"bond": 90000.0,
-"buyer_full": "M6 / CP - CASABLANCA PRESTATIONS",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Gardiennage et surveillance des bâtiments administratifs"
-],
-"estimate": 4208000.0,
-"fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "30/10/2026 10:00"
-},
-"ma-g3h-1050443": {
-"bond": 20000.0,
-"buyer_full": "M6 / GPDA - GOUVERNEUR DE LA PROVINCE D'AZILAL",
-"domains": [
-"Fournitures / Matériel et articles de literie, de couchage, de cuisine et de buanderie / Appareils et ustensiles de cuisine"
-],
-"estimate": 1176000.0,
-"fetched": "2026-10-16",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -434,19 +385,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-k2q-1042609": {
-"bond": 70000.0,
-"buyer_full": "MDMEMEE / DMN - DIRECTEUR DE LA METEOROLOGIE NATIONALE",
-"domains": [
-"Fournitures / Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange / Equipements électronique"
-],
-"estimate": 4583712.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "13/11/2026 10:00"
-},
 "ma-k2q-1047028": {
 "bond": 100000.0,
 "buyer_full": "MDMEMEE / DAHR - DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES",
@@ -479,18 +417,6 @@
 ],
 "estimate": 3900000.0,
 "fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-m8x-1048632": {
-"bond": 600.0,
-"buyer_full": "RGON / CRT - Commune territorial TIGZMERTE",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"estimate": 300.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -565,38 +491,6 @@
 "variant": "Non",
 "visit": "16/11/2026 10:00"
 },
-"ma-o8p-1047800": {
-"bond": 180000.0,
-"buyer_full": "M3 / ONDA - OFFICE NATIONAL DES AEROPORTS",
-"estimate": 12000000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1047840": {
-"bond": 5400000.0,
-"buyer_full": "M3 / ONDA - OFFICE NATIONAL DES AEROPORTS",
-"estimate": 362298000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "27/10/2026 10:30"
-},
-"ma-o8p-1048196": {
-"bond": 2900000.0,
-"buyer_full": "M3 / DPED - DIRECTEUR PROVINCIAL DE L'EQUIPEMENT D'AZILAL",
-"domains": [
-"Travaux / Travaux de voiries, chemins et pistes / Travaux d’assises non traitées et enduits superficiels"
-],
-"estimate": 158021971.2,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "17/11/2026 10:00"
-},
 "ma-o8p-1048270": {
 "bond": 3500000.0,
 "buyer_full": "M3 / ANEP / DRANEPCO - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE OUEST",
@@ -605,18 +499,6 @@
 ],
 "estimate": 230539066.56,
 "fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-o8p-1048933": {
-"bond": 24000.0,
-"buyer_full": "M3 / DRDESMDCDPDEAIT - LE DIRECTEUR REGIONAL DE L'EQUIPEMENT ET DU TRANSPORT ET DE LA LOGISTIQUE DE SOUS MASSA -AGADIR- IDDA OUTANAN",
-"domains": [
-"Services / Services courants / Recrutement"
-],
-"estimate": 2332800.0,
-"fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -643,30 +525,6 @@
 "reserved": false,
 "variant": "Non",
 "visit": "04/11/2026 10:00"
-},
-"ma-p8x-1048409": {
-"bond": 170000.0,
-"buyer_full": "MENESFC / DPT - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE TAOURIRT",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"estimate": 12277923.9,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1049408": {
-"bond": 350000.0,
-"buyer_full": "MENESFC / DARDEFRGES - ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION GUELMIM-OUED NOUN",
-"domains": [
-"Fournitures / Documentation, manuels, fournitures scolaires et d’enseignement / fournitures scolaires et d’enseignement"
-],
-"estimate": 20913757.8,
-"fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
 },
 "ma-p8x-1049881": {
 "bond": 200000.0,
@@ -741,18 +599,6 @@
 "variant": "Non",
 "visit": "17/11/2026 10:00"
 },
-"ma-q1s-1040746": {
-"bond": 200000.0,
-"buyer_full": "M4 / DORMVAT - OFFICE REGIONAL DE MISE EN VALEUR AGRICOLE DE TAFILALET",
-"domains": [
-"Fournitures / Produits alimentaires, d’élevage, de la pêche, d’agriculture, d’horticulture et pépinière / Plantes, végétaux, graines, plants et autres produits de pépinière connexes"
-],
-"estimate": 18800000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-q1s-1047002": {
 "bond": 400000.0,
 "buyer_full": "M4 / CPPAHPS - CHEF DU PROJET PROVISOIR D'AMENAGEMENT HYDROAGRICOLE DE LA PLAINE DE SAISS",
@@ -783,18 +629,6 @@
 "buyer_full": "M4 / DPAB - DIRECTEUR PROVINCIAL DE L'AGRICULTURE DE BOULMANE",
 "estimate": 2375000.0,
 "fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-q1s-1049030": {
-"bond": 280000.0,
-"buyer_full": "M4 / EACCE - ETABLISSEMENT AUTONOME DE CONTROLE ET DE COORDINATION DES EXPORTATIONS",
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation événementiel, d’organisation de manifestations"
-],
-"estimate": 14510808.06,
-"fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -970,18 +804,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-w7t-1050982": {
-"bond": 40000.0,
-"buyer_full": "ANEF / DRANEFFM - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EAUX ET FORETS DE FES-MEKNES",
-"domains": [
-"Travaux / Travaux forestiers / Travaux de conservation des eaux et des sols"
-],
-"estimate": 2688000.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-w9x-1034289": {
 "bond": 91000.0,
 "buyer_full": "MIDGPC / MIDGPC - DIRECTION GENERALE DE LA PROTECTION CIVILE",
@@ -1038,18 +860,6 @@
 ],
 "estimate": 4920000.0,
 "fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-z9k-1049537": {
-"bond": 10000.0,
-"buyer_full": "RTA / CRT - Commune rurale de TANOUGHA",
-"domains": [
-"Services / Services de location sans option d’achat / Salles et stands"
-],
-"estimate": 70000.0,
-"fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
