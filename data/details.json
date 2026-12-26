@@ -11,18 +11,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-a2a-1046840": {
-"bond": 30000.0,
-"buyer_full": "MATEEE / DRPER - DIRECTEUR DE LA RECHERCHE ET DE LA PLANIFICATION DE L'EAU",
-"domains": [
-"Services / Etudes d’ingénierie / Etude de définition"
-],
-"estimate": 4101000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-d0q-1044902": {
 "bond": 1500.0,
 "buyer_full": "RTAH / CUG - Commune urbaine de GUERCIF",
@@ -35,67 +23,6 @@
 "reserved": true,
 "variant": "Non"
 },
-"ma-d4q-1019317": {
-"bond": 45000000.0,
-"buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 5400000000.0,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "29/07/2026 10:00"
-},
-"ma-d4q-1038498": {
-"allotment": "2 Lots",
-"buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
-"domains": [
-"Travaux / Travaux d’électricité / Travaux d'entretien et de réparation des équipements électriques MT/BT"
-],
-"fetched": "2026-10-18",
-"lots": 2,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
-"ma-d4q-1040952": {
-"bond": 14000.0,
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Travaux d’adduction d’eau potable"
-],
-"estimate": 1399999.99,
-"fetched": "2026-10-18",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1043875": {
-"bond": 21500.0,
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Travaux d’adduction d’eau potable"
-],
-"estimate": 2144700.0,
-"fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1043902": {
-"bond": 21300.0,
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Travaux / Travaux hydrauliques, maritimes et fluviaux / Travaux de construction d'ouvrages hydromécaniques"
-],
-"estimate": 2120640.0,
-"fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-d4q-1048734": {
 "bond": 500000.0,
 "buyer_full": "MEMEE / ONEEBELEC - OFFICE NATIONALE DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE ELECTRICITE",
@@ -104,17 +31,6 @@
 ],
 "estimate": 31104000.0,
 "fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-d4q-1048822": {
-"buyer_full": "MEMEE / ONEEBE - OFFICE NATIONAL DE L'ELECTRICITE ET DE L'EAU POTABLE - BRANCHE EAU",
-"domains": [
-"Fournitures / Matériaux de construction, plomberie, quincaillerie et outillages / Outillages"
-],
-"estimate": 540000.0,
-"fetched": "2026-10-19",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -155,42 +71,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-g3h-1021423": {
-"buyer_full": "M6 / IGFA / IGFAZN - INSPECTION GENERALE DES FORCES AUXILIAIRES - ZONE NORD",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Accompagnement dans la mise en œuvre de projet, pilotage des travaux Et coordination"
-],
-"estimate": 137760000.0,
-"fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "13/11/2026 10:00"
-},
-"ma-g3h-1044299": {
-"bond": 253000.0,
-"buyer_full": "M6 / CTSA - CASABLANCA TRANSPORT EN SITE AMENAGE SA",
-"domains": [
-"Fournitures / Imprimés, produits d’impression, de reproduction, et de photographie / Consommables d'impression et de reproduction (encre, plaques…)."
-],
-"estimate": 25205760.0,
-"fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1044305": {
-"bond": 536000.0,
-"buyer_full": "M6 / CTSA - CASABLANCA TRANSPORT EN SITE AMENAGE SA",
-"domains": [
-"Fournitures / Imprimés, produits d’impression, de reproduction, et de photographie / Produits d’impression, de reproduction et de photographie"
-],
-"estimate": 53562240.0,
-"fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-g3h-1047370": {
 "bond": 40000.0,
 "buyer_full": "M6 / GPT - GOUVERNEUR DE LA PROVINCE DE TAROUDANNT",
@@ -227,42 +107,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-g3h-1051169": {
-"bond": 8000.0,
-"buyer_full": "M6 / SRMSM - SOCIETE REGIONALE MULTISERVICES SOUSS - MASSA SA",
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et maintenance des équipements techniques électriques, électroniques, électromécaniques, scientifiques y compris la fourniture des pièces de rechange"
-],
-"estimate": 482160.0,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1051217": {
-"bond": 63000.0,
-"buyer_full": "M6 / SRMSM - SOCIETE REGIONALE MULTISERVICES SOUSS - MASSA SA",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Ouvrages d'assainissement"
-],
-"estimate": 4136227.2,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g3h-1051223": {
-"bond": 17000.0,
-"buyer_full": "M6 / SRMSM - SOCIETE REGIONALE MULTISERVICES SOUSS - MASSA SA",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Ouvrages d'assainissement"
-],
-"estimate": 1084321.2,
-"fetched": "2026-10-19",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-g7n-1027006": {
 "bond": 40000.0,
 "buyer_full": "HCP / HCP - HAUT COMMISSARIAT AU PLAN",
@@ -271,18 +115,6 @@
 ],
 "estimate": 2112432.0,
 "fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-g8e-1049703": {
-"bond": 2500000.0,
-"buyer_full": "MEF / RRA - RABAT REGION AMENAGEMENT",
-"domains": [
-"Travaux / Travaux de construction et d’aménagement / Travaux en béton armé ou maçonnerie"
-],
-"estimate": 169866484.59,
-"fetched": "2026-10-14",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -308,18 +140,6 @@
 "estimate": 16440000.0,
 "fetched": "2026-10-19",
 "meeting": "Date et heure : 23/11/2026 11:00",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-h5j-1042124": {
-"bond": 100000.0,
-"buyer_full": "DGAPR / DGAAPAR - DELEGATION GENERALE A L'ADMINISTRATION PENITENTIAIRE ET A LA REINSERTION",
-"domains": [
-"Fournitures / Matériel et articles de literie, de couchage, de cuisine et de buanderie / Appareils et ustensiles de cuisine"
-],
-"estimate": 7070718.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -368,31 +188,6 @@
 ],
 "estimate": 8928000.0,
 "fetched": "2026-10-16",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-k2q-1042192": {
-"bond": 50000.0,
-"buyer_full": "MDMEMEE / DRMCA - DIRECTEUR REGIONAL DE LA METEOROLOGIE DU CENTRE AGADIR",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Progiciels"
-],
-"estimate": 4119000.0,
-"fetched": "2026-10-14",
-"meeting": "Date et heure : 16/11/2026 10:00",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-k2q-1047028": {
-"bond": 100000.0,
-"buyer_full": "MDMEMEE / DAHR - DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES",
-"domains": [
-"Services / Etudes d’ingénierie / Etudes techniques (choix de terrains, géologique, géophysique, hydrologique,…)"
-],
-"estimate": 7020000.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -466,31 +261,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-o8p-1046876": {
-"allotment": "3 Lots",
-"buyer_full": "M3 / ONCF - OFFICE NATIONAL DES CHEMINS DE FER",
-"domains": [
-"Fournitures / Matériaux de construction, plomberie, quincaillerie et outillages / Outillages"
-],
-"fetched": "2026-10-14",
-"lots": 3,
-"meeting": "Date et heure : Visites des lieux : Variante :",
-"notice_type": "Annonce de consultation",
-"visit": "Variante :"
-},
-"ma-o8p-1047567": {
-"bond": 4000000.0,
-"buyer_full": "M3 / DPDEK - DIRECTEUR PROVINCIAL D'EQUIPEMENT KHEMISSET",
-"domains": [
-"Travaux / Terrassements / Terrassements routiers"
-],
-"estimate": 224693070.0,
-"fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "16/11/2026 10:00"
-},
 "ma-o8p-1048270": {
 "bond": 3500000.0,
 "buyer_full": "M3 / ANEP / DRANEPCO - DIRECTION REGIONALE DE L'AGENCE NATIONALE DES EQUIPEMENTS PUBLICS DU CENTRE OUEST",
@@ -513,19 +283,6 @@
 "variant": "Non",
 "visit": "02/11/2026 10:30"
 },
-"ma-o8p-1051309": {
-"bond": 72000.0,
-"buyer_full": "M3 / ONCF - OFFICE NATIONAL DES CHEMINS DE FER",
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Locomotives et matériel roulant de chemin de fer et de tramway, fournitures ferroviaires et pièces détachées"
-],
-"estimate": 4800000.0,
-"fetched": "2026-10-20",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "04/11/2026 10:00"
-},
 "ma-p8x-1049881": {
 "bond": 200000.0,
 "buyer_full": "MENESFC / AREGCDMENFPFMS - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE D'El FIDA MERS SULTAN",
@@ -534,18 +291,6 @@
 ],
 "estimate": 11969664.0,
 "fetched": "2026-10-15",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-p8x-1050229": {
-"bond": 290000.0,
-"buyer_full": "MENESFC / DARDEFRFB - ACADEMIE REGIONALE D'EDUCATION ET DE FORMATION FES-MEKNES",
-"domains": [
-"Fournitures / Matériel, mobilier et fournitures de bureau / Mobilier de bureau"
-],
-"estimate": 14750148.0,
-"fetched": "2026-10-16",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
@@ -562,18 +307,6 @@
 "reserved": false,
 "variant": "Non"
 },
-"ma-q1s-1000253": {
-"bond": 70000.0,
-"buyer_full": "M4 / DSS - DIRECTEUR DES STRATEGIES ET DES STATISTIQUES",
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"estimate": 4500000.0,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-q1s-1023050": {
 "bond": 47500.0,
 "buyer_full": "M4 / DPDAM - DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH",
@@ -585,19 +318,6 @@
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
-},
-"ma-q1s-1028042": {
-"bond": 2200000.0,
-"buyer_full": "M4 / DPDAK - DIRECTEUR PROVINCIAL D'AGRICULTURE KHEMISSET",
-"domains": [
-"Travaux / Travaux d’assainissement, d’eau potable et de réseaux divers / Réseau d’irrigation"
-],
-"estimate": 151190119.2,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non",
-"visit": "17/11/2026 10:00"
 },
 "ma-q1s-1047002": {
 "bond": 400000.0,
@@ -780,18 +500,6 @@
 "notice_type": "Annonce de consultation",
 "visit": "Variante :"
 },
-"ma-t5y-1044873": {
-"bond": 55000.0,
-"buyer_full": "M1 / DPJL - DIRECTION PROVINCIALE DE LA JUSTICE A LAAYOUNE",
-"domains": [
-"Fournitures / Matériel informatique, logiciels et pièces de rechanges / Matériel et équipements informatiques"
-],
-"estimate": 2772249.6,
-"fetched": "2026-10-13",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
 "ma-u6i-1013391": {
 "bond": 40000.0,
 "buyer_full": "M2 / MADRPMPM - DOMAINE DES PECHES MARITIMES",
@@ -800,18 +508,6 @@
 ],
 "estimate": 2208000.0,
 "fetched": "2026-10-14",
-"notice_type": "Annonce de consultation",
-"reserved": false,
-"variant": "Non"
-},
-"ma-w9x-1034289": {
-"bond": 91000.0,
-"buyer_full": "MIDGPC / MIDGPC - DIRECTION GENERALE DE LA PROTECTION CIVILE",
-"domains": [
-"Fournitures / Matériel technique, de lutte contre l’incendie et pièces de rechange / Matériel technique"
-],
-"estimate": 4590480.0,
-"fetched": "2026-10-13",
 "notice_type": "Annonce de consultation",
 "reserved": false,
 "variant": "Non"
