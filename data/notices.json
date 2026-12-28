@@ -1,5 +1,110 @@
 [
 {
+"buyer": "Office National de la Propriété Foncière",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-29T10:00",
+"first_seen": "2026-12-28",
+"id": "tn-105403",
+"object": "Refonte et aménagement des LAN de l’ONPF pour l'année 2026",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105403",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105403-refonte-amenagement-lan-lonpf-annee-2026",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105403"
+},
+{
+"buyer": "Office National de la Protection Civile",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-09T09:00",
+"first_seen": "2026-12-28",
+"id": "tn-105401",
+"object": "TRAVAUX DE REAMENAGEMENT ET ELARGISSEMENT DE LA BRIGADE DE PROTECTION CIVILE DE GAAFOUR.",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105401",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105401-travaux-reamenagement-elargissement-brigade-protection-civile-gaafour",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105401"
+},
+{
+"buyer": "Société Régionale de Transport Gouvernorat de Béjà",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-05T10:00",
+"first_seen": "2026-12-28",
+"id": "tn-105400",
+"object": "acquisition organes(moteur-boite vitesse)",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105400",
+"regions": [],
+"sectors": [
+"fournitures-mobilier"
+],
+"slug": "tn-105400-acquisition-organes-moteur-boite-vitesse",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105400"
+},
+{
+"buyer": "Gouvernorat de Bizerte",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-26T09:30",
+"first_seen": "2026-12-28",
+"id": "tn-105398",
+"object": "Parachèvement des travaux de réhabilitation du Marche Central de la Ville de Menzel Bourguiba",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105398",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105398-parachevement-travaux-rehabilitation-marche-central-ville-menzel-bourguiba",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105398"
+},
+{
+"buyer": "Société Nationale du Transport Inter Urbain",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-01T10:00",
+"first_seen": "2026-12-28",
+"id": "tn-105397",
+"object": "Fourniture de pièces de rechanges",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105397",
+"regions": [],
+"sectors": [
+"vehicules-transport"
+],
+"slug": "tn-105397-fourniture-pieces-rechanges",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105397"
+},
+{
 "buyer": "Caisse Nationale de la Sécurité Sociale",
 "category": "",
 "country": "Tunisie",
@@ -19,6 +124,48 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105395"
+},
+{
+"buyer": "Office National de la Protection Civile",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-12T09:00",
+"first_seen": "2026-12-28",
+"id": "tn-105394",
+"object": "TRAVAUX DE CONSTRUCTION DE LA BRIGADE DE LA PROTECTION CIVILE A MOULARES-GAFSA",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105394",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105394-travaux-construction-brigade-protection-civile-moulares-gafsa",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105394"
+},
+{
+"buyer": "Office National de la Protection Civile",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-09T09:00",
+"first_seen": "2026-12-28",
+"id": "tn-105393",
+"object": "TRAVAUX DE REAMENAGEMENT DE LA DIRECTION REGIONALE DE PROTECTION CIVILE SOUSSE )1 ER TRANCHE LE BLOC ADMINISTRATIF)",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105393",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105393-travaux-reamenagement-direction-regionale-protection-civile-sousse-1-er",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105393"
 },
 {
 "buyer": "Office National de la Protection Civile",
@@ -109,6 +256,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2027-02-02T09:00",
+"delisted": "2026-12-28",
 "first_seen": "2026-12-28",
 "id": "tn-105381",
 "object": "TRAVAUX DE REAMENAGEMENT ET ELARGISSEMENT DE LA BRIGADE DE PROTECTION CIVILE DE GAAFOUR.",
@@ -189,6 +337,27 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105374"
 },
 {
+"buyer": "Agence des Systèmes d'Information et du Numérique (ASIN)",
+"category": "Fournitures",
+"country": "Bénin",
+"deadline": "2027-01-21T10:00",
+"first_seen": "2026-12-28",
+"id": "bj-1289439",
+"object": "Renouvellement des licences MICROSOFT O365 et supports par accord cadre à bons de commande sur deux (02) ans_RELANCE",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/5020528122026_Pj_AVIS%20MICROSOFT.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "F_DSA_127965",
+"regions": [],
+"sectors": [
+"informatique-telecoms"
+],
+"slug": "bj-1289439-renouvellement-licences-microsoft-o365-supports-accord-cadre-bons-commande",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=F_DSA_127965"
+},
+{
 "buyer": "Commune de Grand Popo",
 "category": "Fournitures",
 "country": "Bénin",
@@ -231,6 +400,28 @@
 "slug": "bj-1288082-etude-faisabilite-suivi-surveillance-controle-travaux-amelioration-connectivite",
 "source": "BJ",
 "url": "https://www.marches-publics.bj/appels-doffres?search=PI_prmp_125774"
+},
+{
+"buyer": "Ministère de l'Agriculture, de l'Elevage et de la Pêche",
+"category": "Fournitures",
+"country": "Bénin",
+"deadline": "2027-02-04T10:00",
+"first_seen": "2026-12-28",
+"id": "bj-1287269",
+"object": "Fourniture de matériels informatiques : Lot 1 : Acquisition de logiciel (Comptabilité, suivi et évaluation); lot 2 : Acquisition et Installation d'équipements de vidéo surveillance et pose des rideaux et autres confort dans les bureaux",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/4213428122026_Pj_AVIS%20SPECIFIQUE%20DE%20PASSATION%20LOGICIEL.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "F_PDIAD-BMVO_122004",
+"regions": [],
+"sectors": [
+"informatique-telecoms",
+"etudes-conseil"
+],
+"slug": "bj-1287269-fourniture-materiels-informatiques-1-acquisition-logiciel-comptabilite-suivi-eva",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=F_PDIAD-BMVO_122004"
 },
 {
 "buyer": "Ministère de l’éducation",
