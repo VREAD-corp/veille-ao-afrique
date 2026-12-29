@@ -1,5 +1,47 @@
 [
 {
+"buyer": "Hopital Régional de Msaken",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-01T11:00",
+"first_seen": "2026-12-29",
+"id": "tn-105405",
+"object": "Acquisition matériel et mobilier médical",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105405",
+"regions": [],
+"sectors": [
+"sante"
+],
+"slug": "tn-105405-acquisition-materiel-mobilier-medical",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105405"
+},
+{
+"buyer": "Société Régionale de Transport de Médenine",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-29T09:00",
+"first_seen": "2026-12-29",
+"id": "tn-105404",
+"object": "fourniture des carburants",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105404",
+"regions": [],
+"sectors": [
+"vehicules-transport"
+],
+"slug": "tn-105404-fourniture-carburants",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105404"
+},
+{
 "buyer": "Office National de la Propriété Foncière",
 "category": "",
 "country": "Tunisie",
@@ -208,6 +250,27 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105390"
+},
+{
+"buyer": "Hopital Régional de Msaken",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-30T11:00",
+"first_seen": "2026-12-29",
+"id": "tn-105387",
+"object": "Acquisition dispositifs médicaux pour hémodialyse",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "Tender-105387",
+"regions": [],
+"sectors": [
+"sante"
+],
+"slug": "tn-105387-acquisition-dispositifs-medicaux-hemodialyse",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105387"
 },
 {
 "buyer": "Caisse Nationale de la Sécurité Sociale",
@@ -3916,6 +3979,7 @@
 "category": "Services de consultants",
 "country": "Mali",
 "deadline": "2026-12-28T23:45",
+"delisted": "2026-12-29",
 "first_seen": "2026-12-11",
 "id": "wb-op00486845",
 "method": "Consultant Qualification  Selection",
@@ -3962,6 +4026,7 @@
 "category": "Services de consultants",
 "country": "Tchad",
 "deadline": "2026-12-28T15:00",
+"delisted": "2026-12-29",
 "first_seen": "2026-12-11",
 "id": "wb-op00486791",
 "method": "Least Cost Selection",
@@ -4096,6 +4161,7 @@
 "category": "Services de consultants",
 "country": "Centrafrique",
 "deadline": "2026-12-28T00:00",
+"delisted": "2026-12-29",
 "first_seen": "2026-12-11",
 "id": "wb-op00486667",
 "method": "Quality And Cost-Based Selection",
@@ -8824,6 +8890,7 @@
 "category": "Travaux",
 "country": "Madagascar",
 "deadline": "2026-12-28T10:00",
+"delisted": "2026-12-29",
 "first_seen": "2026-11-28",
 "id": "wb-op00484315",
 "method": "Request for Bids",
@@ -10195,6 +10262,7 @@
 "category": "Travaux",
 "country": "Niger",
 "deadline": "2026-12-28T10:00",
+"delisted": "2026-12-29",
 "first_seen": "2026-11-25",
 "id": "wb-op00483392",
 "method": "Request for Bids",
@@ -18241,28 +18309,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104496"
-},
-{
-"buyer": "Hôpital Régional de Zarzis",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-28T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-28",
-"id": "tn-104495",
-"object": "approvisionnement en produits alimentaires pour l'année 2027",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-28",
-"reference": "Tender-104495",
-"regions": [],
-"sectors": [
-"alimentation"
-],
-"slug": "tn-104495-approvisionnement-produits-alimentaires-annee-2027",
-"sme": true,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104495"
 },
 {
 "buyer": "RDC-MINISTERE DE LA SANTE PUBLIQUE",
