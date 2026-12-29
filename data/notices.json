@@ -1,5 +1,89 @@
 [
 {
+"buyer": "Société Tunisienne des Marchés de Gros",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-18T10:00",
+"first_seen": "2026-12-29",
+"id": "tn-105438",
+"object": "« Travaux d’aménagement de la salle serveur au siège de la SO.TU.MA.G »",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-29",
+"reference": "Tender-105438",
+"regions": [],
+"sectors": [
+"informatique-telecoms"
+],
+"slug": "tn-105438-travaux-damenagement-salle-serveur-siege-so-tu-ma-g",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105438"
+},
+{
+"buyer": "Société Tunisienne des Marchés de Gros",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-16T10:00",
+"first_seen": "2026-12-29",
+"id": "tn-105437",
+"object": "Aménagement au sein de l’administration de la SOTUMAG : L’entrée principale de l’administration, la réception, la direction générale, les blocs sanitaires existants et les travaux d’étanchéité",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-29",
+"reference": "Tender-105437",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105437-amenagement-sein-ladministration-sotumag-lentree-principale-ladministration-rece",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105437"
+},
+{
+"buyer": "Commissariat régional de l'éducation d'Ariana",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-01T09:30",
+"first_seen": "2026-12-29",
+"id": "tn-105436",
+"object": "Travaux d'extensions aux écoles primaires, collèges et lycées à l'Ariana",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-29",
+"reference": "Tender-105436",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105436-travaux-extensions-ecoles-primaires-colleges-lycees-ariana",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105436"
+},
+{
+"buyer": "MUNICIPALITE HEKAYMA",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-29T10:00",
+"first_seen": "2026-12-29",
+"id": "tn-105435",
+"object": "Projet de construction de jardins d'enfants dans la Commune de Hekaima 04/2026",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-29",
+"reference": "Tender-105435",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105435-projet-construction-jardins-enfants-commune-hekaima-04-2026",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105435"
+},
+{
 "buyer": "Agence Foncière Industrielle",
 "category": "",
 "country": "Tunisie",
@@ -424,6 +508,72 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105376"
+},
+{
+"buyer": "Mairie de Parakou",
+"category": "Fournitures",
+"country": "Bénin",
+"deadline": "2027-01-20T10:00",
+"first_seen": "2026-12-29",
+"id": "bj-1290967",
+"lots": 2,
+"object": "Acquisition, installation des lampadaires solaires et réhabilitation des lampadaires de l'éclairage public de la ville de Parakou",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/1928629122026_Pj_AVIS%20DAO%20LAMPADAIRES%202026.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-29",
+"reference": "F_DST_125911",
+"regions": [],
+"sectors": [
+"energie"
+],
+"slug": "bj-1290967-acquisition-installation-lampadaires-solaires-rehabilitation-lampadaires-eclaira",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=F_DST_125911"
+},
+{
+"buyer": "Ministère de l’Énergie, de l'Eau et des Mines",
+"category": "Travaux",
+"country": "Bénin",
+"deadline": "2027-02-01T10:00",
+"first_seen": "2026-12-29",
+"id": "bj-1290609",
+"lots": 3,
+"object": "Fourniture et installation de 6000 Lampes efficaces et de 120 coffrets EP dans l'éclairage public conventionnel dans 25 communes du Bénin (répartis en 03 lots)",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/2051529122026_Pj_AVIS%20DAO%200873.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-29",
+"reference": "T_P2EGEDBE_127524",
+"regions": [],
+"sectors": [
+"energie"
+],
+"slug": "bj-1290609-fourniture-installation-6000-lampes-efficaces-120-coffrets-ep-eclairage",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=T_P2EGEDBE_127524"
+},
+{
+"buyer": "Centre Hospitalier Universitaire Zou-Colines",
+"category": "Fournitures",
+"country": "Bénin",
+"deadline": "2027-01-26T10:00",
+"first_seen": "2026-12-29",
+"id": "bj-1290414",
+"lots": 2,
+"object": "Acquisition, installation et mise en service de petits matériels et matériels médicotechniques non dérogés au profit du CHD-Z/C (lots 1et 2)",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/1241029122026_Pj_AVIS%20DAO%20007%20%20Mate?riels me?dicotechniques. .pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-29",
+"reference": "F_DAF_125877",
+"regions": [],
+"sectors": [
+"sante"
+],
+"slug": "bj-1290414-acquisition-installation-mise-service-petits-materiels-materiels-medicotechnique",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=F_DAF_125877"
 },
 {
 "buyer": "Hopital Régional de Msaken",
@@ -889,6 +1039,28 @@
 "slug": "bj-1288082-etude-faisabilite-suivi-surveillance-controle-travaux-amelioration-connectivite",
 "source": "BJ",
 "url": "https://www.marches-publics.bj/appels-doffres?search=PI_prmp_125774"
+},
+{
+"buyer": "Commune de Ouaké",
+"category": "Services de consultants",
+"country": "Bénin",
+"deadline": "2027-01-12T09:00",
+"first_seen": "2026-12-29",
+"id": "bj-1287433",
+"object": "Etude de faisabilité et suivi, surveillance et contrôle des travaux d'aménagement des pistes et/ou construction des ouvrages hydrauliquse sur les axes Tchalade – Kpaltaou , kondéta-kapsaoutè, Assaradè , Bohom – Kalabo (Kantè - cimétière) et Ouaké centre - N'takpatè (Kantè)",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/4157129122026_Pj_ETUDE%20KANTE.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-28",
+"reference": "PI_prmp_125773",
+"regions": [],
+"sectors": [
+"eau-assainissement",
+"etudes-conseil"
+],
+"slug": "bj-1287433-etude-faisabilite-suivi-surveillance-controle-travaux-amenagement-pistes-ou",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=PI_prmp_125773"
 },
 {
 "buyer": "Ministère de l'Agriculture, de l'Elevage et de la Pêche",
@@ -5753,7 +5925,7 @@
 "buyer": "Société Nationale Immobilière Snit Centre",
 "category": "",
 "country": "Tunisie",
-"deadline": "2027-01-08T10:00",
+"deadline": "2027-01-28T10:00",
 "first_seen": "2026-12-08",
 "id": "tn-105122",
 "object": "Travaux de construction et d'aménagement de 148 logements économiques à la cité Elkhadhra-Oued Edarb-gouvernorat de Kasserine",
