@@ -1,5 +1,132 @@
 [
 {
+"buyer": "Commissariat Régional au Développement Agricole du Kef",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-02T14:00",
+"first_seen": "2026-12-31",
+"id": "tn-105525",
+"object": "Maintenance des stations de pompage d'eau potable : Acquisition d'équipements hydro-électromécaniques pour les stations de pompage d'eau potable",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105525",
+"regions": [],
+"sectors": [
+"eau-assainissement"
+],
+"slug": "tn-105525-maintenance-stations-pompage-eau-potable-acquisition-equipements-hydro-electrome",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105525"
+},
+{
+"buyer": "Ministère de la Santé Publique",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-29T11:00",
+"first_seen": "2026-12-31",
+"id": "tn-105523",
+"object": "Acquisition de dispositifs pour la chirurgie des fractures de l’extrémité supérieure du Fémur",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105523",
+"regions": [],
+"sectors": [
+"sante"
+],
+"slug": "tn-105523-acquisition-dispositifs-chirurgie-fractures-lextremite-superieure-femur",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105523"
+},
+{
+"buyer": "Municipalite de Tataouine",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-02T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105522",
+"object": "TRAVAUX DE REVETEMENT DES VOIRIES - PROGRAMME 2026",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105522",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105522-travaux-revetement-voiries-programme-2026",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105522"
+},
+{
+"buyer": "Centre Informatique du Ministère de la Santé Publique",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-01T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105520",
+"object": "Service de support et d'assistance au profit de l'équipe de sécurité et d'audit en sécurité de l'information et tests d'intrusion et évaluation des vulnérabilités",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105520",
+"regions": [],
+"sectors": [
+"etudes-conseil",
+"formation-evenementiel"
+],
+"slug": "tn-105520-service-support-assistance-profit-equipe-securite-audit-securite-information",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105520"
+},
+{
+"buyer": "Société Nationale Immobilière de Tunisie",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-01T09:00",
+"first_seen": "2026-12-31",
+"id": "tn-105518",
+"object": "acquisition de 03 voitures de services",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105518",
+"regions": [],
+"sectors": [
+"fournitures-mobilier"
+],
+"slug": "tn-105518-acquisition-03-voitures-services",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105518"
+},
+{
+"buyer": "Direction régionale de la santé publique de Mahdia",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-01T17:30",
+"first_seen": "2026-12-31",
+"id": "tn-105516",
+"object": "Annonce d'un appel d'offre de Service des Architectes pour l'année 2027",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105516",
+"regions": [],
+"sectors": [
+"etudes-conseil"
+],
+"slug": "tn-105516-annonce-appel-offre-service-architectes-annee-2027",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105516"
+},
+{
 "buyer": "Société Nationale Immobilière de Tunisie",
 "category": "",
 "country": "Tunisie",
@@ -483,6 +610,49 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105361"
+},
+{
+"buyer": "Commune de Pobè",
+"category": "Travaux",
+"country": "Bénin",
+"deadline": "2027-01-25T10:00",
+"first_seen": "2026-12-31",
+"id": "bj-1292919",
+"lots": 3,
+"object": "travaux de construction d'un module de 02 salles de classes EM Oké-ata lot1; construction du siège des personnes en situation de handicap lot2; construction de 330ml de clôture lot3",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/2828131122026_Pj_avis%20ecole%20JMP.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "T_DST_121144",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "bj-1292919-travaux-construction-module-02-salles-classes-em-oke-ata",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=T_DST_121144"
+},
+{
+"buyer": "Société des Infrastructures Routières et de l'Aménagement du Territoire (SIRAT)",
+"category": "Fournitures",
+"country": "Bénin",
+"deadline": "2027-02-25T10:00",
+"first_seen": "2026-12-31",
+"id": "bj-1292832",
+"object": "Acquisition d’un équipement de contrôle technique mobile mixte VL/PL au profit du CNSR",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/12531131122026_Pj_avis%20DAO_acquisition%20%C3%A9quipement%20de%20controle%20technique%20au%20profit%20du%20CNSR.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "F_PMUD-GN_128740",
+"regions": [],
+"sectors": [
+"etudes-conseil"
+],
+"slug": "bj-1292832-acquisition-dun-equipement-controle-technique-mobile-mixte-vl-pl",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=F_PMUD-GN_128740"
 },
 {
 "buyer": "Centre National de l'Informatique",
