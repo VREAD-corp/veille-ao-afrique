@@ -1,5 +1,490 @@
 [
 {
+"buyer": "Société Nationale Immobilière de Tunisie",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-04T09:00",
+"first_seen": "2026-12-31",
+"id": "tn-105515",
+"object": "Projet de construction de 150 appartements à la résidence « El Khiam » au lotissement Ibn Sina à El Wardia, Gouvernorat de Tunis.",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105515",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105515-projet-construction-150-appartements-residence-el-khiam-lotissement-ibn",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105515"
+},
+{
+"buyer": "Direction régionale de la santé publique de Mahdia",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-01T17:30",
+"first_seen": "2026-12-31",
+"id": "tn-105514",
+"object": "Annonce d'un appel d'offre de Service des Ingénieurs pour l'année 2027",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105514",
+"regions": [],
+"sectors": [
+"autre"
+],
+"slug": "tn-105514-annonce-appel-offre-service-ingenieurs-annee-2027",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105514"
+},
+{
+"buyer": "Société Régionale de Transport Gouvernorat de Sfax",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-05T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105512",
+"object": "FOURNITURE DE MATERIEL ROULANT POUR LE TRANSPORT DES VOYAGEURS",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105512",
+"regions": [],
+"sectors": [
+"vehicules-transport"
+],
+"slug": "tn-105512-fourniture-materiel-roulant-transport-voyageurs",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105512"
+},
+{
+"buyer": "Compagnie des Tranports par Pipe Lines au Sahara",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-09T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105509",
+"object": "TRAVAUX D’ETANCHEIFICATION DU BASSIN DE DEBALLASTAGE N°02 DE LA TRAPSA (PHASE 2)",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105509",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105509-travaux-detancheification-bassin-deballastage-n02-trapsa-phase-2",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105509"
+},
+{
+"buyer": "Compagnie des Tranports par Pipe Lines au Sahara",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-05T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105508",
+"object": "Acquisition des tickets restaurants et des tickets services au profit du personnel de la TRAPSA",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105508",
+"regions": [],
+"sectors": [
+"alimentation"
+],
+"slug": "tn-105508-acquisition-tickets-restaurants-tickets-services-profit-personnel-trapsa",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105508"
+},
+{
+"buyer": "Société Régionale de Transport Gouvernorat de Béjà",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-03T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105507",
+"object": "Révision des Organes pour bus.",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105507",
+"regions": [],
+"sectors": [
+"vehicules-transport"
+],
+"slug": "tn-105507-revision-organes-bus",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105507"
+},
+{
+"buyer": "Agence de Réhabilitation et de Rénovation Urbaine",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-04T12:00",
+"first_seen": "2026-12-31",
+"id": "tn-105505",
+"object": "AO 109/2026 TRAVAUX DE REHABILITATION DU QUARTIER EL BATEN DÉLÉGATION DE KAIROUAN NORD GOUVERNORAT DE KAIROUAN",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105505",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105505-ao-109-2026-travaux-rehabilitation-quartier-el-baten-delegation",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105505"
+},
+{
+"buyer": "Commissariat Régional au Développement Agricole du Kef",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-03T09:00",
+"first_seen": "2026-12-31",
+"id": "tn-105504",
+"object": "ravaux de raccordement des périmètres irrigués au réseau électrique triphasé dans les délégations de Kalaat Senan et El Ksour",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105504",
+"regions": [],
+"sectors": [
+"energie"
+],
+"slug": "tn-105504-ravaux-raccordement-perimetres-irrigues-reseau-electrique-triphase-delegations-k",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105504"
+},
+{
+"buyer": "Municipalité Ben Arous",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-02T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105502",
+"object": "A.O relatif à la réalisation des prestations de balayage et de nettoiement manuel à la Commune de Ben Arous",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105502",
+"regions": [],
+"sectors": [
+"autre"
+],
+"slug": "tn-105502-o-relatif-realisation-prestations-balayage-nettoiement-manuel-commune-ben",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105502"
+},
+{
+"buyer": "Commissariat régional de l'éducation de Sousse",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-31T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105501",
+"object": "programme extension des écoles primaires année 2026-tranche 3",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105501",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105501-programme-extension-ecoles-primaires-annee-2026-tranche-3",
+"sme": true,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105501"
+},
+{
+"buyer": "Agence de Réhabilitation et de Rénovation Urbaine",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-28T12:00",
+"first_seen": "2026-12-31",
+"id": "tn-105500",
+"object": "AO 108 /2026 Travaux de réhabilitation du quartier Al KHALIJ dans la commune de Sfax",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105500",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105500-ao-108-2026-travaux-rehabilitation-quartier-al-khalij-commune",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105500"
+},
+{
+"buyer": "Agence de Réhabilitation et de Rénovation Urbaine",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-28T12:00",
+"first_seen": "2026-12-31",
+"id": "tn-105499",
+"object": "AO 107 /2026 Travaux de réhabilitation de quartier Sidi Boulbeba-Commune Gabes-Gouvernorat de GABES",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105499",
+"regions": [],
+"sectors": [
+"btp"
+],
+"slug": "tn-105499-ao-107-2026-travaux-rehabilitation-quartier-sidi-boulbeba-commune",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105499"
+},
+{
+"buyer": "Régie Nationale des Tabacs et des Allumettes",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-10T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105498",
+"object": "Papier de gainage",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105498",
+"regions": [],
+"sectors": [
+"autre"
+],
+"slug": "tn-105498-papier-gainage",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105498"
+},
+{
+"buyer": "Commissariat régional de l'éducation de Zaghouan",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-29T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105496",
+"object": "Projet d'entretien du lycée et du dortoir du lycée El Ghazali à Nadhour",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105496",
+"regions": [],
+"sectors": [
+"services-generaux"
+],
+"slug": "tn-105496-projet-entretien-lycee-dortoir-lycee-el-ghazali-nadhour",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105496"
+},
+{
+"buyer": "Cité universitaire 5 septembre Moknine",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-01-15T12:00",
+"first_seen": "2026-12-31",
+"id": "tn-105495",
+"object": "acquisition denrées alimentaires (poisson) pour l'annéé 2027 N°02/2026",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105495",
+"regions": [],
+"sectors": [
+"alimentation"
+],
+"slug": "tn-105495-acquisition-denrees-alimentaires-poisson-annee-2027-n02-2026",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105495"
+},
+{
+"buyer": "Société Régionale de Transport Gouvernorat du Kef",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-02T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105494",
+"object": "ddésignation d'un avocat pour la société regionale de transport kef pour les annees 2027-2028-2028",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105494",
+"regions": [],
+"sectors": [
+"vehicules-transport"
+],
+"slug": "tn-105494-ddesignation-avocat-societe-regionale-transport-kef-annees-2027-2028",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105494"
+},
+{
+"buyer": "Régie Nationale des Tabacs et des Allumettes",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-09T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105493",
+"object": "Triacétine",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105493",
+"regions": [],
+"sectors": [
+"autre"
+],
+"slug": "tn-105493-triacetine",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105493"
+},
+{
+"buyer": "Société Tunisinne de Sidérurgie El Fouladh",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-12T11:00",
+"first_seen": "2026-12-31",
+"id": "tn-105489",
+"object": "Fourniture de produits réfractaires",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105489",
+"regions": [],
+"sectors": [
+"fournitures-mobilier"
+],
+"slug": "tn-105489-fourniture-produits-refractaires",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105489"
+},
+{
+"buyer": "Société Tunisinne de Sidérurgie El Fouladh",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-15T11:00",
+"first_seen": "2026-12-31",
+"id": "tn-105488",
+"object": "Fourniture de câbles refroidis à l'eau",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105488",
+"regions": [],
+"sectors": [
+"eau-assainissement"
+],
+"slug": "tn-105488-fourniture-cables-refroidis-eau",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105488"
+},
+{
+"buyer": "Société d'Exploitation du Canal et Adduction des Eaux du Nord",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-03T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105487",
+"object": "Fourniture et mise en place de clôtures grillagées",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105487",
+"regions": [],
+"sectors": [
+"btp",
+"fournitures-mobilier"
+],
+"slug": "tn-105487-fourniture-mise-place-clotures-grillagees",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105487"
+},
+{
+"buyer": "Commissariat régional de l'éducation d'Ariana",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-02T09:30",
+"first_seen": "2026-12-31",
+"id": "tn-105484",
+"object": "Travaux d'aménagements et d'entretiens aux lycées à l'Ariana",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105484",
+"regions": [],
+"sectors": [
+"btp",
+"services-generaux"
+],
+"slug": "tn-105484-travaux-amenagements-entretiens-lycees-ariana",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105484"
+},
+{
+"buyer": "Agence Tunisienne de la Formation Professionnelle",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-09T10:00",
+"first_seen": "2026-12-31",
+"id": "tn-105475",
+"object": "Acquisition d'équipements de formation en auto-mécanique, tollerie et peinture pour CFA OUERDANINE",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105475",
+"regions": [],
+"sectors": [
+"formation-evenementiel"
+],
+"slug": "tn-105475-acquisition-equipements-formation-auto-mecanique-tollerie-peinture-cfa-ouerdanin",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105475"
+},
+{
+"buyer": "Ministère de la Santé Publique",
+"category": "",
+"country": "Tunisie",
+"deadline": "2027-02-26T09:30",
+"first_seen": "2026-12-31",
+"id": "tn-105361",
+"object": "Equipements de laboratoire et banques du sang",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-31",
+"reference": "Tender-105361",
+"regions": [],
+"sectors": [
+"fournitures-mobilier"
+],
+"slug": "tn-105361-equipements-laboratoire-banques-sang",
+"sme": false,
+"source": "TN",
+"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-105361"
+},
+{
 "buyer": "Centre National de l'Informatique",
 "category": "",
 "country": "Tunisie",
@@ -591,6 +1076,29 @@
 "slug": "bj-1291385-acquisition-1000-doses-semence-porcine-profit-eleveurs-porcs-accord",
 "source": "BJ",
 "url": "https://www.marches-publics.bj/appels-doffres?search=F_CPVLO_124360"
+},
+{
+"buyer": "Commune d'Applahoué",
+"category": "Travaux",
+"country": "Bénin",
+"deadline": "2027-01-25T10:00",
+"first_seen": "2026-12-31",
+"id": "bj-1288373",
+"lots": 3,
+"object": "Construction et équipement de modules de salles de classes avec bureau et magasin, construction de modules de latrines dans diverses écoles primaires publiques et collèges de la commune d'Aplahoué en trois lots",
+"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/1003730122026_Pj_Avis%20d%27appel%20d%27offres%20ouvert%20salle%20de%20classe%20.pdf",
+"places": [],
+"procedure": "Appel d'offres",
+"published": "2026-12-30",
+"reference": "T_STAT_115414",
+"regions": [],
+"sectors": [
+"btp",
+"fournitures-mobilier"
+],
+"slug": "bj-1288373-construction-equipement-modules-salles-classes-avec-bureau-magasin-construction",
+"source": "BJ",
+"url": "https://www.marches-publics.bj/appels-doffres?search=T_STAT_115414"
 },
 {
 "buyer": "Commune de Djakotomè",
@@ -2298,6 +2806,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-31T09:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-23",
 "id": "tn-105325",
 "object": "Approvisionnement en viande rouge",
@@ -3411,6 +3920,7 @@
 "category": "Services de consultants",
 "country": "Afrique de l'Ouest et du Centre (régional)",
 "deadline": "2026-12-30T17:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-17",
 "id": "wb-op00487127",
 "method": "Individual Consultant Selection",
@@ -3520,6 +4030,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-31T10:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-16",
 "id": "tn-105246",
 "object": "Prestation de services d'entretien et de réparation, ainsi qu'acquisition de pièces de rechange, de travaux de carrosserie et de peinture pour les véhicules administratifs relevant des services de la Présidence du Gouvernement.",
@@ -4747,6 +5258,7 @@
 "category": "Services de consultants",
 "country": "RD Congo",
 "deadline": "2026-12-30T23:45",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-12",
 "id": "wb-op00486951",
 "method": "Individual Consultant Selection",
@@ -5841,6 +6353,7 @@
 "category": "Services de consultants",
 "country": "Djibouti",
 "deadline": "2026-12-30T08:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-10",
 "id": "wb-op00486427",
 "method": "Quality And Cost-Based Selection",
@@ -8040,6 +8553,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-31T10:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-08",
 "id": "tn-105058",
 "object": "Entretien des routes",
@@ -9040,6 +9554,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-31T09:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-08",
 "id": "tn-105027",
 "object": "Acquisition des instruments de mesure et de suivi de l’érosion",
@@ -9450,6 +9965,7 @@
 "category": "Fournitures",
 "country": "Niger",
 "deadline": "2026-12-30T10:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-02",
 "id": "wb-op00484906",
 "method": "Request for Bids",
@@ -9610,7 +10126,7 @@
 "buyer": "Société Nationale Immobilière de Tunisie du Sud",
 "category": "",
 "country": "Tunisie",
-"deadline": "2027-01-05T10:00",
+"deadline": "2027-01-15T10:00",
 "first_seen": "2026-12-08",
 "id": "tn-105008",
 "object": "Travaux de construction d''un complexe résidentiel en (R+4) renfermant 48 appartements sis à la cité Yassamine- Sidi Bouzid",
@@ -9675,6 +10191,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-31T10:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-08",
 "id": "tn-104999",
 "object": "Mission d'assistance à maitrise d'ouvrage pour le choix et la mise en place d'un nouvel ERP",
@@ -9830,6 +10347,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-31T10:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-08",
 "id": "tn-104992",
 "object": "Sélection d'un avocat pour fournir des consultations juridiques et une assistance technique au profit de la SOTUGAT",
@@ -9872,6 +10390,7 @@
 "category": "",
 "country": "Tunisie",
 "deadline": "2026-12-31T09:30",
+"delisted": "2026-12-31",
 "first_seen": "2026-12-08",
 "id": "tn-104987",
 "object": "accessoires dialyse",
@@ -9959,6 +10478,7 @@
 "category": "Fournitures",
 "country": "Bénin",
 "deadline": "2026-12-31T10:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-11-30",
 "id": "bj-1275321",
 "lots": 4,
@@ -10075,6 +10595,7 @@
 "category": "Fournitures",
 "country": "Afrique de l'Ouest et du Centre (régional)",
 "deadline": "2026-12-30T09:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-11-30",
 "id": "wb-op00484472",
 "method": "Request for Bids",
@@ -10789,29 +11310,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483946"
 },
 {
-"buyer": "Ministry of Infrastructure, Equipment and Social Housing",
-"category": "Services de consultants",
-"country": "Burundi",
-"deadline": "2026-11-30T17:00",
-"delisted": "2026-12-01",
-"first_seen": "2026-11-27",
-"id": "wb-op00483944",
-"method": "Consultant Qualification  Selection",
-"object": "Recrutement d'un consultant (Firme) pour la surveillance des travaux de construction de 14 maisons en faveur des Batwa dans la zone d'intervention du projet",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P172988 – Burundi Transport Resilience Project",
-"published": "2026-11-26",
-"reference": "BI-MIELS-PIU-574420-CS-CQS",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "wb-op00483944-recrutement-consultant-firme-surveillance-travaux-construction-14-maisons-faveur",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483944"
-},
-{
 "buyer": "Comoros Inter Islands Connectivity Project",
 "category": "Services de consultants",
 "country": "Comores",
@@ -11033,30 +11531,6 @@
 "slug": "wb-op00483843-acquisition-installation-mobiliers-laboratoires-batiment-r-3-srcv-cnra",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483843"
-},
-{
-"buyer": "INSTITUT NATIONAL DE LA STATISTIQUE - GUINEE",
-"category": "Services de consultants",
-"country": "Afrique de l'Ouest et du Centre (régional)",
-"deadline": "2026-11-30T14:30",
-"delisted": "2026-12-01",
-"first_seen": "2026-11-26",
-"id": "wb-op00483790",
-"method": "Quality And Cost-Based Selection",
-"object": "RECRUTEMENT D'UN BUREAU POUR LA REALISATION DES ETUDES DE LA CONSTRUCTION DU SIEGE DE L'INS COMPOSE DES BUREAUX, SALLES DE FORMATION, HEBERGEMENT DES HÔTES ET ACCESSOIRES",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P178497 – Harmonizing and Improving Statistics in West and Central Africa - Series of Projects 1 (HISWACA - SO",
-"published": "2026-11-25",
-"reference": "GN-INS-GUINEE-427663-CS-QCBS",
-"regions": [],
-"sectors": [
-"etudes-conseil",
-"formation-evenementiel"
-],
-"slug": "wb-op00483790-recrutement-bureau-realisation-etudes-construction-siege-ins-compose-bureaux",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483790"
 },
 {
 "buyer": "Communaute Urbaine de Douala",
@@ -11833,6 +12307,7 @@
 "category": "Fournitures",
 "country": "Cameroun",
 "deadline": "2026-12-30T14:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-11-24",
 "id": "wb-op00483241",
 "method": "Request for Bids",
@@ -12810,29 +13285,6 @@
 "slug": "wb-op00482619-recrutement-consultant-secretaire-direction",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482619"
-},
-{
-"buyer": "Community Nutrition National Program Unit",
-"category": "Services",
-"country": "Madagascar",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-01",
-"first_seen": "2026-11-20",
-"id": "wb-op00482525",
-"method": "Request for Quotations",
-"object": "Prestation de services pour la location de magasins et gardiennage des LNS / PS/ PN",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P175110 – Phase 2 of Improving Nutrition Outcomes Using the Multiphase Programmatic Approach",
-"published": "2026-11-19",
-"reference": "MG-UPNNC-565134-NC-RFQ",
-"regions": [],
-"sectors": [
-"services-generaux"
-],
-"slug": "wb-op00482525-prestation-services-location-magasins-gardiennage-lns-ps-pn",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482525"
 },
 {
 "buyer": "Ministry of Digital Transition and Technological Innovation",
@@ -13901,52 +14353,6 @@
 "url": "https://www.marches-publics.bj/appels-doffres?search=F_PROMAC_119276"
 },
 {
-"buyer": "Niger Integrated Landscape Management Project",
-"category": "Services de consultants",
-"country": "Niger",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-01",
-"first_seen": "2026-11-18",
-"id": "wb-op00482235",
-"method": "Individual Consultant Selection",
-"object": "Recrutement d'un Expert en Développement Social et Mobilisation des Parties Prenantes",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P177043 – RESILAND Niger Integrated Landscape Management Project",
-"published": "2026-11-17",
-"reference": "NE-PGIP-569775-CS-INDV",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "wb-op00482235-recrutement-expert-developpement-social-mobilisation-parties-prenantes",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482235"
-},
-{
-"buyer": "Niger Integrated Landscape Management Project",
-"category": "Services de consultants",
-"country": "Niger",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-01",
-"first_seen": "2026-11-18",
-"id": "wb-op00482233",
-"method": "Individual Consultant Selection",
-"object": "Recrutement d'un Expert en Développement Social et Mobilisation des Parties prenantes pour l'UAR de Diffa",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P177043 – RESILAND Niger Integrated Landscape Management Project",
-"published": "2026-11-17",
-"reference": "NE-PGIP-576079-CS-INDV",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "wb-op00482233-recrutement-expert-developpement-social-mobilisation-parties-prenantes-uar-diffa",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482233"
-},
-{
 "buyer": "REGIONAL SAHEL PASTORALISM SUPPORT PROJECT II - NIGER",
 "category": "Fournitures",
 "country": "Afrique de l'Ouest et du Centre (régional)",
@@ -14045,6 +14451,7 @@
 "category": "Travaux",
 "country": "Centrafrique",
 "deadline": "2026-12-30T10:00",
+"delisted": "2026-12-31",
 "first_seen": "2026-11-18",
 "id": "wb-op00481900",
 "method": "Request for Bids",
@@ -14490,29 +14897,6 @@
 "slug": "wb-op00481844-fourniture-dequipements-informatiques-reseaux-cybersecurite",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481844"
-},
-{
-"buyer": "CG - LISUNGI - Safety Nets Projects",
-"category": "Services",
-"country": "Congo",
-"deadline": "2026-11-30T12:00",
-"delisted": "2026-12-01",
-"first_seen": "2026-11-17",
-"id": "wb-op00481817",
-"method": "Request for Quotations",
-"object": "Recrutement d'un prestataire pour assurer l'entretien et la maintenance des véhicules de l'UGP du PSIPJ",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P174178 – Social Protection and Youth Productive Inclusion Project",
-"published": "2026-11-16",
-"reference": "CG-PSPJ-265-S-DC-2026",
-"regions": [],
-"sectors": [
-"vehicules-transport"
-],
-"slug": "wb-op00481817-recrutement-prestataire-assurer-entretien-maintenance-vehicules-ugp-psipj",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481817"
 },
 {
 "buyer": "Ministry of Infrastructure, Equipment and Social Housing",
@@ -15055,28 +15439,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104768"
 },
 {
-"buyer": "Gouvernorat de Monastir",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-11-13",
-"id": "tn-104765",
-"object": "construction post police moknine elgarbia",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-13",
-"reference": "Tender-104765",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "tn-104765-construction-post-police-moknine-elgarbia",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104765"
-},
-{
 "buyer": "Office des Oeuvres Universitaires du Nord",
 "category": "",
 "country": "Tunisie",
@@ -15166,28 +15528,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104756"
 },
 {
-"buyer": "Centre Nationa des Technologies en Education (CNTE)",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-11-13",
-"id": "tn-104753",
-"object": "Organisation des cycles de formation",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-13",
-"reference": "Tender-104753",
-"regions": [],
-"sectors": [
-"formation-evenementiel"
-],
-"slug": "tn-104753-organisation-cycles-formation",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104753"
-},
-{
 "buyer": "MUNICIPALITE HEKAYMA",
 "category": "",
 "country": "Tunisie",
@@ -15209,28 +15549,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104748"
-},
-{
-"buyer": "Université d'Abomey-Calavi",
-"category": "Fournitures",
-"country": "Bénin",
-"deadline": "2026-11-30T09:00",
-"delisted": "2026-11-30",
-"first_seen": "2026-11-13",
-"id": "bj-1264326",
-"object": "Accord cadre à bons de commande de deux ans pour la fourniture d'imprimés de feuilles, enveloppes pour examens et autres imprimés pour fonctionnement au profit de certaines entités (ENEAM, FADESP, FAST et autres) de l'UAC .",
-"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/3137313112026_Pj_AVIS.pdf",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-13",
-"reference": "F_UAC_127565",
-"regions": [],
-"sectors": [
-"formation-evenementiel"
-],
-"slug": "bj-1264326-accord-cadre-bons-commande-deux-ans-fourniture-imprimes-feuilles",
-"source": "BJ",
-"url": "https://www.marches-publics.bj/appels-doffres?search=F_UAC_127565"
 },
 {
 "buyer": "Commune de Segbana",
@@ -15321,29 +15639,6 @@
 "slug": "bj-1262201-acquisition-kits-anti-fraude-accessoires-profit-dcc",
 "source": "BJ",
 "url": "https://www.marches-publics.bj/appels-doffres?search=F_DCC_118006"
-},
-{
-"buyer": "Burundi Development Agency",
-"category": "Services de consultants",
-"country": "Burundi",
-"deadline": "2026-11-30T16:00",
-"delisted": "2026-12-01",
-"first_seen": "2026-11-13",
-"id": "wb-op00481212",
-"method": "Individual Consultant Selection",
-"object": "Responsable Opérationnel pour l'acquisition des subventions de la composante 1 du PRETE",
-"places": [],
-"procedure": "Appel à manifestation d'intérêt",
-"project": "P177688 – Burundi Jobs and Economic Transformation Project",
-"published": "2026-11-12",
-"reference": "BI-ADB-578562-CS-INDV",
-"regions": [],
-"sectors": [
-"sante"
-],
-"slug": "wb-op00481212-responsable-operationnel-acquisition-subventions-composante-1-prete",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481212"
 },
 {
 "buyer": "Project Implementation Unit- Ministry of Infrastructure",
@@ -15482,28 +15777,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104749"
-},
-{
-"buyer": "Municipalité de Carthage",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:30",
-"delisted": "2026-12-08",
-"first_seen": "2026-11-12",
-"id": "tn-104747",
-"object": "Désignation d’un architecte pour faire étude architecturale urbanistique et technique ( VRD) pour l’aménagement et la requalification de la place Beit El Hikma Carthage Hannibal",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-12",
-"reference": "Tender-104747",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "tn-104747-designation-dun-architecte-faire-etude-architecturale-urbanistique-technique-vrd",
-"sme": true,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104747"
 },
 {
 "buyer": "Hôpital Charles Nicolle de Tunis",
@@ -16759,28 +17032,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104684"
 },
 {
-"buyer": "Hôpital Charles Nicolle de Tunis",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-11-10",
-"id": "tn-104683",
-"object": "Approvisionnement en réactifs au profit du laboratoire d’immunologie de l’hôpital Charles Nicolle.",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-10",
-"reference": "Tender-104683",
-"regions": [],
-"sectors": [
-"sante"
-],
-"slug": "tn-104683-approvisionnement-reactifs-profit-laboratoire-dimmunologie-lhopital-charles-nico",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104683"
-},
-{
 "buyer": "Municipalité de Megrine",
 "category": "",
 "country": "Tunisie",
@@ -17137,28 +17388,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104674"
 },
 {
-"buyer": "Municipalité de Ghar el Melh",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-11-09",
-"id": "tn-104673",
-"object": "Acquisition d’une Remorque Agricole charge utile 3 Tonnes",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-09",
-"reference": "Tender-104673",
-"regions": [],
-"sectors": [
-"agriculture"
-],
-"slug": "tn-104673-acquisition-dune-remorque-agricole-charge-utile-3-tonnes",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104673"
-},
-{
 "buyer": "Office National de l'Assainissement",
 "category": "",
 "country": "Tunisie",
@@ -17310,28 +17539,6 @@
 "url": "https://www.marches-publics.bj/appels-doffres?search=S_DAF_127293"
 },
 {
-"buyer": "Université d'Abomey-Calavi",
-"category": "Fournitures",
-"country": "Bénin",
-"deadline": "2026-11-30T09:00",
-"delisted": "2026-11-30",
-"first_seen": "2026-11-09",
-"id": "bj-1259761",
-"object": "Acquisition et installation de matériels de bureau, technique et didactique au profit de certaines entités ( Rectorat, FSS) de l'UAC.",
-"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/5610606112026_Pj_AVIS%20MATERIELS%20DE%20BUREAU.pdf",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-09",
-"reference": "F_UAC_124036",
-"regions": [],
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "bj-1259761-acquisition-installation-materiels-bureau-technique-didactique-profit-certaines",
-"source": "BJ",
-"url": "https://www.marches-publics.bj/appels-doffres?search=F_UAC_124036"
-},
-{
 "buyer": "Ministère de l'Agriculture, de l'Elevage et de la Pêche",
 "category": "Travaux",
 "country": "Bénin",
@@ -17352,28 +17559,6 @@
 "slug": "bj-1259492-realisation-travaux-construction-3-entrepots-stockage-300-tonnes",
 "source": "BJ",
 "url": "https://www.marches-publics.bj/appels-doffres?search=T_PDI-CVA_122215"
-},
-{
-"buyer": "Société Nationale des Eaux du Bénin",
-"category": "Fournitures",
-"country": "Bénin",
-"deadline": "2026-11-30T09:30",
-"delisted": "2026-11-30",
-"first_seen": "2026-11-09",
-"id": "bj-1258888",
-"object": "Acquisition de batteries pour véhicules et groupes électrogènes et de pneux, en accord-cadre de deux ans, à bons de commande (reprise)",
-"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/30591109112026_Pj_avis%20batteries.pdf",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-09",
-"reference": "F_DAAG_127175",
-"regions": [],
-"sectors": [
-"vehicules-transport"
-],
-"slug": "bj-1258888-acquisition-batteries-vehicules-groupes-electrogenes-pneux-accord-cadre-deux",
-"source": "BJ",
-"url": "https://www.marches-publics.bj/appels-doffres?search=F_DAAG_127175"
 },
 {
 "buyer": "Niger Project Coordination Unit",
@@ -18373,29 +18558,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479417"
 },
 {
-"buyer": "PROJET DE GESTION ET DE VALORISATION DES RESSOURCES NATURELLES, MINIERES ET ENVIRONNEMENT",
-"category": "Fournitures",
-"country": "Guinée",
-"deadline": "2026-11-30T10:30",
-"delisted": "2026-12-01",
-"first_seen": "2026-11-05",
-"id": "wb-op00479305",
-"method": "Request for Bids",
-"object": "Acquisition, acheminement et installation de matériels informatiques et accessoires pour le compte de la Direction de l'AGEE, des Antennes Régionales de l'AGEE et les 33 Comités Préfectoraux de Suivi Environnemental et Social (CPSES)",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P168613 – Guinea Natural Resources, Mining and Environmental Management Project",
-"published": "2026-11-04",
-"reference": "GN-PGRNME-553727-GO-RFB",
-"regions": [],
-"sectors": [
-"informatique-telecoms"
-],
-"slug": "wb-op00479305-acquisition-acheminement-installation-materiels-informatiques-accessoires-compte",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479305"
-},
-{
 "buyer": "Municipalité Ben Arous",
 "category": "",
 "country": "Tunisie",
@@ -18881,28 +19043,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104545"
 },
 {
-"buyer": "Centre Hospitalier Universitaire Zou-Colines",
-"category": "Fournitures",
-"country": "Bénin",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-11-30",
-"first_seen": "2026-11-02",
-"id": "bj-1256337",
-"object": "Acquisition de divers imprimées administratifs et quittances prépayées au profit du CHD ZOU par accord-cadre à bons de commandes sur trois (03) ans",
-"pdf": "https://bi.marches-publics.bj/beninmp/fichiers/pj/44271002112026_Pj_Avis%20d%E2%80%99Appel%20d%E2%80%99Offres%20Ouvert%20National%20N%20.pdf",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-11-02",
-"reference": "F_DAF_123442",
-"regions": [],
-"sectors": [
-"formation-evenementiel"
-],
-"slug": "bj-1256337-acquisition-divers-imprimees-administratifs-quittances-prepayees-profit-chd-zou",
-"source": "BJ",
-"url": "https://www.marches-publics.bj/appels-doffres?search=F_DAF_123442"
-},
-{
 "buyer": "Hopital Régional de khaireddine",
 "category": "",
 "country": "Tunisie",
@@ -18969,28 +19109,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104541"
 },
 {
-"buyer": "Société Nationale du Transport Inter Urbain",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-30",
-"id": "tn-104540",
-"object": "Souscription de contrats d’assurances pour la période 2027-2028-2029",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-30",
-"reference": "Tender-104540",
-"regions": [],
-"sectors": [
-"autre"
-],
-"slug": "tn-104540-souscription-contrats-dassurances-periode-2027-2028-2029",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104540"
-},
-{
 "buyer": "Municipalité El Djem",
 "category": "",
 "country": "Tunisie",
@@ -19013,28 +19131,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104539"
 },
 {
-"buyer": "Radio Tunisienne",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-30",
-"id": "tn-104538",
-"object": "HABILLEMENT DU PERSONNEL DE LA RADIO TUNISIENNE SIEGE CENTRAL ET RADIOS REGIONALES PAR LE BIAIS DES BONS D’ACHAT",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-30",
-"reference": "Tender-104538",
-"regions": [],
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "tn-104538-habillement-personnel-radio-tunisienne-siege-central-radios-regionales-biais",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104538"
-},
-{
 "buyer": "Agence Foncière Industrielle",
 "category": "",
 "country": "Tunisie",
@@ -19055,28 +19151,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104536"
-},
-{
-"buyer": "Smart Tunisia Technoparks",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-30",
-"id": "tn-104534",
-"object": "Travaux de rénovation de l'éclairage extérieur à la S2T",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-30",
-"reference": "Tender-104534",
-"regions": [],
-"sectors": [
-"energie"
-],
-"slug": "tn-104534-travaux-renovation-eclairage-exterieur-s2t",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104534"
 },
 {
 "buyer": "Municipalité Bouargoub",
@@ -19167,28 +19241,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104521"
 },
 {
-"buyer": "Centre National de la Cartographie et de la Télédétection",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-30",
-"id": "tn-104520",
-"object": "Travaux de réalisation d'un terrain de sport au CNCT",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-30",
-"reference": "Tender-104520",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "tn-104520-travaux-realisation-terrain-sport-cnct",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104520"
-},
-{
 "buyer": "Chad MSME Development and Access to Finance",
 "category": "Fournitures",
 "country": "Tchad",
@@ -19234,29 +19286,6 @@
 "slug": "wb-op00478034-travaux-rehabilitation-marches-betail-zone-intervention-pacipa",
 "source": "BM",
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478034"
-},
-{
-"buyer": "Livestock and Agriculture Modernization Project (LAMP)",
-"category": "Travaux",
-"country": "Niger",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-01",
-"first_seen": "2026-10-30",
-"id": "wb-op00478026",
-"method": "Request for Bids",
-"object": "Travaux de réalisation des mini rizeries dans les régions de Diffa, Dosso et Zinder",
-"places": [],
-"procedure": "Appel d'offres",
-"project": "P179276 – Livestock and Agriculture Modernization Project (LAMP)",
-"published": "2026-10-29",
-"reference": "NE-LAMP-555853-CW-RFB",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "wb-op00478026-travaux-realisation-mini-rizeries-regions-diffa-dosso-zinder",
-"source": "BM",
-"url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478026"
 },
 {
 "buyer": "Livestock and Agriculture Modernization Project (LAMP)",
@@ -19326,28 +19355,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104517"
-},
-{
-"buyer": "Ministère de l'Enseignement Supérieur et de la Recherche Scientifique",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-29",
-"id": "tn-104516",
-"object": "Achat articles de quincaillerie",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-29",
-"reference": "Tender-104516",
-"regions": [],
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "tn-104516-achat-articles-quincaillerie",
-"sme": true,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104516"
 },
 {
 "buyer": "Caisse Nationale de Retraite et de Prévoyance Sociale",
@@ -19439,28 +19446,6 @@
 "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477786"
 },
 {
-"buyer": "Commissariat régional de l'éducation de Zaghouan",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-28",
-"id": "tn-104510",
-"object": "Programme d'entretien des établissements d'enseignement du gouvernorat de Zaghouan pour les années 2023 et 2025",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-28",
-"reference": "Tender-104510",
-"regions": [],
-"sectors": [
-"services-generaux"
-],
-"slug": "tn-104510-programme-entretien-etablissements-enseignement-gouvernorat-zaghouan-annees-2023",
-"sme": true,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104510"
-},
-{
 "buyer": "Hôpital Abderrahmane Mami de Pneumophistiologie",
 "category": "",
 "country": "Tunisie",
@@ -19483,28 +19468,6 @@
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104504"
 },
 {
-"buyer": "Hopital Régional de Gabes",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T11:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-28",
-"id": "tn-104499",
-"object": "L’acquisition Et La Livraison du Linge à Usage Unique & EPI / Objets de Pansement / Ligatures Pour Service Pharmacie Pour l’Année2027",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-28",
-"reference": "Tender-104499",
-"regions": [],
-"sectors": [
-"sante"
-],
-"slug": "tn-104499-lacquisition-livraison-linge-usage-epi-objets-pansement-ligatures-service",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104499"
-},
-{
 "buyer": "Ministère de l’éducation",
 "category": "",
 "country": "Tunisie",
@@ -19525,28 +19488,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104498"
-},
-{
-"buyer": "Commissariat Régional au Développement Agricole Kasserine",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T09:30",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-28",
-"id": "tn-104496",
-"object": "Etude pour la préparation d’un plan d’aménagement et de gestion participative de 24000 hectares de nappes alfatière",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-28",
-"reference": "Tender-104496",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "tn-104496-etude-preparation-dun-plan-damenagement-gestion-participative-24000-hectares",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104496"
 },
 {
 "buyer": "RDC-MINISTERE DE LA SANTE PUBLIQUE",
@@ -19616,73 +19557,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104480"
-},
-{
-"buyer": "Banque Nationale des Gènes",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-27",
-"id": "tn-104479",
-"object": "Réhabilitation des chambres froides 2 éme foi",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-27",
-"reference": "Tender-104479",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "tn-104479-rehabilitation-chambres-froides-2-eme-foi",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104479"
-},
-{
-"buyer": "Ministère des affaires de la femme et de la famille",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-27",
-"id": "tn-104478",
-"object": "réalisation d'une étude et organisation d'une formation des formateurs dans le cadre du programme de préparation à la vie conjugale et familiale",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-27",
-"reference": "Tender-104478",
-"regions": [],
-"sectors": [
-"etudes-conseil",
-"formation-evenementiel"
-],
-"slug": "tn-104478-realisation-etude-organisation-formation-formateurs-cadre-programme-preparation",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104478"
-},
-{
-"buyer": "Centre d Etudes et de Recherches de Télécommunication",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-27",
-"id": "tn-104468",
-"object": "Acquisition des appareils de mesures",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-27",
-"reference": "Tender-104468",
-"regions": [],
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "tn-104468-acquisition-appareils-mesures",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104468"
 },
 {
 "buyer": "Municipalité Boumhel Bassatine",
@@ -19797,28 +19671,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104455"
-},
-{
-"buyer": "Agence Foncière Industrielle",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T09:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-26",
-"id": "tn-104450",
-"object": "Étude d’aménagement de la zone industrielle de Beni Khalled (Extension)",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-26",
-"reference": "Tender-104450",
-"regions": [],
-"sectors": [
-"etudes-conseil"
-],
-"slug": "tn-104450-etude-damenagement-zone-industrielle-beni-khalled-extension",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104450"
 },
 {
 "buyer": "Office National de l'Assainissement",
@@ -19978,28 +19830,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104393"
-},
-{
-"buyer": "Municipalité El Ain",
-"category": "",
-"country": "Tunisie",
-"deadline": "2026-11-30T09:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-22",
-"id": "tn-104376",
-"object": "services de balayage des routes et des trottoirs dans la zone municipale d'El Ain.",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-22",
-"reference": "Tender-104376",
-"regions": [],
-"sectors": [
-"btp"
-],
-"slug": "tn-104376-services-balayage-routes-trottoirs-zone-municipale-el-ain",
-"sme": true,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104376"
 },
 {
 "buyer": "La Société des Transports de Tunis",
@@ -20208,28 +20038,6 @@
 "buyer": "Agence de Protection et d'Aménagement du Littoral",
 "category": "",
 "country": "Tunisie",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-12-08",
-"first_seen": "2026-10-19",
-"id": "tn-104308",
-"object": "acquisition matériel roulant",
-"places": [],
-"procedure": "Appel d'offres",
-"published": "2026-10-19",
-"reference": "Tender-104308",
-"regions": [],
-"sectors": [
-"fournitures-mobilier"
-],
-"slug": "tn-104308-acquisition-materiel-roulant",
-"sme": false,
-"source": "TN",
-"url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104308"
-},
-{
-"buyer": "Agence de Protection et d'Aménagement du Littoral",
-"category": "",
-"country": "Tunisie",
 "deadline": "2026-12-08T10:00",
 "delisted": "2026-12-08",
 "first_seen": "2026-10-19",
@@ -20349,41 +20157,6 @@
 "slug": "ma-o8p-1048270-travaux-construction-faculte-langues-arts-sciences-humaines-flash-faculte",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1048270&orgAcronyme=o8p",
-"variant": "Non"
-},
-{
-"bond": 60000.0,
-"buyer": "DIRECTEUR DES AMENAGEMENTS HYDRAULIQUES",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-11-30",
-"detail_checked": true,
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"env_clauses": false,
-"estimate": 3390000.0,
-"first_seen": "2026-10-19",
-"id": "ma-k2q-1048819",
-"object": "Assistance technique dans le cadre de l’étude d’exécution de la construction du barrage BOUAHMED dans la province de CHEFCHAOUEN par la mise à disposition d’Experts",
-"places": [
-"CHEFCHAOUEN"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-19",
-"reference": "121/2026/DAH",
-"regions": [
-"Tanger-Tétouan-Al Hoceïma"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"etudes-conseil"
-],
-"slug": "ma-k2q-1048819-assistance-technique-cadre-letude-dexecution-construction-barrage-bouahmed-provi",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1048819&orgAcronyme=k2q",
 "variant": "Non"
 },
 {
@@ -20532,43 +20305,6 @@
 "variant": "Non"
 },
 {
-"bond": 400000.0,
-"buyer": "CHEF DU PROJET PROVISOIR D'AMENAGEMENT HYDROAGRICOLE DE LA PLAINE DE SAISS",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-11-30",
-"detail_checked": true,
-"domains": [
-"Services / Prestations d’essais, de contrôle et de laboratoire / Essais géotechniques"
-],
-"env_clauses": true,
-"estimate": 22420800.0,
-"first_seen": "2026-10-16",
-"id": "ma-q1s-1047002",
-"object": "prestations de laboratoire pour le contrôle de la qualité des travaux de réalisation du système d’adduction et de distribution dans le cadre du projet d’aménagement hydro-agricole de la plaine de saiss dans la région de Fès Meknès.",
-"places": [
-"MEKNES",
-"EL-HAJEB"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-16",
-"reference": "01/2026/DIAEA/DOPSAISS",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"eau-assainissement",
-"etudes-conseil"
-],
-"slug": "ma-q1s-1047002-prestations-laboratoire-controle-qualite-travaux-realisation-systeme-dadduction",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047002&orgAcronyme=q1s",
-"variant": "Non",
-"visit": "23/11/2026 10:00"
-},
-{
 "bond": 47500.0,
 "buyer": "DIRECTEUR PROVINCIAL D'AGRICULTURE-MARRAKECH",
 "category": "Fournitures",
@@ -20602,76 +20338,6 @@
 "slug": "ma-q1s-1023050-acquisition-installation-mise-service-trois-unites-dorge-hydroponique-niveau",
 "source": "PMMP",
 "url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1023050&orgAcronyme=q1s",
-"variant": "Non"
-},
-{
-"bond": 300000.0,
-"buyer": "DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE SEFROU",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-11-30",
-"detail_checked": true,
-"domains": [
-"Services / Services d’hôtellerie, hébergement, restauration, événementiel et marketing / Prestation de restauration"
-],
-"env_clauses": false,
-"estimate": 17610401.6,
-"first_seen": "2026-10-16",
-"id": "ma-p8x-1050572",
-"object": "PRESTATION DE RESTAURATION AU PROFIT DES INTERNATS ET CANTINES DES ETABLISSEMENTS SCOLAIRES RELEVANT DE LA DIRECTION PROVINCIALE DE L’AREF FES MEKNES A SEFROU\nZONE N° 1 EN LOT UNIQUE",
-"places": [
-"SEFROU"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-16",
-"reference": "49/2026/SEF",
-"regions": [
-"Fès-Meknès"
-],
-"reserved": false,
-"sectors": [
-"alimentation",
-"formation-evenementiel"
-],
-"slug": "ma-p8x-1050572-prestation-restauration-profit-internats-cantines-etablissements-scolaires-relev",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1050572&orgAcronyme=p8x",
-"variant": "Non"
-},
-{
-"bond": 175000.0,
-"buyer": "Province de CHICHAOUA",
-"category": "Fournitures",
-"country": "Maroc",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-11-30",
-"detail_checked": true,
-"domains": [
-"Fournitures / Matériel de transport, pièces de rechange et pneumatiques / Véhicules à moteur (automobiles, navires, avions….)"
-],
-"env_clauses": false,
-"estimate": 8928000.0,
-"first_seen": "2026-10-16",
-"id": "ma-j0w-1047706",
-"object": "ACHAT DE VINGT QUATRE (24) MINI-BUS POUR LE TRANSPORT SCOLAIRE AU PROFIT DU CONSEIL PROVINCIAL DE CHICHAOUA.",
-"places": [
-"CHICHAOUA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-16",
-"reference": "38/BP/2026",
-"regions": [
-"Marrakech-Safi"
-],
-"reserved": false,
-"sectors": [
-"etudes-conseil",
-"vehicules-transport"
-],
-"slug": "ma-j0w-1047706-achat-vingt-quatre-24-mini-bus-transport-scolaire-profit",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1047706&orgAcronyme=j0w",
 "variant": "Non"
 },
 {
@@ -20959,78 +20625,6 @@
 "sme": false,
 "source": "TN",
 "url": "https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-104217"
-},
-{
-"buyer": "DIRECTEUR REGIONAL DE LA SANTE A LA REGION DE DARAA TAFILALET",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-11-30T11:00",
-"delisted": "2026-11-30",
-"detail_checked": true,
-"domains": [
-"Services / Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies) / Assistance et conseil (juridique, financier, en management, en gestion, technique…)"
-],
-"env_clauses": false,
-"first_seen": "2026-10-13",
-"id": "ma-q9t-1037014",
-"lots": 2,
-"object": "EXTERNALISATION PAR INTERMEDIATION DES PRESTATIONS D’ACCUEIL ET D’ORIENTATION DES MALADES POUR LE COMPTE DES DIFFERENTS ETABLISSEMENTS HOSPITALIERS RELEVANT DE LA DIRECTION REGIONALE DE LA SANTE ET DE LA PROTECTION SOCIALE DRAA TAFILALET MARCHE ALLOTI -RECONDUCTIBLE",
-"places": [
-"ERRACHIDIA",
-"OUARZAZATE",
-"MIDELT",
-"TINGHIR",
-"ZAGORA"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-13",
-"reference": "42/2026",
-"regions": [
-"Drâa-Tafilalet"
-],
-"sectors": [
-"etudes-conseil",
-"sante"
-],
-"slug": "ma-q9t-1037014-externalisation-intermediation-prestations-daccueil-dorientation-malades-compte",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1037014&orgAcronyme=q9t",
-"visit": "Variante :"
-},
-{
-"bond": 42000.0,
-"buyer": "DELEGUE PROVINCIAL DE MINISTERE DE LA SANTE PROVINCE DE FKIH BEN SALAH",
-"category": "Services",
-"country": "Maroc",
-"deadline": "2026-11-30T10:00",
-"delisted": "2026-11-30",
-"detail_checked": true,
-"domains": [
-"Services / Nettoyage, gardiennage, entretien et maintenance / Entretien et nettoyage des bâtiments administratifs"
-],
-"env_clauses": true,
-"estimate": 2150362.29,
-"first_seen": "2026-10-12",
-"id": "ma-q9t-1043258",
-"object": "PRESTATIONS D’HYGIÈNE, DE DÉSINFECTION ET DE NETTOYAGE DU LOCAL DE LA DÉLÉGATION PROVINCIALE DU MINISTÈRE DE LA SANTÉ ET DE LA PROTECTION SOCIALE ET LES FORMATIONS SANITAIRES Y RELEVANT À LA PROVINCE DE FQUIH BEN SALAH. LOT UNIQUE.",
-"places": [
-"FQUIH BEN SALAH"
-],
-"procedure": "Appel d'offres ouvert",
-"published": "2026-10-12",
-"reference": "02/2026",
-"regions": [
-"Béni Mellal-Khénifra"
-],
-"reserved": false,
-"sectors": [
-"sante",
-"formation-evenementiel"
-],
-"slug": "ma-q9t-1043258-prestations-dhygiene-desinfection-nettoyage-local-delegation-provinciale-ministe",
-"source": "PMMP",
-"url": "https://www.marchespublics.gov.ma/index.php?page=entreprise.EntrepriseDetailConsultation&refConsultation=1043258&orgAcronyme=q9t",
-"variant": "Non"
 },
 {
 "buyer": "Office National de la Télédiffusion",
