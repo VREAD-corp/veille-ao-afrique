@@ -1,14 +1,14 @@
 {
-"checked": "2026-12-31T14:52+00:00",
+"checked": "2026-12-31T22:43+00:00",
 "sources": {
 "BJ": {
-"at": "2026-12-31T14:52+00:00",
-"count": 102,
+"at": "2026-12-31T22:43+00:00",
+"count": 110,
 "ok": true,
-"open": 43
+"open": 51
 },
 "BM": {
-"at": "2026-12-31T14:52+00:00",
+"at": "2026-12-31T22:43+00:00",
 "count": 257,
 "ok": true,
 "open": 75
@@ -16,8 +16,8 @@
 "PMMP": {
 "at": "2026-10-29T13:40+00:00",
 "count": 14,
-"error": "PMMP: 0 lignes lues pour 1821 annoncées",
-"failed_at": "2026-12-31T14:52+00:00",
+"error": "PMMP: 0 lignes lues pour 1923 annoncées",
+"failed_at": "2026-12-31T22:43+00:00",
 "full_at": "2026-10-29T13:40+00:00",
 "listed": 0,
 "mode": "complet",
@@ -27,9 +27,11 @@
 "TN": {
 "at": "2026-12-31T14:52+00:00",
 "count": 568,
-"ok": true,
+"error": "request failed after 3 attempts: https://www.marchespublics.gov.tn/fr/appels-doffres?draw=1&length=500&order%5B0%5D%5Bcolumn%5D=4&order%5B0%5D%5Bdir%5D=desc&columns%5B4%5D%5Bdata%5D=publication_date&start=0: <urlopen error timed out>",
+"failed_at": "2026-12-31T22:43+00:00",
+"ok": false,
 "open": 305
 }
 },
-"updated": "2026-12-31T14:52+00:00"
+"updated": "2026-12-31T22:43+00:00"
 }
